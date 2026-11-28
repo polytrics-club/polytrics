@@ -1,80 +1,80 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Watch US Partners Respond to New Tariffs With Anger, _____",
+   "quote": "Nayeem Ahmad Khan Bail: Supreme Court Frees _____ Leader After Nine Years In Custody",
    "options": [
-    "Iraq",
-    "Diplomacy",
-    "Embassy",
-    "Ibiza"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Watch US Partners Respond to New Tariffs With Anger, Diplomacy”",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzhudjgwWVphNXpmTGU5YjV3TDhYMkJ2aEozbXAyanQ1dHBJZjFmaTZRMFozME1zTzZPNWlxWFJwMldYdHAzajNUUS1ZTFZIa3ZyakVac2kwZ3U3MVE5VFNFZ0FmY0VIX29ReE1EcUduQWdZMDZSNFJfbFlKbWo3UFVQQmE4YjhLd3laTXRrVE04Qm5aRHU0dUlSWDlQZkZKSzNBWEdpMEp0dXdrRXkw?oc=5",
-   "source": "Bloomberg.com",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "AI can generate $600-700 billion in economic value for SME sector: RBI _____ Sanjay Malhotra",
-   "options": [
-    "Governor",
-    "Reconvene",
-    "Habib",
-    "Devender"
-   ],
-   "answer": 0,
-   "why": "The headline reads: “AI can generate $600-700 billion in economic value for SME sector: RBI Governor Sanjay Malhotra”",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdVR6dFVlVkNpRXY2UWN3dWNkRkJXa1ZfTFFHWlNyUGZ6VGpsUkFieWhKdnVDcE56UjdFQVhnMHU3ZHFtdjI2d2xvOWs5UE81V3kwaGVuZ0dmVTh6LTNNYnpYX05Ecm1xU0owaDlNU21pQThkSC15N0pzM0tGbUs2dlYxYWhpdHUtRi05MUE2Y2tZeEEyQ2tJMnBwWDR1WDFVTGtIcWU5U1lLVlhNN2xzck1BclNjRmFwcE80OXYydGo3SUZhd2U1MkRUSnZpdXRSLU5NNEVLankyejZhMW9CQVNYU1czQTJfU0diZ1RKdm9pQVdteGZKOGk0TnVoSlYyVFFDZVNyUzjSAYICQVVfeXFMTXFMTXpxQmJ6UTBIM1ZpUWNjcjdTSmxiMzBITTZraFlhYVhxREdLaXZUdTFpejcyRW1OMGVta19ySnBuLUR3VXg2UUN2WEVSaWtOWVBQaDV4UThtVU1ZNmItWDNqZE0wNzRRUFJMT1JseDNtRXZCWWl0bklNajRYVjhnRWxQSEhjNWd5cjFqWi14ZGNJT3E2MGJQa1VTZVh2NFZmRm0xYUEtT3JJQkt1RG0wYmZRNDNNZlVIYmZtVFpsNGI3UzJkamItbzk4a0x6VTdickpRaDlRRDRHcnJyUGZqRm1aSU1WWnRGSUVOdjhEdDFmWDFIdDJWajc2b3VWaWtn?oc=5",
-   "source": "The Economic Times",
-   "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "India Eyes Record Ship _____ in 2026 as Shipyard Subsidies Gain Pace",
-   "options": [
-    "Deliveries",
-    "Ready",
-    "Russia",
-    "Leaving"
-   ],
-   "answer": 0,
-   "why": "The headline reads: “India Eyes Record Ship Deliveries in 2026 as Shipyard Subsidies Gain Pace”",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzZacjdPbFM4NjVIaEVBMmhYdC1VR2ZUT2V0RzBsNzVWSnpNaXViZk1mNkZVaWsyX25wMHBCbXlNTWNobHQ3eHlVajR3LVFNLXI0TFUtbEVJcWtJcUY4TGUyak1TY1hGeXNVUm1iTTZOS0lLYVoxTGt5WWJldWdMU21QVmpxS0JRb3VOZDRpZW5sYnFpeTRSd2xjYVJJZzhKeW9xZU1ZRFU3MHlJWEh3?oc=5",
-   "source": "Industry Odisha",
-   "cat": "policy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "'Case Of Contempt': Supreme Court Pulls Up Vijay _____ In Deepam Row",
-   "options": [
-    "Shah",
-    "Jobs",
-    "Government",
-    "Bhubaneswar"
+    "Tripura",
+    "Portal",
+    "Separatist",
+    "Wider"
    ],
    "answer": 2,
-   "why": "The headline reads: “'Case Of Contempt': Supreme Court Pulls Up Vijay Government In Deepam Row”",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlFZREJJWVJFS0Z6VUN0N0tKUUJnTHV1S3Q5dThzYzlCb1pQbFF1OGQtc0ptWHFFaEJGcU5EOWd6cFVYV3N4dG9mWmRiUjV4VUdTaFVMMENSd3hFQWhHazk0dEpJdXZENVpFSDNzWjlBNDN5bmRZTzNJa2ZsSEEtRTlVbUZxOVQzRzc3V19OaFM5VXFjbWEwUVFqVnZ6TjVseC1zM1ZJVk12SXZuRHZEeDR30gG6AUFVX3lxTFAwQVBoX2xJU3ViVUllVUlYWmRYTDE2LUEzQXEtXzUxN3d4Q0pudjNVVm4yYmNreGVHeDVYLV9oNk81WURpQmpVR0NQX0xSNXI4T2VyVFFfeXAxU1l3eC01Zk1seG9KeXZKWTVJN0JFTlgtckpwcXY0X05LYnVROHRnS05HWW5CWWlPVGN0cVNEM0hxNHktdzhEZURab1pvZlNsc25Zb01Yb2NadG1XTWtucGNRRFdwN2dvZw?oc=5",
-   "source": "NDTV",
+   "why": "The headline reads: “Nayeem Ahmad Khan Bail: Supreme Court Frees Separatist Leader After Nine Years In Custody”",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fRkFqVjk5NDg2eG55bVc3ZE9leGhTa1RRRTdMTm9yMG16ZE1vOTBOYnR4bTB4ODVrOEZJRGJWS0h2Q0tLT2NqTTUwY0J0N2ZPVDMyLXkzcHpmaDZYaDgzaFU2QjJjRW5hQ0E?oc=5",
+   "source": "LawChakra",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "CJP Holds _____ Day Rally in Nagpur; Abhijeet Dipke Targets Centre, Election Commission",
+   "quote": "Voter List Revisions Under Scrutiny: The Growing Challenge of _____ Electoral Rights",
    "options": [
-    "Constitution",
-    "Convene",
-    "Goals",
-    "Sends"
+    "Nitin",
+    "Sees",
+    "Global",
+    "Protecting"
    ],
-   "answer": 0,
-   "why": "The headline reads: “CJP Holds Constitution Day Rally in Nagpur; Abhijeet Dipke Targets Centre, Election Commission”",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUUhZYzBSdGxyY2hoSHFmalFrUVBhVkdKY2dFMEZ0Tmo0dlpkNlRvZVFlU2VSQ1VXbmpDZ2hRSHZ1Z3pPNU5yMkFEeExYY0w1U0F0blBZN1JyQjZoX1ducXhsRUR0N0g4bEQtX083emd3dVBNcE1zc2VfY2dOelMzS0dsTlZZNEFITWVMZnZTNVYtOVBHRFY5c2ZvTHllSGtfR2NhQTlqMWk0NWhRc2JxMk1vSU9pOHVSSHc2aldHc3NMUEE?oc=5",
+   "answer": 3,
+   "why": "The headline reads: “Voter List Revisions Under Scrutiny: The Growing Challenge of Protecting Electoral Rights”",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0RFZHlwVkVicHEtbUg3M0JJTTJ5b1RVVlRTS2JPbUZ6Q3pobnFMQWVUUnBxaGdEd0xXdHZFS2ZUX20tZ21nd3BBTTdvUWVycDhVdnVwNTdQUnhieGVkajhPOU9SajluNDZHN1luUzFYWS00emJLUjh4N3hzOEdEMjd4QVdOcWxmRVhGS3Z5RHI1OEN5Z2x5azN3bFd4am1LbmNHdGsxTGVKQVNQT3lweFhDRVhNcFZrZ1cwcUluVFVSTmR5ell5WGI4dlRaUF91R293?oc=5",
    "source": "Dainik Jagran MP CG",
    "cat": "elections"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "QRCS Organizes High-Level Roundtable on _____ Humanitarian Diplomacy - Fana News -",
+   "options": [
+    "Tata",
+    "Guarantee",
+    "Strengthening",
+    "Odisha"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “QRCS Organizes High-Level Roundtable on Strengthening Humanitarian Diplomacy - Fana News -”",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXB5VWZRVXZhY05iMWtHOTZoNm5ESHRjcE9oS0RJNXpheHlqTkxsSUlwdU1FSGFLSUVtV2dKX0MxUXlRYmFLdGd5Njd3ZlUwMU9Ld3VHSVRpMDZ6SWlMdXByZ3JDSkxvZ0tTYV9NMnd0Q1ZpaWFxckRfQUVaU08wbGo1b1dxRFFNWkRNR2NMRnAyWTBZS3VRYTgwVTRwa3hmSlpUZGd5VGlsUnFUbl8xZV9UU1I?oc=5",
+   "source": "Fana News -",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "ADB Shows How India Can Turn Satellite Crop _____ into More Reliable Farm Statistics",
+   "options": [
+    "Monitoring",
+    "Urges",
+    "Nuclear",
+    "Records"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “ADB Shows How India Can Turn Satellite Crop Monitoring into More Reliable Farm Statistics”",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelVZY0xDLXZtZHhQckhzRmtHSXZoa1l3STlPai1jT0xaUjR2Y1h2cXVQODhpaHBoekhlcDR4czlOd3A4MmlIdjZ3SmNVTDhRTEc4MFE5MnIyLW45cFg2eUZQOFNBVFZXeWVMUFQtSWZCUzc0M0txOHRJV0hib1U3ZHdpZlg0Z3lDY0c3bmFfMjBqX1FYR3pYUkRiS2t4X1FpMm9pNGhjVmtvU051OV9sN1hTenIzTUU3?oc=5",
+   "source": "The Policy Edge",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "RBI Rate Hike In December? _____ Bank Sees 50 Bps Move, Repo At 6.25%",
+   "options": [
+    "Deutsche",
+    "Programme",
+    "Continue",
+    "Hattee"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “RBI Rate Hike In December? Deutsche Bank Sees 50 Bps Move, Repo At 6.25%”",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSE1TSndMYThOY3VNY2dKWGFKenJnVFlEem5EMjE5NzNadGFxSzEzd2lGV0FHbjQ1YVBNUGFsMFF0MW5aRU1oaUgyamNod1lVMkt6M3hGdXMzT2Z4ZnNvNk5NZU80d1pnUTRTQlZKZHBQQ2FLVkFUSWVwY1dfZ0g3OG1meVRxbHpDZlhjUERRdjNudnRETzVhZlh5eFEwei1kYVlaaWpNanZrcHZwTjd3WU9mbmtLV0lMY1d0T2tpWW81NHMwWUQ0TGdOTUNnaEJMN1pfRVdDYUJCaVBwNk5qdVF4dUE0SGNiS2FyVFM0V1TSAfgBQVVfeXFMTVpSRDh2eXY3WlliOWFVeEtHVEkxRk1XRFZIdERZeHIxckhfRHU1dUhqa01xSU5rYTVmbUZNSVc2WGNfRUxJTURORkNlenl4VlMwOXA5U0t2VWExZ2tRY2ZzQ3VfTU1VRjR0ZzFOdlR4MHh3b0RuTkFEVXhRck9ibXFvbmNueXhHT2ZXb0pRN3ZLTXNnZkJDM1p1UkJfd3cyNnBrWjIwNUdWeUNEZnp2eUhUVmNpV1hPQlJBNWdERVh3ZUhGNTV0ak1HSGEwS2lUWEQ2VkI2QXR2am93TXpIYURXS3dWQVduRGF5bWtjc3g0dkVfSEZVTlc?oc=5",
+   "source": "NDTV Profit",
+   "cat": "economy"
   }
  ]
 }
