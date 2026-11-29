@@ -1,37 +1,37 @@
 {
- "week": "2026-11-23",
- "start": "2026-11-23",
- "end": "2026-11-29",
+ "week": "2026-11-30",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
  "topics": [
   {
-   "id": "motion-2026-11-23",
+   "id": "motion-2026-11-30",
    "kind": "motion",
    "label": "Debate motion",
-   "title": "Should prisoners have the right to vote?"
+   "title": "Should AI-generated political ads be banned during elections?"
   },
   {
-   "id": "news-2026-11-23-courts",
+   "id": "news-2026-11-30-courts",
    "kind": "news",
    "label": "In the news · Courts & Law",
-   "title": "Tamil Nadu seeks stay on Supreme Court order in deepathoon row, says it would ‘alter position irreversibly’",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRDVMakhIbVRwamRHQktxV3JpRjFYMGtiQmdScmwtdU9JcDFNbTdxUkwxMmxGeGl5MUh1YUpxYzNiXzExY0dIRkJxcmkwTEJZZmJka3ozUi1PdEIyVlpTUVdhRHFpTlZFbW1hT2Z1SzZwNWU0N2hCTHd3MkVpa1M5STFFV3FaRU56bW0wRm5XZFJUTERLYXRhODZiR1lkZHRWaFNLTdIBqwFBVV95cUxNRndzeGtVLTFNVS05Z013ejUwOHg2cTFXWVBhdHY1UHl1OGQ4QzdWX1ZkU080UlNsSk8tRXA2QzJpRm03dlQ5NnFTZjJ6ckNPRDgxdFl0enRMNlVkS01ZSzNkTnI2WU9pOGd4R29lSWpGb1VmcC1OR01Hc3l4Y3VaS2pia001VGpuQ25sckNWLUNGSEo1MDJxbWtVMWUya21Xd2tONkYwOTV2cEk?oc=5",
-   "source": "The Indian Express"
+   "title": "Hockey India election to be held on December 5: SC",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckZic2FJazlGeEh6UmZMMzIwazRhcVEwTVFjblNEbG53bTVvRDk5WWxmYy11a3ZVMWhGZmJQN1JBR1JqbmhBYU1XeVBoQUttRFhlblJGZUx3U2J5WlpsbEtFeldOR2JWUnNSOFc0eENNZEpDZkZ6b00yRWVxMFNOQk1ONDlYSk9HNlZUZFFtZmRFd2tQV3hPNG5yaGHSAZwBQVVfeXFMUHJGYnNhSWs5RnhIelJmTDMyMGs0YXFRME1RY25TRGxud201b0Q5OVlsZmMtdWt2VTFoRmZiUDdSQUdSam5oQWFNV3lQaEFLbURYZW5SRmVMd1NieVpabGxLRXpXTkdiVlJzUjhXNHhDTWRKQ2ZGem9NMkVlcTBTTkJNTjQ5WEpPRzZWVGRRbWZkRXdrUFd4TzRucmhh?oc=5",
+   "source": "The Pioneer"
   },
   {
-   "id": "news-2026-11-23-parliament",
+   "id": "news-2026-11-30-parliament",
    "kind": "news",
    "label": "In the news · Parliament",
-   "title": "Cloud over Parliament's Winter Session as uncertainty over dates persists",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQnN4YktlU2NBc3JWbXpSQ0x1MFptZzdraGVMX1pWZ2EtT1BqSF9jSEpQdFVfZnRyRTNmWXhXN3dPRURpS2N6TXRxdERrQmMxeUFmdl9BRENKZ2tMSFV2ZHBNNW9wNmx3VHB3eXpHQVZ1WmZWOEVOc3c1dS1mbXYwNmptOUZqdmpUemk0NkFxcnJnd1ctSmNfTlJONjNqMkFJX3Q5NUJvQjk1Vi1tSURTZ1YzRDQzcFZTVzZtU3hxX2xNM1k4RWgzcXBYNkppaE1UaWc?oc=5",
-   "source": "Business Standard"
+   "title": "Centre closes in on two-thirds majority in Lok Sabha for delimitation bill even as Oppn makes final push",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS3F0c3RiRmxUMmZOa0ctMk9WcHlPN1dJSno3S3A2c1c3a3pBc0lWMU1qcHFYQlZ2RU5Uc1NQaTc3MldoLUk1TXRRVjREYlVTQzFHcHBUd0c2TjlLQjNOYlN5T1ltc0UxdXgxcG9WRUtTazVadmZ6R2xNWUNVakpTTWhYSkU5cVJKMlpqTEdpX3U2b3dEQ2MxOTEwSjZ3RDV1M2JCQ3pvb3RyUjFOMUJ3Y0xTbEFlaUFyUW0tY3NNekVWZl9IWHlVTlp3VkF4bEJXQUJxVS1JTXJpajZ0emtrQUlMUGZ4Qy1lbzNz0gH4AUFVX3lxTE9yeENHM0lEX0RDUE1iTkhyV2pfNWNteTdQQXFxY1pZQlFMc19lR3BPdkhDWTloN0gzT3d6M1lQSnJRS003bmNJWTJ3VnFEOVJKTzRjdXJzV1k2Zk8tZjZ3RjdVZUw1OWlNNF9pcEdXS2lEVV84dlpQVkc4NGRpTGRSd1lQTDVlVERJalJENXZvQnpfUXcyY2o1LU1aZkMxOHVVSDhSRTJldThobHRYRHNNaHgzeF9zUEt4UmVQeWo5QVpxZVRNbkctRjFPdlVYcTBBeG1XUGptOE00VnpyNURvbWdjeko2VDM3eW1DazktckZxV0FrbFRG?oc=5",
+   "source": "The New Indian Express"
   },
   {
-   "id": "news-2026-11-23-policy",
+   "id": "news-2026-11-30-policy",
    "kind": "news",
    "label": "In the news · Policy & Schemes",
-   "title": "MY Bharat – Where Digital India Meets Young India",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3BFcHhhWmV0VXg2RnRnQ1ZEd1VMZ3ZsN2J6bHdIM1JJTTJ4QnBneGhMdVdQMDV4UzZ1VlRDNTBPblJScmY1NGtFM3BkWjN1R21YR0RaQUFlYk14ZGxDMzVNc3hkRmhsNG94cm55dFRpcWNEMkZPeXNKVThlZWNpV2dmYUtUSzc4N0s3RVo4emZLU1B1TTVqS0dB?oc=5",
-   "source": "pib.gov.in"
+   "title": "Tk588cr vehicle plan for UNOs tests austerity policy",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KY1h5NjJkSk5HTG9uWWJjMXRsOUxCSEZjRmtwRU9jZVlldlBrNnNHcUlTMjJyaVNwa3ZzNHBzOTdHenJfRTZXQVpZaG03T1NSNTRmRXZxLWtfWFhMNUxzSlNUX00tXy1nV0NLZXJKenBhVkE2QTI0R2hB?oc=5",
+   "source": "Daily Times Of Bangladesh"
   },
   {
    "id": "open",

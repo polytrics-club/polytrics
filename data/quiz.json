@@ -1,80 +1,80 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Nayeem Ahmad Khan Bail: Supreme Court Frees _____ Leader After Nine Years In Custody",
+   "quote": "India's inflation risks gather pace even as growth holds firm: _____",
    "options": [
-    "Tripura",
-    "Portal",
-    "Separatist",
-    "Wider"
+    "Import",
+    "Local",
+    "Appropriate",
+    "FinMin"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Nayeem Ahmad Khan Bail: Supreme Court Frees Separatist Leader After Nine Years In Custody”",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fRkFqVjk5NDg2eG55bVc3ZE9leGhTa1RRRTdMTm9yMG16ZE1vOTBOYnR4bTB4ODVrOEZJRGJWS0h2Q0tLT2NqTTUwY0J0N2ZPVDMyLXkzcHpmaDZYaDgzaFU2QjJjRW5hQ0E?oc=5",
-   "source": "LawChakra",
+   "answer": 3,
+   "why": "The headline reads: “India's inflation risks gather pace even as growth holds firm: FinMin”",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeU1scW1xZWNBSFI2azJUSE0yUUVKcm15RHJMUTBDWUJIQllCS01ZRWhVN0NEOGNuMzJUVDRtdmJNaWg0SG1tQzItbXh1Z0lyR1VDMmo5cGxLV1A2dUxiZmNYZV8zVEpVaVN6anpRTmRKbHlYaGUzUXpCRHhoZmlHTGdYOWo2b25OWWtFeEdESnlKc01QVHpveUpEbll0UHRwcUpaNjgxQ2ticGM3OTBYZm9mTTRva1lQWVdWbXUtaXBoNF9XRkl3MUdLMHkydFpMVWxES1lJLW9BNG1rWGfSAeMBQVVfeXFMUDN2WFBvZzNJZzREZVlvVHNwVHA1TUdCa0FGdzZvRmhKRGdYeDZMd2o3d2ZQM1BNZFBOUllQMk81clplS2t2M1Y5MFNiWF9FNTI4TmlzVmNTaTQwSTViQ2NaLWVNM045d1pPZTVSdmpCQlFVZDd1bzBkOHI5UTlCQnpKNmNZVTdpLWRpOEswZ3dlS0JRMUsxeWRHWGJycV9IQlh3SkxVOXg0UVVsTHpwVU84QllETlVUVk5kVUFqaWVvYVJMSGJ6Rm5LOVhMcW5wTmZ0LVVjQVFpb3NPSDFZVW1Md0k?oc=5",
+   "source": "The Economic Times",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "For the first time, _____ suspends an FDA officer over a case from his own tenure",
+   "options": [
+    "Fana",
+    "Libya",
+    "Petition",
+    "Mundhe"
+   ],
+   "answer": 3,
+   "why": "The headline reads: “For the first time, Mundhe suspends an FDA officer over a case from his own tenure”",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGNFbWR0c2FYdU0tLVhkeVZlVXllTmQzUEkyUm5fNy16YmdGdXIyZEh4YWUwbV9za2xqWDlwYUVUMm1MdEx3alcxclJfWDRXT1ZWeDljcndrd21Ec01HZFBIeGNiVTRfTUotSUJybUF3a01sNk55Zjg5MFgwNy1rMmMxX2ZaY2RDanZMVW12LVVLdGNyaXFVQ2VvYmhVTklzR2k0dGVwSG83Z0d5YTRVZDNsejc4dU0ybVI5a1U2bU1kcV9WdnJMLW1ISdIB0gFBVV95cUxQWjVyMXFibF9YaTFMdEVkY3NHZTlPZ0Y5c3RBM3E1Ml9ETVM2d1Rra0EwcHlZSDM5eGdNdF9FZmdXWFBINFVWTG9mZ05HNFlDQWcwZmN4Q1MtYWxxUWpfZDZkWDU0ZUFrcXB0WmVDMUhObHpYcDlRZ3V6eWtuV0I3bWNCQ0c3bG5JeHBiWTRBcVpiOEtmVjVQOV9iN3VGYWM2d2RxanZtXzdYYWVsazU4ZFdjdE9oTGxfODgxSzJ3OF9tb21FRVdqZlZYMnFmYjh5S2c?oc=5",
+   "source": "The Indian Express",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Voter List Revisions Under Scrutiny: The Growing Challenge of _____ Electoral Rights",
+   "quote": "DMK supports _____ Bill after talks with Centre and Congress leaders - India Today",
    "options": [
-    "Nitin",
-    "Sees",
-    "Global",
-    "Protecting"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “Voter List Revisions Under Scrutiny: The Growing Challenge of Protecting Electoral Rights”",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0RFZHlwVkVicHEtbUg3M0JJTTJ5b1RVVlRTS2JPbUZ6Q3pobnFMQWVUUnBxaGdEd0xXdHZFS2ZUX20tZ21nd3BBTTdvUWVycDhVdnVwNTdQUnhieGVkajhPOU9SajluNDZHN1luUzFYWS00emJLUjh4N3hzOEdEMjd4QVdOcWxmRVhGS3Z5RHI1OEN5Z2x5azN3bFd4am1LbmNHdGsxTGVKQVNQT3lweFhDRVhNcFZrZ1cwcUluVFVSTmR5ell5WGI4dlRaUF91R293?oc=5",
-   "source": "Dainik Jagran MP CG",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "QRCS Organizes High-Level Roundtable on _____ Humanitarian Diplomacy - Fana News -",
-   "options": [
-    "Tata",
-    "Guarantee",
-    "Strengthening",
-    "Odisha"
+    "Freebies",
+    "Irish",
+    "Delimitation",
+    "Abhishek"
    ],
    "answer": 2,
-   "why": "The headline reads: “QRCS Organizes High-Level Roundtable on Strengthening Humanitarian Diplomacy - Fana News -”",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXB5VWZRVXZhY05iMWtHOTZoNm5ESHRjcE9oS0RJNXpheHlqTkxsSUlwdU1FSGFLSUVtV2dKX0MxUXlRYmFLdGd5Njd3ZlUwMU9Ld3VHSVRpMDZ6SWlMdXByZ3JDSkxvZ0tTYV9NMnd0Q1ZpaWFxckRfQUVaU08wbGo1b1dxRFFNWkRNR2NMRnAyWTBZS3VRYTgwVTRwa3hmSlpUZGd5VGlsUnFUbl8xZV9UU1I?oc=5",
-   "source": "Fana News -",
-   "cat": "world"
+   "why": "The headline reads: “DMK supports Delimitation Bill after talks with Centre and Congress leaders - India Today”",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3VvV0VZOGRpYzNJQnI1NDBybjFOU0s3NnU2a0NYVnRQS1pfN3d5OGZIX1cwRFBMQlVxeVRWbjdVeVROYm9FdnVnQ1NZZHBTTnpXQU1oanBZMjJsbUdCTXBXYjVLRE04VXVtcE9pXzFjeGFVY2hZd1N5UnhrOHl4OURxZ1JuZ1ZMSldXWHloZWlUam9LQ2Y4Y0xVWHh3Rm9hOEt1Z21VN2xHNXlGd1U2YTlNT3I2dGpOU2RmLXU2WjRkeG9ZT2tSWEQzcGzSAdIBQVVfeXFMTWJialduT1pOb2lneVI3dnNTS3dwby05Zk5RWEVDX0g4SlNUNllWMnlIU2M2cEt5a2xkcXFFR3FISTdTV0tJbkc1Y3NLZ1dpVWtWVkFManZyQ3R3UmpEVEhqdDRQSXJFc01sN0hyN0l1WlgwQTBUZER3c1doNG9Semh5QmRseTM2cVBNVldPSU95UzlJYkwzdkxCVTNXU2QzQjNTTU5aek5OZGx2Vmo1cnlBQUZuNXVrYy00M0RBUUE5OEtrbDh5ZHpVWE5EY210RGFB?oc=5",
+   "source": "India Today",
+   "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "ADB Shows How India Can Turn Satellite Crop _____ into More Reliable Farm Statistics",
+   "quote": "UP _____ To Develop Private Business Parks, YEIDA Adopts Policy-2025",
    "options": [
-    "Monitoring",
-    "Urges",
-    "Nuclear",
-    "Records"
+    "Warns",
+    "Prepares",
+    "Affidavits",
+    "Order"
    ],
-   "answer": 0,
-   "why": "The headline reads: “ADB Shows How India Can Turn Satellite Crop Monitoring into More Reliable Farm Statistics”",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelVZY0xDLXZtZHhQckhzRmtHSXZoa1l3STlPai1jT0xaUjR2Y1h2cXVQODhpaHBoekhlcDR4czlOd3A4MmlIdjZ3SmNVTDhRTEc4MFE5MnIyLW45cFg2eUZQOFNBVFZXeWVMUFQtSWZCUzc0M0txOHRJV0hib1U3ZHdpZlg0Z3lDY0c3bmFfMjBqX1FYR3pYUkRiS2t4X1FpMm9pNGhjVmtvU051OV9sN1hTenIzTUU3?oc=5",
-   "source": "The Policy Edge",
+   "answer": 1,
+   "why": "The headline reads: “UP Prepares To Develop Private Business Parks, YEIDA Adopts Policy-2025”",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDEzUlg4UFpYWDZTcXZyX2N2ZUJZdTRaQ0RqVUtBd1Zad0VQakRxTUNmbDAxZG1sYmd1Nm1ETkxfRi1LblF0N2tCYllVekVxQ2pLTklBWWJXckVpeVpLWENxYXpqX3BEVHhJcjQ5N1JDX1hJdVhhRXpXVEVucXRXNi0xdjlOZ0xQeHRsSlpsd21lVHBGSVh5N01mY1JtbHJrTjA2bTRMcjhVMkJjMkhabnBXcmROMFHSAbwBQVVfeXFMTVJEM0JSS0g3eGtxb0plM3MtTG40ak1VcFVYa3N4alR2NVdNZm4wRDdfcHcwWUtBOUpnLWsxVDgtcmlVZUJYdGlWbVMyQmxGcnVEeDhWelY1N1lHeEdRRVdmUWZNXzc2RHBDeHVvQm04VEtKRnJVanpOQUV2UVBXWFhZTVhKczFaVlA5Z2dOYXB6SDlRUkxoRHVxMFEwZWF4UXdJaEFlR3BpUmk5a2xjSmFwQlUwNlRKT05VSXA?oc=5",
+   "source": "Free Press Journal",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "RBI Rate Hike In December? _____ Bank Sees 50 Bps Move, Repo At 6.25%",
+   "quote": "Another complaint filed against _____ MP Abhishek Banerjee over controversial video clips",
    "options": [
-    "Deutsche",
-    "Programme",
-    "Continue",
-    "Hattee"
+    "Trinamool",
+    "Further",
+    "Advisory",
+    "Industry"
    ],
    "answer": 0,
-   "why": "The headline reads: “RBI Rate Hike In December? Deutsche Bank Sees 50 Bps Move, Repo At 6.25%”",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSE1TSndMYThOY3VNY2dKWGFKenJnVFlEem5EMjE5NzNadGFxSzEzd2lGV0FHbjQ1YVBNUGFsMFF0MW5aRU1oaUgyamNod1lVMkt6M3hGdXMzT2Z4ZnNvNk5NZU80d1pnUTRTQlZKZHBQQ2FLVkFUSWVwY1dfZ0g3OG1meVRxbHpDZlhjUERRdjNudnRETzVhZlh5eFEwei1kYVlaaWpNanZrcHZwTjd3WU9mbmtLV0lMY1d0T2tpWW81NHMwWUQ0TGdOTUNnaEJMN1pfRVdDYUJCaVBwNk5qdVF4dUE0SGNiS2FyVFM0V1TSAfgBQVVfeXFMTVpSRDh2eXY3WlliOWFVeEtHVEkxRk1XRFZIdERZeHIxckhfRHU1dUhqa01xSU5rYTVmbUZNSVc2WGNfRUxJTURORkNlenl4VlMwOXA5U0t2VWExZ2tRY2ZzQ3VfTU1VRjR0ZzFOdlR4MHh3b0RuTkFEVXhRck9ibXFvbmNueXhHT2ZXb0pRN3ZLTXNnZkJDM1p1UkJfd3cyNnBrWjIwNUdWeUNEZnp2eUhUVmNpV1hPQlJBNWdERVh3ZUhGNTV0ak1HSGEwS2lUWEQ2VkI2QXR2am93TXpIYURXS3dWQVduRGF5bWtjc3g0dkVfSEZVTlc?oc=5",
-   "source": "NDTV Profit",
-   "cat": "economy"
+   "why": "The headline reads: “Another complaint filed against Trinamool MP Abhishek Banerjee over controversial video clips”",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2FiSzduZWJFS2h3R0N1cFQ0QVRVdE1HTklteGRxRFpFN2NYOUQzR3dNZ2dvRDVxaEdHWVNsb2FiaHJWVGFBVGFaMUZsanlheWgxZUtjRHE2TkcycHVVa1A5SUk0ZFEyaEVPNUtXZ1Q0Umx6dXBvZUk0Z09IamR4MkJ2VTl5dzJUVHFPckVpT1lCTm9kS2k4T1ItVFNjYl92SGZxek5aUW10NlRDd3hhY2dmMzA1SDRES2t4Tkd1MFJHa0VjRGs5ZURnYkvSAcwBQVVfeXFMTWthYks3bmViRUtod0dDdXBUNEFUVXRNR05JbXhkcURaRTdjWDlEM0d3TWdnb0Q1cWhHR1lTbG9hYmhyVlRhQVRhWjFGbGp5YXloMWVLY0RxNk5HMnB1VWtQOUlJNGRRMmhFTzVLV2dUNFJsenVwb2VJNGdPSGpkeDJCdlU5eXcyVFRxT3JFaU9ZQk5vZEtpOE9SLVRTY2JfdkhmcXpOWlFtdDZUQ3d4YWNnZjMwNUg0REtreE5HdTBSR2tFY0RrOWVEZ2JL?oc=5",
+   "source": "Social News XYZ",
+   "cat": "elections"
   }
  ]
 }
