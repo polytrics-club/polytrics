@@ -1,80 +1,80 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "India's inflation risks gather pace even as growth holds firm: _____",
+   "quote": "RBI Rate Hike _____ as India Awaits Q2 GDP Figures",
    "options": [
-    "Import",
-    "Local",
-    "Appropriate",
-    "FinMin"
+    "Journey",
+    "Expected",
+    "African",
+    "Strict"
    ],
-   "answer": 3,
-   "why": "The headline reads: “India's inflation risks gather pace even as growth holds firm: FinMin”",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeU1scW1xZWNBSFI2azJUSE0yUUVKcm15RHJMUTBDWUJIQllCS01ZRWhVN0NEOGNuMzJUVDRtdmJNaWg0SG1tQzItbXh1Z0lyR1VDMmo5cGxLV1A2dUxiZmNYZV8zVEpVaVN6anpRTmRKbHlYaGUzUXpCRHhoZmlHTGdYOWo2b25OWWtFeEdESnlKc01QVHpveUpEbll0UHRwcUpaNjgxQ2ticGM3OTBYZm9mTTRva1lQWVdWbXUtaXBoNF9XRkl3MUdLMHkydFpMVWxES1lJLW9BNG1rWGfSAeMBQVVfeXFMUDN2WFBvZzNJZzREZVlvVHNwVHA1TUdCa0FGdzZvRmhKRGdYeDZMd2o3d2ZQM1BNZFBOUllQMk81clplS2t2M1Y5MFNiWF9FNTI4TmlzVmNTaTQwSTViQ2NaLWVNM045d1pPZTVSdmpCQlFVZDd1bzBkOHI5UTlCQnpKNmNZVTdpLWRpOEswZ3dlS0JRMUsxeWRHWGJycV9IQlh3SkxVOXg0UVVsTHpwVU84QllETlVUVk5kVUFqaWVvYVJMSGJ6Rm5LOVhMcW5wTmZ0LVVjQVFpb3NPSDFZVW1Md0k?oc=5",
-   "source": "The Economic Times",
+   "answer": 1,
+   "why": "The headline reads: “RBI Rate Hike Expected as India Awaits Q2 GDP Figures”",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGlvY0JmSl9JX1RpeEZPdV91Y2pnVXRsal9STm1aUGlzWDhTU3huZ2VYVHlOcU9RU09jX2NadVhKOTNjS2tSa0pVRWhXQTJUaFh2QmlaSnFmbWFXN1NBUFBUZ0NBQTIxS29SNmRyOFpZenRHUUtNcVpWREY5Vll4YXQxSnVCLXFFWjVzLUxHXy1vVnR0ZnBFUA?oc=5",
+   "source": "Industry Odisha",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "For the first time, _____ suspends an FDA officer over a case from his own tenure",
+   "quote": "Indian government proposes 50% increase in seats in _____’s lower house",
    "options": [
-    "Fana",
-    "Libya",
-    "Petition",
-    "Mundhe"
+    "Six-Stanza",
+    "Parliament",
+    "Limitation",
+    "Journey"
    ],
-   "answer": 3,
-   "why": "The headline reads: “For the first time, Mundhe suspends an FDA officer over a case from his own tenure”",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGNFbWR0c2FYdU0tLVhkeVZlVXllTmQzUEkyUm5fNy16YmdGdXIyZEh4YWUwbV9za2xqWDlwYUVUMm1MdEx3alcxclJfWDRXT1ZWeDljcndrd21Ec01HZFBIeGNiVTRfTUotSUJybUF3a01sNk55Zjg5MFgwNy1rMmMxX2ZaY2RDanZMVW12LVVLdGNyaXFVQ2VvYmhVTklzR2k0dGVwSG83Z0d5YTRVZDNsejc4dU0ybVI5a1U2bU1kcV9WdnJMLW1ISdIB0gFBVV95cUxQWjVyMXFibF9YaTFMdEVkY3NHZTlPZ0Y5c3RBM3E1Ml9ETVM2d1Rra0EwcHlZSDM5eGdNdF9FZmdXWFBINFVWTG9mZ05HNFlDQWcwZmN4Q1MtYWxxUWpfZDZkWDU0ZUFrcXB0WmVDMUhObHpYcDlRZ3V6eWtuV0I3bWNCQ0c3bG5JeHBiWTRBcVpiOEtmVjVQOV9iN3VGYWM2d2RxanZtXzdYYWVsazU4ZFdjdE9oTGxfODgxSzJ3OF9tb21FRVdqZlZYMnFmYjh5S2c?oc=5",
-   "source": "The Indian Express",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "DMK supports _____ Bill after talks with Centre and Congress leaders - India Today",
-   "options": [
-    "Freebies",
-    "Irish",
-    "Delimitation",
-    "Abhishek"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “DMK supports Delimitation Bill after talks with Centre and Congress leaders - India Today”",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3VvV0VZOGRpYzNJQnI1NDBybjFOU0s3NnU2a0NYVnRQS1pfN3d5OGZIX1cwRFBMQlVxeVRWbjdVeVROYm9FdnVnQ1NZZHBTTnpXQU1oanBZMjJsbUdCTXBXYjVLRE04VXVtcE9pXzFjeGFVY2hZd1N5UnhrOHl4OURxZ1JuZ1ZMSldXWHloZWlUam9LQ2Y4Y0xVWHh3Rm9hOEt1Z21VN2xHNXlGd1U2YTlNT3I2dGpOU2RmLXU2WjRkeG9ZT2tSWEQzcGzSAdIBQVVfeXFMTWJialduT1pOb2lneVI3dnNTS3dwby05Zk5RWEVDX0g4SlNUNllWMnlIU2M2cEt5a2xkcXFFR3FISTdTV0tJbkc1Y3NLZ1dpVWtWVkFManZyQ3R3UmpEVEhqdDRQSXJFc01sN0hyN0l1WlgwQTBUZER3c1doNG9Semh5QmRseTM2cVBNVldPSU95UzlJYkwzdkxCVTNXU2QzQjNTTU5aek5OZGx2Vmo1cnlBQUZuNXVrYy00M0RBUUE5OEtrbDh5ZHpVWE5EY210RGFB?oc=5",
-   "source": "India Today",
+   "answer": 1,
+   "why": "The headline reads: “Indian government proposes 50% increase in seats in Parliament’s lower house”",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVNJeFpySDRNOEpOY2FNNmdFT1JDTGNGUFBBZ2pndUZoTWo4RXNhTHFaVG0wMlR0ZUxsRFNUUWlXMDhtaHJkQUhnSmlnUEdMMFVlTk42eS0ySmNkcnJVa1dUQ0VrS05FX2ZRc3Z0eG41YmVMUE5iZmEtUjgxLXZpMlFCY05xVWZFVjg2ZzdMOG5CSjIydDhoQzZ2T1RoMENZNFQ0VHR1QXh0NDMtVExaSHJRU3lQcV9GU2syQWRR?oc=5",
+   "source": "Anadolu Ajansı",
    "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "UP _____ To Develop Private Business Parks, YEIDA Adopts Policy-2025",
+   "quote": "India and _____ Vie for Asia’s UN Security Council Seat",
    "options": [
-    "Warns",
-    "Prepares",
-    "Affidavits",
-    "Order"
+    "Charge",
+    "Vacate",
+    "Employability",
+    "Tajikistan"
    ],
-   "answer": 1,
-   "why": "The headline reads: “UP Prepares To Develop Private Business Parks, YEIDA Adopts Policy-2025”",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDEzUlg4UFpYWDZTcXZyX2N2ZUJZdTRaQ0RqVUtBd1Zad0VQakRxTUNmbDAxZG1sYmd1Nm1ETkxfRi1LblF0N2tCYllVekVxQ2pLTklBWWJXckVpeVpLWENxYXpqX3BEVHhJcjQ5N1JDX1hJdVhhRXpXVEVucXRXNi0xdjlOZ0xQeHRsSlpsd21lVHBGSVh5N01mY1JtbHJrTjA2bTRMcjhVMkJjMkhabnBXcmROMFHSAbwBQVVfeXFMTVJEM0JSS0g3eGtxb0plM3MtTG40ak1VcFVYa3N4alR2NVdNZm4wRDdfcHcwWUtBOUpnLWsxVDgtcmlVZUJYdGlWbVMyQmxGcnVEeDhWelY1N1lHeEdRRVdmUWZNXzc2RHBDeHVvQm04VEtKRnJVanpOQUV2UVBXWFhZTVhKczFaVlA5Z2dOYXB6SDlRUkxoRHVxMFEwZWF4UXdJaEFlR3BpUmk5a2xjSmFwQlUwNlRKT05VSXA?oc=5",
-   "source": "Free Press Journal",
-   "cat": "policy"
+   "answer": 3,
+   "why": "The headline reads: “India and Tajikistan Vie for Asia’s UN Security Council Seat”",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmJPTEd4Q09TQy0zd3ZJTWlvZXZkM3h6ZjdRRU1uTmUzVWxiRnZiRjlPM0hlNzZ4RWx3el9lZGpBZTljTnhzX2NoenFQUnpKRWRRWlV5S2FYajBrMDFJNG5ydTNOMlZzM05KOFhoUFF0Q0NHcmVZdk40b1BHS2F0em5vYXREV3lad2dPZ3lNeDU?oc=5",
+   "source": "The Geopolitics",
+   "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Another complaint filed against _____ MP Abhishek Banerjee over controversial video clips",
+   "quote": "Full ECI bench to visit _____ from Dec 10",
    "options": [
-    "Trinamool",
-    "Further",
-    "Advisory",
-    "Industry"
+    "Canary",
+    "Manipur",
+    "Around",
+    "Taxpayers"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Full ECI bench to visit Manipur from Dec 10”",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLXc4V1BUVlNDcmZkYThtMk9yQmhPWUMtMTlSZldhdjN4c3EyTEZmeTY3QmF5dzFZT25XWGFDdjQxdnJLenJOdzJubGx4YWhyWXNER3lGXzl5WGhfV3FEeWJpdEE2cWFrY2h0YWhJR3hWa1BZWG0tRHp0R18zOGJGSUNOQXR5WlVoRlV6TUc1dU1wdDAxSy1OMndkSThaUWZWTFpOVDFWWFdLNkxNRmJxalp5cFN0SnJaY3k1anNzLXFncXlTekhGcmNMb2Q5S0VhZFZFcHNudTh4WUYzUUFOT291MmlqcVoyRFpNdUVObDRpOUpqOFcteg?oc=5",
+   "source": "The Sangai Express",
+   "cat": "elections"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Bihar CM announces upgrade of Patna's _____ Stadium to international cricket venue",
+   "options": [
+    "Moin-ul-Haq",
+    "Economic",
+    "Malaysia",
+    "Pension"
    ],
    "answer": 0,
-   "why": "The headline reads: “Another complaint filed against Trinamool MP Abhishek Banerjee over controversial video clips”",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa2FiSzduZWJFS2h3R0N1cFQ0QVRVdE1HTklteGRxRFpFN2NYOUQzR3dNZ2dvRDVxaEdHWVNsb2FiaHJWVGFBVGFaMUZsanlheWgxZUtjRHE2TkcycHVVa1A5SUk0ZFEyaEVPNUtXZ1Q0Umx6dXBvZUk0Z09IamR4MkJ2VTl5dzJUVHFPckVpT1lCTm9kS2k4T1ItVFNjYl92SGZxek5aUW10NlRDd3hhY2dmMzA1SDRES2t4Tkd1MFJHa0VjRGs5ZURnYkvSAcwBQVVfeXFMTWthYks3bmViRUtod0dDdXBUNEFUVXRNR05JbXhkcURaRTdjWDlEM0d3TWdnb0Q1cWhHR1lTbG9hYmhyVlRhQVRhWjFGbGp5YXloMWVLY0RxNk5HMnB1VWtQOUlJNGRRMmhFTzVLV2dUNFJsenVwb2VJNGdPSGpkeDJCdlU5eXcyVFRxT3JFaU9ZQk5vZEtpOE9SLVRTY2JfdkhmcXpOWlFtdDZUQ3d4YWNnZjMwNUg0REtreE5HdTBSR2tFY0RrOWVEZ2JL?oc=5",
-   "source": "Social News XYZ",
-   "cat": "elections"
+   "why": "The headline reads: “Bihar CM announces upgrade of Patna's Moin-ul-Haq Stadium to international cricket venue”",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLTBsU29SQ1hTY01XU3ZXTDlseTJzVVhJanRlaHZRQmNKWUtMV2dQLWpWeGtZV3dXckhnSjlIZHJaSTFlMTVXU3pKdy1qTUFjdVJLVEtUQXFEWkhDYWhfdFFQSEU2UGM5VTdHV2NMajJxRFJMRGlSaEpPYXF6dVJnLU1rVHpTMmc4ZlBzajFfWlA5cE1nY19zeU5Vb2g5bm1DWTVCQmlrZU5aLUFKX0dFUlZTZFhJazlSS2JoZ1VQNmVTY3VZNUVlVHZvMTJXUzlDcnlOcDNVSW5aYm9ZYmtRUlZaLW02ams0QVo1RDQtdS16bG1FaUFmbFh30gH6AUFVX3lxTE4tMGxTb1JDWFNjTVdTdldMOWx5MnNVWElqdGVodlFCY0pZS0xXZ1AtalZ4a1lXd1dySGdKOUhkclpJMWUxNVdTekp3LWpNQWN1UktUS1RBcURaSENhaF90UVBIRTZQYzlVN0dXY0xqMnFEUkxEaVJoSk9hcXp1UmctTWtUelMyZzhmUHNqMV9aUDlwTWdjX3N5TlVvaDlubUNZNUJCaWtlTlotQUpfR0VSVlNkWElrOVJLYmhnVVA2ZVNjdVk1RWVUdm8xMldTOUNyeU5wM1VJblpib1lia1FSVlotbTZqazRBWjVENC11LXpsbUVpQWZsWHc?oc=5",
+   "source": "ETGovernment",
+   "cat": "policy"
   }
  ]
 }
