@@ -1,80 +1,80 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "RBI Rate Hike _____ as India Awaits Q2 GDP Figures",
+   "quote": "Delimitation showdown: Amit Shah rejects religion-based quota, dares _____ Yadav to give all SP tickets",
    "options": [
-    "Journey",
-    "Expected",
-    "African",
-    "Strict"
+    "Deal",
+    "Spaces",
+    "Akhilesh",
+    "Thakkar"
    ],
-   "answer": 1,
-   "why": "The headline reads: “RBI Rate Hike Expected as India Awaits Q2 GDP Figures”",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGlvY0JmSl9JX1RpeEZPdV91Y2pnVXRsal9STm1aUGlzWDhTU3huZ2VYVHlOcU9RU09jX2NadVhKOTNjS2tSa0pVRWhXQTJUaFh2QmlaSnFmbWFXN1NBUFBUZ0NBQTIxS29SNmRyOFpZenRHUUtNcVpWREY5Vll4YXQxSnVCLXFFWjVzLUxHXy1vVnR0ZnBFUA?oc=5",
-   "source": "Industry Odisha",
-   "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Indian government proposes 50% increase in seats in _____’s lower house",
-   "options": [
-    "Six-Stanza",
-    "Parliament",
-    "Limitation",
-    "Journey"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Indian government proposes 50% increase in seats in Parliament’s lower house”",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVNJeFpySDRNOEpOY2FNNmdFT1JDTGNGUFBBZ2pndUZoTWo4RXNhTHFaVG0wMlR0ZUxsRFNUUWlXMDhtaHJkQUhnSmlnUEdMMFVlTk42eS0ySmNkcnJVa1dUQ0VrS05FX2ZRc3Z0eG41YmVMUE5iZmEtUjgxLXZpMlFCY05xVWZFVjg2ZzdMOG5CSjIydDhoQzZ2T1RoMENZNFQ0VHR1QXh0NDMtVExaSHJRU3lQcV9GU2syQWRR?oc=5",
-   "source": "Anadolu Ajansı",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "India and _____ Vie for Asia’s UN Security Council Seat",
-   "options": [
-    "Charge",
-    "Vacate",
-    "Employability",
-    "Tajikistan"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “India and Tajikistan Vie for Asia’s UN Security Council Seat”",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmJPTEd4Q09TQy0zd3ZJTWlvZXZkM3h6ZjdRRU1uTmUzVWxiRnZiRjlPM0hlNzZ4RWx3el9lZGpBZTljTnhzX2NoenFQUnpKRWRRWlV5S2FYajBrMDFJNG5ydTNOMlZzM05KOFhoUFF0Q0NHcmVZdk40b1BHS2F0em5vYXREV3lad2dPZ3lNeDU?oc=5",
-   "source": "The Geopolitics",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Full ECI bench to visit _____ from Dec 10",
-   "options": [
-    "Canary",
-    "Manipur",
-    "Around",
-    "Taxpayers"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Full ECI bench to visit Manipur from Dec 10”",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQLXc4V1BUVlNDcmZkYThtMk9yQmhPWUMtMTlSZldhdjN4c3EyTEZmeTY3QmF5dzFZT25XWGFDdjQxdnJLenJOdzJubGx4YWhyWXNER3lGXzl5WGhfV3FEeWJpdEE2cWFrY2h0YWhJR3hWa1BZWG0tRHp0R18zOGJGSUNOQXR5WlVoRlV6TUc1dU1wdDAxSy1OMndkSThaUWZWTFpOVDFWWFdLNkxNRmJxalp5cFN0SnJaY3k1anNzLXFncXlTekhGcmNMb2Q5S0VhZFZFcHNudTh4WUYzUUFOT291MmlqcVoyRFpNdUVObDRpOUpqOFcteg?oc=5",
-   "source": "The Sangai Express",
+   "answer": 2,
+   "why": "The headline reads: “Delimitation showdown: Amit Shah rejects religion-based quota, dares Akhilesh Yadav to give all SP tickets”",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPVmo0T0EteWkycUtvQjdneHU2RDdQTVBTRzB2S2FvQTloU1NNNXFZNHB3dHZULXVkNzZ3RGNXbmJoVlh3OEtneTk4ekliRGhkVlAyTWhSLUpyOUhrOVNIcHIwcG85aWE3eVI5ZzFHTFVxVWhNZHJ1TzhCTzFTcUdtTUMwdlRGWnFPUTlBSU93VC1nbUtBZnAzbUtnOTB5UXVHU1NfdllFcml5VGhYb0ZIZTNpT190eDJPV1ZJVlo3MUM2TlBSOG9jeGcyRUVUQ01MdEV4aHVNd19GUWlIU3VNUGdxZWd2VmJVYmNvUThoWU1nOE9YYnhlRlV0OERiZm9UZUd6SDlNZERGLVdWR2wwVjJ0MThnV0cycXo3U2NZdWNPcFp1T0HSAasCQVVfeXFMT3hmQVpmekkwaUFEX29aR04tVWd5WWs4akhCUEZ3cUpneHJ4QTRiZzR2R19xc0NqSVdmMGJZRF92V3B1T2Y1VHJQWV9LMF96VTBMQWl5MVMzNm5QVGZ6QzJiUmJsZjJPNFhNdzBZQ0VKNFFudloyUjNwZnM4Mmc4U0JkZ1dfbW1HUmhpemREcl8xZm93ckl6WXI1UURZSnc1QVE4OFRQUl9GaTZLT2ZEX25zc2tzbHdPVXNpUTR2Z3ZxVUlWdWg1Tl9VTU53MEZhM3VFbUFHeGdKY0x3OFZpMkY1ajFvTXBVY0ZrRG52dVZYU3VmOWRRVGhOb1dnRG5pQ0U1bzBKU295eUhrTXBmeFRDVkVKcTZ3TVh3Mjh6RDdjdXhJTlpLZjRZZnc?oc=5",
+   "source": "The Economic Times",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Bihar CM announces upgrade of Patna's _____ Stadium to international cricket venue",
+   "quote": "India’s GDP Growth _____ To 7.9% In Q2 FY27, Beating RBI Forecast Despite El Niño And West Asia...",
    "options": [
-    "Moin-ul-Haq",
-    "Economic",
-    "Malaysia",
-    "Pension"
+    "Documents",
+    "Night",
+    "Accelerates",
+    "Review"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “India’s GDP Growth Accelerates To 7.9% In Q2 FY27, Beating RBI Forecast Despite El Niño And West Asia...”",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeDUwMkJDUDhndmpxeEZxcmNraUJlYU9VV3VuUldvVjAwa01fNU11cG9oOHVLaVNScW1wSkMzQzVvM01VTkYwbjkzR3BKck0xU2FPajRfVlVxZHFsQkdELUFOZjZfSmViNks3LUc3RGxnN3dRNnExTXZ0aXVOU0pHdW1HZEZYZ3o5TGVWR0N6eTBaZFhDS3BUZE9jMml0ZjJJUmdEam5sNEFTWVBMM1h0LXk4YVdwdFFqUWhHMkZfSEh6d0tvalFlVHpNQ1l1X0xrSVdzWnpFbE4xS2VKRGZpQ09aZUFBMlZ0SUJid9IB7AFBVV95cUxQeDUwMkJDUDhndmpxeEZxcmNraUJlYU9VV3VuUldvVjAwa01fNU11cG9oOHVLaVNScW1wSkMzQzVvM01VTkYwbjkzR3BKck0xU2FPajRfVlVxZHFsQkdELUFOZjZfSmViNks3LUc3RGxnN3dRNnExTXZ0aXVOU0pHdW1HZEZYZ3o5TGVWR0N6eTBaZFhDS3BUZE9jMml0ZjJJUmdEam5sNEFTWVBMM1h0LXk4YVdwdFFqUWhHMkZfSEh6d0tvalFlVHpNQ1l1X0xrSVdzWnpFbE4xS2VKRGZpQ09aZUFBMlZ0SUJidw?oc=5",
+   "source": "Deccan Chronicle",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "U2 say death of ex-manager Paul _____ is 'incalculable loss'",
+   "options": [
+    "Clause",
+    "McGuinness",
+    "Been",
+    "Culinary"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “U2 say death of ex-manager Paul McGuinness is 'incalculable loss'”",
+   "link": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Delhi _____ 540 Public EV Chargers Across 180 Sites",
+   "options": [
+    "Promote",
+    "Acid",
+    "Launches",
+    "Beats"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Delhi Launches 540 Public EV Chargers Across 180 Sites”",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTTJiYnZDZm1vNlZBdGpVNE1GNThXeGhIa0ZjSkMxSU43SHpFdHQwbG1aOExfc3ItUWwyam90d3BYYlZVNVlRREJaUUlteHNFeVJPYVhiTm8tR2FhOUdCNURWZXU5WTdXUnEzTWhnTjN1TFoxOVdmdjh2ejY3c3ZGMnRCc1FDTzJjWUliYWtITFRRQmhNdTMtSERub3VQOGxaR0syRF9aRlR0dVNCUXVhYW52dk50TjNlaEQxRU8zeElROXVhVjNEZDNGLVByT1NvZ2kxcVZn?oc=5",
+   "source": "Fuel Cells Works",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "The numbers game: Who will vote for and against the delimitation _____?",
+   "options": [
+    "Bills",
+    "Issue",
+    "Exemption",
+    "Authority"
    ],
    "answer": 0,
-   "why": "The headline reads: “Bihar CM announces upgrade of Patna's Moin-ul-Haq Stadium to international cricket venue”",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLTBsU29SQ1hTY01XU3ZXTDlseTJzVVhJanRlaHZRQmNKWUtMV2dQLWpWeGtZV3dXckhnSjlIZHJaSTFlMTVXU3pKdy1qTUFjdVJLVEtUQXFEWkhDYWhfdFFQSEU2UGM5VTdHV2NMajJxRFJMRGlSaEpPYXF6dVJnLU1rVHpTMmc4ZlBzajFfWlA5cE1nY19zeU5Vb2g5bm1DWTVCQmlrZU5aLUFKX0dFUlZTZFhJazlSS2JoZ1VQNmVTY3VZNUVlVHZvMTJXUzlDcnlOcDNVSW5aYm9ZYmtRUlZaLW02ams0QVo1RDQtdS16bG1FaUFmbFh30gH6AUFVX3lxTE4tMGxTb1JDWFNjTVdTdldMOWx5MnNVWElqdGVodlFCY0pZS0xXZ1AtalZ4a1lXd1dySGdKOUhkclpJMWUxNVdTekp3LWpNQWN1UktUS1RBcURaSENhaF90UVBIRTZQYzlVN0dXY0xqMnFEUkxEaVJoSk9hcXp1UmctTWtUelMyZzhmUHNqMV9aUDlwTWdjX3N5TlVvaDlubUNZNUJCaWtlTlotQUpfR0VSVlNkWElrOVJLYmhnVVA2ZVNjdVk1RWVUdm8xMldTOUNyeU5wM1VJblpib1lia1FSVlotbTZqazRBWjVENC11LXpsbUVpQWZsWHc?oc=5",
-   "source": "ETGovernment",
-   "cat": "policy"
+   "why": "The headline reads: “The numbers game: Who will vote for and against the delimitation Bills?”",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnJiOFU0WFYyZVBCaHhzVzJWc1FFS2dLbVFhZm5oRERLMTBZT242YU9jYUE4NWZtdi1aVHVSbVlQLUl0VUxGdUU2VG1wWGVmRTFtTmpPeEVfRndSaXF2dGpkc0FxUndXTnpYTVpWQTB0NFVsaEhadG9zWl9wdFpZNzVDQmdVM2ZLbGRXTVdzOHk3SUFBcTNRN3dqa3M5WXFSLTZHRnJqbw?oc=5",
+   "source": "The News Minute",
+   "cat": "parliament"
   }
  ]
 }
