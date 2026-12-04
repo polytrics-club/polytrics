@@ -1,79 +1,79 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "What we learned from _____ Huang's tense Senate hearing",
+   "quote": "The Micro, Small and Medium _____ Development (Amendment) Bill, 2026",
    "options": [
-    "Scarborough",
-    "Japan",
-    "Jensen",
-    "Entrenchment"
+    "Enterprises",
+    "Asia",
+    "Nifty",
+    "Kyiv"
    ],
-   "answer": 2,
-   "why": "The headline reads: “What we learned from Jensen Huang's tense Senate hearing”",
-   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "cat": "world"
+   "answer": 0,
+   "why": "The headline reads: “The Micro, Small and Medium Enterprises Development (Amendment) Bill, 2026”",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FZTBOb2xsNFIxaDFIei1YaU1ERnZwbW5pa3BDcDJhVnZmaEF3clJKVGFMcFJLYTJMeWtIb2RPclZNZXdLMGt0ajJPNTh5NS1wTS13bG12VU9rOUE3UmZhVG9oN0dPbHZ5ZHFJSVk0MVROeFVuUGtn?oc=5",
+   "source": "pib.gov.in",
+   "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "'Turned a blind eye': SC slams _____ govt over DLF's The Primus project, orders audit",
+   "quote": "RBI MPC Begins: 7.9% GDP Growth, 6.09% _____; Will RBI Raise Interest Rates?",
    "options": [
-    "Moves",
-    "Haryana",
-    "Class",
-    "Senate"
+    "Given",
+    "Inflation",
+    "Uses",
+    "Union"
    ],
    "answer": 1,
-   "why": "The headline reads: “'Turned a blind eye': SC slams Haryana govt over DLF's The Primus project, orders audit”",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEZQVEhNa1Q5ZlMxWU83RllMdF9WZGNHQTZxdk1ZSEY1ZllOaUFYUWFyTmdjcnBpMEktN3RpZkg1RjZESGFueGVBRHBhOHQyWmFCdjhmM0RlRUxsWEJDWjh6dllHOHppTUJ2SnRRTGUwQ3BVN0wyV1RlbFBhSENyQmNKU2lxTEtTRjB3Ny0tMzVuLUx0MjI2V1A1SFJuVDlyWlJ5aDJXeGhOb0tzY2xYczlnRGVKOXdpMk85N2JzRFF5MU11TlhhY1AxbXRRZ9IB2wFBVV95cUxQbHptSlVzR0JZMm1NQ0xxaF9ONmZFaHliRk55SVJydE9sTHVRbzhWTFpQWGRpR2JFUUctZmlzd3k4NTJUVjVkcjAyZnhTbF80eUdCUW5Ia2tPeUp6SHlzSl84SDdkQldxVWphZ3RkS19RY3JkeUxwRHN6VnFzZEJPRG5tanBoRko3al9VNWdrN3UwR2FVcEpGSWV3dW96TGZTNk5TTUtPdkpSS0swN284YXBtRlU0TEM0aWwxYjZlSF8wbXc4WFhSTlY4enNCQTdWeXBJdDl0emhGRW8?oc=5",
-   "source": "The New Indian Express",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "RBI MPC December: Another Rate Hike On The Cards? Here's What _____ Expect",
-   "options": [
-    "South",
-    "Economists",
-    "North",
-    "Micro"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “RBI MPC December: Another Rate Hike On The Cards? Here's What Economists Expect”",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1g3OVZhdEE5WExxaHJrY01tQ1VyU2R6SERHcGdkVGNvT3dZUFNSZUtYZTBDRDFtY3NvbGdobTN6ZG5OUDI2SmQtTkxtN3Fqa09QVzRuUG9ZNUE0ME9LQks3TFR0SlJhdnFwWm5EbFpYOXFGYW96Mmd0c0J5Z1JQczByVlk0Yy1CZUxqMlFqMEROZmhBRllJQm80MVhLVW5SMnhpeThuaDU1bThPMERrdnZiQ2t2cUY3Q3QweHFiektpSkFCQWotNldpTlpjOEFzYXp1Z2pvZ1NIdXRLaThUR01R0gHnAUFVX3lxTE5jLTNVRVNGQ1psckVGVUtVRzg5cl9mRkMycG1rR1F4T3pHcHpWakg4bUF6dVUyLXNESkptcDIwQy12RlMweG1NWWpQbVRqRHlob19XQ3JzNkNmNTdXY1RWQWZzaDNCUzhoYzBCN1B3bkxnY01rckh3N2RaNlpBVEIzdWR0MWMyN2ZrUzZqWkVzd3g5VjlLRGExSkQ2MFdzMDMwMDVXYVRwTGU3dzZjUGRBeEJpbE5QTGsyazkzRnlpTy0xVHIwMEVIOW5OVktWRlJpczdhZWlqaEJmVjRLX2xsX3k4Z1FpYw?oc=5",
+   "why": "The headline reads: “RBI MPC Begins: 7.9% GDP Growth, 6.09% Inflation; Will RBI Raise Interest Rates?”",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcHFNMWRrNVIwX0dnc243YzdjSW9YUFlLczRBR1NuYjZlOU1MWDliVEdma0lTVF9GajE0XzdYSWlYdW9EdWhHeWIzNE1hbUlGS09MWWhBbHRRSm5Dc05yOFROZDRiUVN6dWRpRVA1Y3dQSkVRYW5sUy1FTmlwR0dwNFJaZ1Y5eVE5bW40bVVJNXNtXzZVUmdqeEFsaXpfUmMxQVFCYzdXQVA5eEJDODdZWk11Z3pUX2NfOTc0NjdZUE5YczZHN3JiU2RjQzFWeVQtYnQ0QklaSmN6bVdLclFN0gHkAUFVX3lxTFBoLVpPRFlfNXQ2MnNjQ0ZsYXhXUlBQY0lMR2VsZnBCYVFpcjRrZGFaZ2dWTTJSMThCV2NGSDk3NmZZWVVfRTFtSTYzUlAyUmZObmw4NW9MLVlOQWNua0JzVkNCM2x1Sk5jMHBzVHNMcTJ5M05tLXd0ODctbmplOV92XzczYWhDR2tDRmpOSlE0SFhOMlktamJ4YW9SV3FuUmM5ZmxhSm9xQ3ZabjlsTWF1MXRMSFctV1BQRWd5UWM0Sl9zY3BSVW9IOW00Q1FsNkVjMndjVFBzcUNFdUREVVd4M1BNag?oc=5",
    "source": "Times Now",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "The New Era of Indian _____ and Allied Sectors",
+   "quote": "South Asia in 2027: _____, Trade, and Regional Security",
    "options": [
-    "Incantation",
-    "Elections",
-    "Five-Year",
-    "Agriculture"
+    "Geopolitics",
+    "Form",
+    "Manorama",
+    "Applications"
    ],
-   "answer": 3,
-   "why": "The headline reads: “The New Era of Indian Agriculture and Allied Sectors”",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
-   "source": "www.pib.gov.in",
-   "cat": "policy"
+   "answer": 0,
+   "why": "The headline reads: “South Asia in 2027: Geopolitics, Trade, and Regional Security”",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGlVd1VEQjA1ZjI5OWlkbHVQZ00yVTJsT0VUbEI3UmZBRVRNVDFXNWdTaWxiemh1NElneDkzSjJVNDFtUnBGNWF5VGVITDVYZGs5M18zWUtGOHpsQjhzOE8tZ1pXUUJwZW42eVpmMzhGLTJkRFF2aXlyMVNYcHVrS1oyMVJDUlBGalRKZXl3?oc=5",
+   "source": "Asia Society",
+   "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "UP _____ 2027: ECI Announces Colour Candidate Photos On EVMs, Mobile Phone Deposit Counters At Booths",
+   "quote": "Supreme Court Rejects Plea Challenging _____ Of UP Assembly Constituency",
    "options": [
-    "Evolution",
-    "Challenges",
-    "World",
-    "Elections"
+    "Completed",
+    "Delimitation",
+    "Eligible",
+    "Components"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Supreme Court Rejects Plea Challenging Delimitation Of UP Assembly Constituency”",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2NCT3ZUSGRrTnUwSWJidXFXQl80c2tfSnJ5WTRZenNORENsT3ZESWJPbU1WMWd4aUllREhiUHBVTEstR0VzSG9qSm42VGtJV2MxODgzWVAtM1F0WFNKNnFZNkx1MXFDWVRXWFB4SFY3YldwVEthcmdpZlZWd3JuQ2htckZJRVlZRlNrS1B5ZnlZZmFtM1FvV2NlVXdrS2E4aU5Td0hNeVVGbnBlT2JuUktmSm5zekEwbU0tNHV5cGJIUkxjRjRBXzZEaTBuR2tXLXJFUW9VZTAwb09VRzEteTlDcU1pR2RvNUZnemNEUk9hbUU3Sk9IWExNQmRGOEN0MFExbThYMURnSTkxQThQaNIBlgJBVV95cUxPSWtURVgtYUIyd1I4Qmh0MUJuZXRINEx1M2NaaUtRRmtzNzlQSEE0VzRXNWJqQ2J4RDVwbXVSLW82RXQ1aUhTYUJ4N2tfZFVUMFJEdW5GNnJBUk9OX3VDc0lOUWszSVFxY3NYVFVub1YxM0FoTG1KTkhlbFNxcjZhZDhXOUFYdWdCZ29oS1RuazJzN3BpLWdXS1JXRmhEOXFiTS1ocU5Pb05yZ1JqVGVJNEdkUWlwRXExQzU0TDR3MTVHYmFkZDljdEFnUjJ5dDdkbUtvODhGMDN6YUdWY2JrVjNBR1h6T0hReGh3MklIOUQ4UnFmQ0dscHg0YkhMaUZoTkRxU0tHOVJhY0RoZWRnNDZRc1VQdw?oc=5",
+   "source": "Live Law",
+   "cat": "courts"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "'80 lakh duplicate voters': Akhilesh Yadav's SP urges Election _____ to verify UP rolls",
+   "options": [
+    "Paves",
+    "Mailer",
+    "Billion",
+    "Commission"
    ],
    "answer": 3,
-   "why": "The headline reads: “UP Elections 2027: ECI Announces Colour Candidate Photos On EVMs, Mobile Phone Deposit Counters At Booths”",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZFdtZDJGdlFxOVpkbFZsTW01dVdzUDRWX1Z6LTgwY3htbHJzN2hBaTFVdU5xN2NKeUJSaTBwSkFCOUdITU93Y3F1T1JreWpzY3laTjdhMVhEaThpcXg3SUtZRW9MNDZQUlNlY2tLdFdKYWltdWdVUUhaTk45RXhkNTNIOFdfRkk4LXRFWTFSbnBFbnM0VGhEQXVLOGNKdzZnbmJlNGtCWUFhVVU4QnB2WnY0N1REOXdvWFpkMElmM05HNDJFY3VzWHp4Ml9LblNwYkpuWFRjbGRqTURtY3FSR3l2Z9IB6AFBVV95cUxPZVgtam4zQmZOS21hLVU5Q3k3NzZ5cVREbVg4eE9ueVJMU3gtUnJKYVZ5TzFkNVdRekFlUXQwaV9oS0N3VVZfWlhRb3Q2TklVREFaU3hCOGI3Vzhqank4TE9wOG90d3Z4SDNvRExfUFotTnFhTXdJYlVIRGRMSFFMQUhoMkl0MFZ3OEwyUU80RmotYVNxd2lJcmxLd3F6NjBKZVd0YW1RTUdTSkV6eHYwSjBHb0tTbUtuQXZRMGYwSnRpUGNubjVCZlNDQ3FUQTJsY09RemVwRG1JVXI0M1RDaGY5MHVFd1Nj?oc=5",
-   "source": "Free Press Journal",
+   "why": "The headline reads: “'80 lakh duplicate voters': Akhilesh Yadav's SP urges Election Commission to verify UP rolls”",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXo0NjFzXzJJd2J2akhxbkZsNENvWDVqUm9tbDVxeWFLbUNkREwxQWlUTXNVTHZWaXpPQ29MNjNGNEs0dDJxRmcyclZBRW5wYVlQd1VabjBIYVJRVUI0Q0VWZWd2WHNodnRKSUVNY1NZdVJ1ekdLU2hpajluMGVBME43MjJ6LUg1cTNLRzhHZzhvUHVUblFMTXQzd05DVXRNMUhnSVVFam1SUdIBrwFBVV95cUxNUUdKMDBRS2x3SmxCUVdyeHVTMDkxNVMzcGZsUXJBRktzMm1ILWM1UklFSUczMGIxeG42eVdsaS1mbi1wOTY1bUdpcGFkU3JDWU8zTXZoR1E5OXZBQlpwWEhaaVNLS1BUNzNTNGNPU1JESUtRdWswem10M1picFk0V0U1ZFZSUE5YRXRJOFdYclUxV3d0S3plMkhCbnFCX3ZuMXkwbjJxR2xOZkM1WTNv?oc=5",
+   "source": "Mathrubhumi English",
    "cat": "elections"
   }
  ]
