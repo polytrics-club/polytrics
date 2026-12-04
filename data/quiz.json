@@ -1,80 +1,80 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "North _____ and China pledged closer ties in Kim's first state visit",
+   "quote": "What we learned from _____ Huang's tense Senate hearing",
    "options": [
-    "Kashish",
-    "Members",
-    "Korea",
-    "Viksit"
+    "Scarborough",
+    "Japan",
+    "Jensen",
+    "Entrenchment"
    ],
    "answer": 2,
-   "why": "The headline reads: “North Korea and China pledged closer ties in Kim's first state visit”",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "why": "The headline reads: “What we learned from Jensen Huang's tense Senate hearing”",
+   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "India’s Progress towards Poverty _____ and Inclusive Growth",
+   "quote": "'Turned a blind eye': SC slams _____ govt over DLF's The Primus project, orders audit",
    "options": [
-    "Reduction",
-    "Liquidity",
-    "Fertility",
-    "Rajya"
+    "Moves",
+    "Haryana",
+    "Class",
+    "Senate"
    ],
-   "answer": 0,
-   "why": "The headline reads: “India’s Progress towards Poverty Reduction and Inclusive Growth”",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkF4QmhsSzhKaFlOYjk1XzJQU1VDVk5oQlA1X1Nwcms3T013M2c5Q0xUWjBKanVkN2ktOGhodUNOTDFDOGxRRzRPM2k4M3pKWDQwYUlsV1hfNGVpMXpHQ29WckNYMzJyMkFKZlJ3bG92b0dGTmFKUlR5UDBKTnNvdDl4b3p5YXc?oc=5",
+   "answer": 1,
+   "why": "The headline reads: “'Turned a blind eye': SC slams Haryana govt over DLF's The Primus project, orders audit”",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEZQVEhNa1Q5ZlMxWU83RllMdF9WZGNHQTZxdk1ZSEY1ZllOaUFYUWFyTmdjcnBpMEktN3RpZkg1RjZESGFueGVBRHBhOHQyWmFCdjhmM0RlRUxsWEJDWjh6dllHOHppTUJ2SnRRTGUwQ3BVN0wyV1RlbFBhSENyQmNKU2lxTEtTRjB3Ny0tMzVuLUx0MjI2V1A1SFJuVDlyWlJ5aDJXeGhOb0tzY2xYczlnRGVKOXdpMk85N2JzRFF5MU11TlhhY1AxbXRRZ9IB2wFBVV95cUxQbHptSlVzR0JZMm1NQ0xxaF9ONmZFaHliRk55SVJydE9sTHVRbzhWTFpQWGRpR2JFUUctZmlzd3k4NTJUVjVkcjAyZnhTbF80eUdCUW5Ia2tPeUp6SHlzSl84SDdkQldxVWphZ3RkS19RY3JkeUxwRHN6VnFzZEJPRG5tanBoRko3al9VNWdrN3UwR2FVcEpGSWV3dW96TGZTNk5TTUtPdkpSS0swN284YXBtRlU0TEM0aWwxYjZlSF8wbXc4WFhSTlY4enNCQTdWeXBJdDl0emhGRW8?oc=5",
+   "source": "The New Indian Express",
+   "cat": "courts"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "RBI MPC December: Another Rate Hike On The Cards? Here's What _____ Expect",
+   "options": [
+    "South",
+    "Economists",
+    "North",
+    "Micro"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “RBI MPC December: Another Rate Hike On The Cards? Here's What Economists Expect”",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1g3OVZhdEE5WExxaHJrY01tQ1VyU2R6SERHcGdkVGNvT3dZUFNSZUtYZTBDRDFtY3NvbGdobTN6ZG5OUDI2SmQtTkxtN3Fqa09QVzRuUG9ZNUE0ME9LQks3TFR0SlJhdnFwWm5EbFpYOXFGYW96Mmd0c0J5Z1JQczByVlk0Yy1CZUxqMlFqMEROZmhBRllJQm80MVhLVW5SMnhpeThuaDU1bThPMERrdnZiQ2t2cUY3Q3QweHFiektpSkFCQWotNldpTlpjOEFzYXp1Z2pvZ1NIdXRLaThUR01R0gHnAUFVX3lxTE5jLTNVRVNGQ1psckVGVUtVRzg5cl9mRkMycG1rR1F4T3pHcHpWakg4bUF6dVUyLXNESkptcDIwQy12RlMweG1NWWpQbVRqRHlob19XQ3JzNkNmNTdXY1RWQWZzaDNCUzhoYzBCN1B3bkxnY01rckh3N2RaNlpBVEIzdWR0MWMyN2ZrUzZqWkVzd3g5VjlLRGExSkQ2MFdzMDMwMDVXYVRwTGU3dzZjUGRBeEJpbE5QTGsyazkzRnlpTy0xVHIwMEVIOW5OVktWRlJpczdhZWlqaEJmVjRLX2xsX3k4Z1FpYw?oc=5",
+   "source": "Times Now",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "The New Era of Indian _____ and Allied Sectors",
+   "options": [
+    "Incantation",
+    "Elections",
+    "Five-Year",
+    "Agriculture"
+   ],
+   "answer": 3,
+   "why": "The headline reads: “The New Era of Indian Agriculture and Allied Sectors”",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
    "source": "www.pib.gov.in",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Assembly elections: _____ voter turnout crosses 62%, TN nears 57% by 1 pm",
+   "quote": "UP _____ 2027: ECI Announces Colour Candidate Photos On EVMs, Mobile Phone Deposit Counters At Booths",
    "options": [
-    "Outnumber",
-    "Dues",
-    "Street",
-    "Bengal"
+    "Evolution",
+    "Challenges",
+    "World",
+    "Elections"
    ],
    "answer": 3,
-   "why": "The headline reads: “Assembly elections: Bengal voter turnout crosses 62%, TN nears 57% by 1 pm”",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaU1KZjFhRXg0Y1BEN3ZjZVdRdzFna1BUUC1jSFlOSEJYWlpCLUJLQXJNaFBIa1BkRGdVajh5SXh3X2VBU0hweXFUOUQ2OVJHUXB6ZFhWNXFpa20wZnQ4RGZSTFhkeE4wMFNBQkpaUzlVaTVCN2g2SEJDQjg4VnM0WXc2Y0N4Nk1MNGhLWndnZThEanM?oc=5",
-   "source": "DD News",
+   "why": "The headline reads: “UP Elections 2027: ECI Announces Colour Candidate Photos On EVMs, Mobile Phone Deposit Counters At Booths”",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZFdtZDJGdlFxOVpkbFZsTW01dVdzUDRWX1Z6LTgwY3htbHJzN2hBaTFVdU5xN2NKeUJSaTBwSkFCOUdITU93Y3F1T1JreWpzY3laTjdhMVhEaThpcXg3SUtZRW9MNDZQUlNlY2tLdFdKYWltdWdVUUhaTk45RXhkNTNIOFdfRkk4LXRFWTFSbnBFbnM0VGhEQXVLOGNKdzZnbmJlNGtCWUFhVVU4QnB2WnY0N1REOXdvWFpkMElmM05HNDJFY3VzWHp4Ml9LblNwYkpuWFRjbGRqTURtY3FSR3l2Z9IB6AFBVV95cUxPZVgtam4zQmZOS21hLVU5Q3k3NzZ5cVREbVg4eE9ueVJMU3gtUnJKYVZ5TzFkNVdRekFlUXQwaV9oS0N3VVZfWlhRb3Q2TklVREFaU3hCOGI3Vzhqank4TE9wOG90d3Z4SDNvRExfUFotTnFhTXdJYlVIRGRMSFFMQUhoMkl0MFZ3OEwyUU80RmotYVNxd2lJcmxLd3F6NjBKZVd0YW1RTUdTSkV6eHYwSjBHb0tTbUtuQXZRMGYwSnRpUGNubjVCZlNDQ3FUQTJsY09RemVwRG1JVXI0M1RDaGY5MHVFd1Nj?oc=5",
+   "source": "Free Press Journal",
    "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "RBI _____: 90% of economists see 25 bps rate hike; GDP growth forecast may be raised",
-   "options": [
-    "YES",
-    "TN",
-    "MPC",
-    "II"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “RBI MPC: 90% of economists see 25 bps rate hike; GDP growth forecast may be raised”",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHlzeXJ2aE95ejVCbWxldEZfY29Ib3Z4U09aNWFQQ2x3RDVPQXgxQWk1MUFGZk9QcENpU1BTd2FCV1RDdUFWU1d3YWk1eDJ5YXFjQ1VNLVZsaWpHTXJJa2VwUDA2aVBQaER0ZkY5TFF2UWkxUUk1azhRc1lTR0NldVpQZTZ6SlE3cUEyb2tPX3FXdnQzM29vUFhHbUY3RGVjZXRKcTF4NXQ2YzUzRXpPTElQazhlUFHSAbwBQVVfeXFMUExobzc1bVFEeTlzYUtNanBvNlhvZ21YbWYwTXNTVHVCU3BTNXN4b09DajFSNmo0MzdXRHFlempZSkl6LVRHcTJtN1ZIeUdfazNYSHpEOHowY3prbTRpcnp4WkxqUTJqSE1nT0s1UG9yT2JjenBZVkpTa1EwZjBRenpfTGgwUWpLSnFGczk0VS1iVHk0TG1zUE0zYTNuOHRrTEEyVnJwck04bFFKRmZ0WlRDNVR1UmttbmU4LVg?oc=5",
-   "source": "CNBC TV18",
-   "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Special _____ session on delimitation: Rajya Sabha adjourns till 2 p.m.; 16 hours allocated for discussion on bills",
-   "options": [
-    "Dignity",
-    "Parliament",
-    "Contract",
-    "Play"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Special Parliament session on delimitation: Rajya Sabha adjourns till 2 p.m.; 16 hours allocated for discussion on bills”",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeURLLXF1aEU0MkloYzRTYUdSczBGWFNfcUNWRXJpSldlRmlxTTlSZzdwaEtzQWZsRERVTEY5Wk1Yb1dneGVSX1V1UTJYbXNsZzRmNWN4MG1xOTF2Tk5meVRoQU9IYThsekdGRXNDSWFQYldtb2pmT2pjaUlmbHVoSTdnekZwUGtiYjY0QjB4TVgtVmRPaTZRSHlkamFiUHNRa0ZOX0gyMzBKMXNmSklvVWRXWERuXzdsUzkza3UzVktzOWpoTDduRXFKUUh6U0tFWEMyY0lDUzE3TGsz0gHjAUFVX3lxTE1zLW9YWWgwTFM4MEhqRmtOTUduNFhLNi1Xd3A4Y2VyNjZYREZPTG9mVll6cUFIMGZkU3pUUFdNYXJ0QUlzLTQzYkwxM1l4emxDRDNGbTFsX1NZLU5tTE91UElkVm1wTHlxTmRLeDluQnJtZFdDSFU0ZDFna3BMeUtxODBMeE1DRlB5bVV0dEYxOWcwc2ZlaUsxRVdDNzRoMmtlbWdoRVp3by1oRW9sYmVPV21aMWVGMEdUZy1oT0VYOGNBXzcwb1plQ2ZLZUc3bUg0WGo0XzB2WkttVHdldDVuV25v?oc=5",
-   "source": "The Hindu",
-   "cat": "parliament"
   }
  ]
 }
