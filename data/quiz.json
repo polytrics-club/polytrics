@@ -1,80 +1,80 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Luigi _____'s lawyers ask for 25-year maximum sentence",
+   "quote": "Subsequent payment of stamp duty cannot validate photocopies for secondary evidence: _____ Court",
    "options": [
-    "Form",
-    "Mangione",
-    "National",
-    "Fiscal"
+    "Supreme",
+    "Intervene",
+    "Madras",
+    "Upcoming"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Luigi Mangione's lawyers ask for 25-year maximum sentence”",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Glass industry seeks assured natural gas supply and stronger pipeline connectivity from _____",
-   "options": [
-    "Kept",
-    "Case",
-    "Centre",
-    "Murder"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Glass industry seeks assured natural gas supply and stronger pipeline connectivity from Centre”",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZG9taWN2aDR5Z3cwSzlVWGR1ZlpQeHB6SzRHc3RVVzYzQ2EySll1MmVscnNxUm84TldweUg2XzBwOWVkREp4dzNGam5BOGZVOXNIbmloTUh0X3ZHTVJkTzFCYlluYmxxN3QzVkJoS0FNYUNTRkZlZXhkSUR4Mm5ydFktbGk2b2ZGWUlYa25YLWlWNjFjVDBDSmJaU3FacXd0QmIwOFoyWl9QVmdFQVRESWVwaURFM2dESHVvcHFCakg3VVZQTnh4U1VRVl9Oa2hOTWtCTm5tRzN5WWEtMERzZGFRai1qMURrY3dCdUY0SFl2YkdrQV9R0gH8AUFVX3lxTE5Memw4bGRzOXRoR2tjWGZKS1RoWWcxalZFaC14TTlVVEg3UU1SQnMxeURDeEVLbmRBZVd1eHNyLV94ZndBc1BRZnBhZzV6ZEIwMHBDa3BJczlCdU4zV3RxV3doVkRQRVNyODdBT3daV2Fncm1FU284eXJYaUFMZ0VmQVRtc3NDSzVGbFVVeFowdDREbVFiSUpISFhsZG5hVFV2RjNEYkd3emxSaVVldHFIaGpKUGFWYXFsNkNXOGRLY3hPRldZU3JIR2ptS2I2dHhMWXM5V1dCUUw3TzZOUGlwNXRjQ2VjNWNRdjBGbjQySmNFM2xKMHByaGY1Uw?oc=5",
-   "source": "ET Government",
-   "cat": "policy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Vanchit Bahujan Aghadi Leaders Lodge Complaint Against Shah’s ‘_____’ Slur",
-   "options": [
-    "Sitharaman",
-    "Govt",
-    "Perversity",
-    "Kathmullah"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “Vanchit Bahujan Aghadi Leaders Lodge Complaint Against Shah’s ‘Kathmullah’ Slur”",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnJqLUt3dUktXzJqM2prWUpickpPVEQ5Y0lhdU9WS3NyTFFIWTVfYVBQTW8wdmp3anJHSjREYS0yYVRGT0I4ajcwMkc1OFlDYW9POGY3Sm9NWmduR1ZPNWFmcmxjTm14WDJrcVhRdDVWa0VZZHFhak9YU0laaFZnemJwZnVhTk1RSklUZmQ5SGZjRVJURmRxRjBINWdEUERsVTdBYQ?oc=5",
-   "source": "Clarion India",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "'We thank Supreme Court for respecting sentiments of devotees': PM Modi hails lighting of lamp at _____",
-   "options": [
-    "Household",
-    "Thiruparankundram",
-    "Appointment",
-    "Charges"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “'We thank Supreme Court for respecting sentiments of devotees': PM Modi hails lighting of lamp at Thiruparankundram”",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHNpd1F2N2lfRURuTFhoWkNYOEdlSnZ5WUdWX29PdFItYmVlNTBVU3hlRERiU0NlcEtNamR6ek5VQnRJXzVicEZvTmwtNjZEV1E4cUdIaGdXVUNxREw3LURVem5IUnRCMEU1SE1BejlKWExGdElmMS1zMnEwaThZZ0taVDI4cDRQdnNlYy1iTWVNLU44Sjk0dVd4Z2pkaW9ob2w3c3E4UlhTZGE0WWJTRllxQm5tSHdxaC1FNXBTRzJqTFRPTlNuc2swY05WMW43Z0FtY0pxUGI?oc=5",
-   "source": "Public TV English",
+   "answer": 0,
+   "why": "The headline reads: “Subsequent payment of stamp duty cannot validate photocopies for secondary evidence: Supreme Court”",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVW1nMkRtZTl0dFhJREhTMFgtWXd4aHFLUGEtdVphLWJNOVRkWG1OT2pDamc1WENQNFBuT1U1MkNPZHAyMUxfTkw0QzAxelMwQUVSWmhvLWJyYXhvQVhIbWZsZEdsZTNZN01jZi1qUUFVdGFpdFFNbFAwckpCNE8yX2xlM2lpMjNSaUtCanQ3ZmkxcHF1eEMwemYwV0txZ3ctYlUtTDF1NDB4SXBkeU5UTXBaZXU5S1BqMTJGZEM2NU54Q2JXYnRTV1RWWEtSZ250Qk84aW5EQQ?oc=5",
+   "source": "Deccan Herald",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Richest States in India by GDP 2026: Top 10 _____",
+   "quote": "What 193 countries tell us about India’s _____ Bill",
    "options": [
-    "Ranking",
-    "Youth",
-    "Loan",
-    "Sent"
+    "Shoebill",
+    "Earth",
+    "Revision",
+    "Delimitation"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Richest States in India by GDP 2026: Top 10 Ranking”",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUUlqOUZ2VU8ycE1Gb3paMkZLSm9ndXY0OVZNeHo2ZWJoV1AwdTNLS2h6cEtnOUlJZWticGtFRWZKVGY5MnhhQzdzRlNJT3F1ZGJXRXNtcTJzYm9nSkF3a3hTLUlDcllIcUlVdEtRTlY?oc=5",
-   "source": "Business Outreach Magazine",
-   "cat": "economy"
+   "answer": 3,
+   "why": "The headline reads: “What 193 countries tell us about India’s Delimitation Bill”",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlpfc2s0QlJJWm42am9TRnJfeUEtVFFndERtdUtaNTkydk4xSXhXQXhTZUFMVElERnNHQ0RDaU5HTnJtZ1hBQlhPSlRnT0VPc0ZaQXRMZXM4akowODNsNWMtekdEVVYtSTlCQk1nWFFQdGZzei1HbWtPX2RDMHk4MUNRUnpnUkNWSFdjRWtjS0bSAZ4BQVVfeXFMTjZGZGpZZHhOTHZvLVN5QWxmRUROa2FPRVRCdnk3QlB4cG5XemZfNmZMeUpwNHRBMHBmQkdFODBIUm5wT2ZSYTJPZW51UVo1bFNFTERNLXRYZW5odWl0RUJqMGZwZXZIaTA0dldRVmxBcWZ6bkJxejJqVzdrRVZHTG4wQnNEaENUemJ5ZHFvWHg0eGpJQXAzNG12ckZSZlE?oc=5",
+   "source": "NewsGram",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Enabling Scientific _____",
+   "options": [
+    "Mills",
+    "Aspirations",
+    "Focus",
+    "Response"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Enabling Scientific Aspirations”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxTGo3VExCZXhyMjYwWThMLXR5b1JUb3B3b0liek5wVjV1TnFuWEVva3BWYmg3VHhqN0ZXMWdRTnJ5cVlYT2pkYWRNSGpjVHVNRDlxMXZkaWNvZ0o3MU5DODJLenZOSWR4M0NN?oc=5",
+   "source": "www.pib.gov.in",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Climate, geopolitics and island capacity define post-Port Vila tuna agenda: _____",
+   "options": [
+    "Chennai",
+    "Appeal",
+    "Tamate",
+    "Common"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Climate, geopolitics and island capacity define post-Port Vila tuna agenda: Tamate”",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmNSRzZVQUVWaW91Q3MxdzF6dk5mc3hKS2tnMzBTSVh0N3F4Wkt2WW1JNXZodnpYaGkxcHpuOGFKWG1qa2cwdGdOdmRIVTVfZHhmc0c0Q1NkbWpsdmFvY3dkZzI4VGxpWXFWUUk5ZFUyYTlUM19weW04ODJIelBfeUFVOG5yNlNsSEhFTTR0cHc0Q1BsYXlZc0dxODJoNTJOSGltbHNkb3A4U2dBNW5ZZUNNWVI3ZkpJOEx5Mg?oc=5",
+   "source": "Islands Business",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Bengal polls: _____ today in 15 booths in South 24 Parganas",
+   "options": [
+    "Climate",
+    "Credibility",
+    "Re-polling",
+    "Objection"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Bengal polls: Re-polling today in 15 booths in South 24 Parganas”",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWWdHcU9DTGFaXzJCcTBjOU95dThfbTVkYmEtY2NpeG9hanlXdFZ1SEdJb2JvUVhyRlpHSWsxUkhhd28yX2U2YVdISTJaX0VSY0M2bmdtOGNHVXJmZXhYV2ZKX3pZUjQ0cHVldUN4aERmY25DTFh0Ny1QWlY2LVRYbWtGYVdQZHpRUlRkRFlNSkJERFU?oc=5",
+   "source": "DD News",
+   "cat": "elections"
   }
  ]
 }
