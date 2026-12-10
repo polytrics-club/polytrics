@@ -1,80 +1,80 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Supreme Court allows annual Urs festival at _____ Badusha Dargah with restrictions - India Today",
+   "quote": "Parliament _____ Vote Sparks Speculation Over INDIA Bloc’s Future, Says Mallikarjun Kharge at CWC Meet",
    "options": [
-    "Sikandar",
-    "Bench",
-    "East",
-    "Journey"
+    "Bank",
+    "Bona",
+    "Ballot-Paper",
+    "Delimitation"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Supreme Court allows annual Urs festival at Sikandar Badusha Dargah with restrictions - India Today”",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeFJNalN3Y0NhT2RWcmJpWFRwTlR4b0lCczlVQWtJRWJvcDFNR3dyRVh2SFhNV1FRdU9ld2tHUWhGVS1mRFRqZ1pKWVdBU3lUVFNhUEptbjNsdWtyWFlZSVVIYUI1MGtKajBRa2prNHB6TXhCQ1h1YzhvcjhzVTRHNmx0bE9nbzFXcmRkRUVzb29SQ0Z6SHVaVkhCeWZfOU0ydUJOd3VCVVlGc3hPT3c1UGtTckRhNVRScTU2bjFJNDZCWjU2cXVSTUFlajRNaHctV0RwelRnNnJHckFLLVVJWnM2bHNwSUtzV0lNcGxRY2HSAfYBQVVfeXFMTV9iOGV5WE8tMHNJV3ZzaEZKemROeU5ubzluV3JPWExSdTd2bnI1eFM5OFpsOUNSLTZrXzdvd1pHU2xFanp0a1VYTzJtZUhhMndXOVplUkZZbGxTVExSdXVGWHMwYk9odHJmaThHcVI2b0RDYW0tTUd1dDlhY0FqNnlyaDI1NXA2Q3JvTEEwOWhXUnNyNHpMWi1manUwRklXZVc5UDNYYlV0b3h4U0JVUlZSbExfcEVoaUg4bVRuYkl6X0xHblNGd0xPQkJweHZQbUNsOUQyTUU3eVlGLUVlaTJfNjV1akJCbDloRmJlNUlVLXJKOVZn?oc=5",
-   "source": "India Today",
-   "cat": "courts"
+   "answer": 3,
+   "why": "The headline reads: “Parliament Delimitation Vote Sparks Speculation Over INDIA Bloc’s Future, Says Mallikarjun Kharge at CWC Meet”",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGlCenN4VldXNVVlQzdRZmwtbFFwOFdra1lfejBEalJMVy0zWWVYTHozcV9lQVhWTHdReXZzX1Nod2R1ZzBQanhxcEF0RC1CbDBZRGVvWHV0dHRTdEdreDJxZGV6SzB0Y29aWm5iRW01ZU9scTRKTXlYVE1WZm5tRVNsQ01NY2RxN3ZJYUdaMTVGY1NiVW9RYmFkT0ZiVHZzSnRndHRmYko2dEdSTXc5aExrREFNVjd6U3JPU0cycFBoTFAyd0V2UEJNTk8?oc=5",
+   "source": "Pragativadi",
+   "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Why Is _____ Debt Rising Even as India Eyes 7% Growth? Moody’s Warns of Bad Loan Risk for Banks",
+   "quote": "India Revises PLI Scheme to Boost Medical Device _____",
    "options": [
-    "Residential",
-    "Mumbai",
-    "Household",
-    "Commissioners"
+    "Operation",
+    "Section",
+    "Emerging",
+    "Industry"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Why Is Household Debt Rising Even as India Eyes 7% Growth? Moody’s Warns of Bad Loan Risk for Banks”",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NlpDZXdRSWd6YXBRd2ZkSzRTVHBkYjM0MDdjTWlfSWxCd0U1T2pZR2pKbVI4UjlZazJ3ODgzYVBSS0REM2dZT1E5WHRXZmdUYW44T0Nlb3VFN1I0aHE2YlI5RUNTbVBPVnFQcmczRXlKZw?oc=5",
-   "source": "NiftyTrader",
-   "cat": "economy"
+   "answer": 3,
+   "why": "The headline reads: “India Revises PLI Scheme to Boost Medical Device Industry”",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmR2OHpVcVpDZjJ5WlVSMlB4OENWdU5sWnJvODNtOHByczB0SnJER3B3NDBWMjhHOGlLVnlSNUsydS02dFJ3NW9NRDZ6U3NhMkpqcmMySlJ2MWk3OHgyZ24weDJnNHZtY3FveTdrNC1sUEpFVklucWRuWm14U3Zvd1hmcU5GSEFKV0N6VmNweDNfQQ?oc=5",
+   "source": "Voice of Healthcare",
+   "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "UP BJP demands withdrawal of Election _____’s December 3 order on Form 6, 8 | Hindustan Times",
+   "quote": "ECI team visits _____ to review election preparedness",
    "options": [
-    "Commission",
-    "Competitiveness",
-    "Thiruparankundram",
-    "Persons"
+    "Kapoor",
+    "Diplomacy",
+    "North-East",
+    "Manipur"
    ],
-   "answer": 0,
-   "why": "The headline reads: “UP BJP demands withdrawal of Election Commission’s December 3 order on Form 6, 8 | Hindustan Times”",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjJDUDI1QnZEMGRZeGx1VVRVMy1rdDg5U0d2d1VGTDRGUkt0ZURkY2VWRVNXMEJXNjE4a21Pal8tSkUzM0E3UUs4akVBWjNtNUlERzRtNHkwdGRLV0FqVzh5LWtVcjR4YmVWdE5HVjdrR0htbnIwVWlSMW9ZQWpQamN0bThPTGs4eXd3SjN2a3JZOUlVS25fTy1iTDNkb3NSWDlVenJXNTczUkk3bnBoVmN3RkRMN2tWNUttRloxVG1IVlVaUEFTaDJzQ3FCc04zZ1NQb2pYQWhVa09DNHZvVG11LTdTUdIB6wFBVV95cUxPT2wtM0U1amp6V25LS0JXTkV3Z2pyR05PbEJJR1VmX2pLNF9lNllPN1NQLVBTRTdzR3N1MjQ5N25PU2drWWd0bWRRWlQ5LUJ2Qjh2UGRyZXNnYy1CZEFTU2RKN2tWbUVCZENPenR5cVVJVEZFOUoyNUdEejhLR1I5Ump4VDBWSjhTdFJUd0RQRUViRHR0NVpVNEVMZnF1Rm5yeDBrTFQxNFlKaGh6WXBmMzVrbkc2ZzRTSEhzY1ZHNm5yQ0QwQmM5UjVELW1pUzlhQTQyN1RHbmxNUnhOTUJIRFhWOHRySGFWbnpZ?oc=5",
-   "source": "Hindustan Times",
+   "answer": 3,
+   "why": "The headline reads: “ECI team visits Manipur to review election preparedness”",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXB1WFlNcHNSeWp1aXBHcDBRMGRycEI0blU1U0lDeWU2UHFaTUtOb1MwcWVXa1pYRlhhWnE0cXpxYnJ6VlJ2c2FBNjhyaXU4Ul8ycmpYV1kwUFh6cHhHNENIT0JXNlJabkpsRDR2RkZDQXlXa25xaFFxRjYzbzV2eER3bl9QZFRpZjJ4WC1CU3BLaEVIenFPVEN0SkJGSkNGN3B3em9PeUY4NzkwWFc1RXdqcVdZLUV5dmRxUXB6N25BMzJ2OUHSAcYBQVVfeXFMT1FwdVhZTXBzUnlqdWlwR3AwUTBkcnBCNG5VNVNJQ3llNlBxWk1LTm9TMHFlV2taWEZYYVpxNHF6cWJyelZSdnNhQTY4cml1OFJfMnJqWFdZMFBYenB4RzRDSE9CVzZSWm5KbEQ0dkZGQ0F5V2tucWhRcUY2M281dnhEd25fUGRUaWYyeFgtQlNwS2hFSHpxT1RDdEpCRkpDRjdwd3pvT3lGODc5MFhXNUV3anFXWS1FeXZkcVFwejduQTMydjlB?oc=5",
+   "source": "The Hindu",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Flights cancelled across Japan after outage hits travel software firm _____",
+   "quote": "New York City Mayor _____ apologised for response to subway attack, community leaders say",
    "options": [
-    "Industrial",
-    "Amadeus",
-    "Threat",
-    "Capgemini"
+    "Mamdani",
+    "Happened",
+    "Inclusion",
+    "Marking"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Flights cancelled across Japan after outage hits travel software firm Amadeus”",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "answer": 0,
+   "why": "The headline reads: “New York City Mayor Mamdani apologised for response to subway attack, community leaders say”",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "UP Deputy CM _____ Pathak calls 33% women's reservation a major step towards empowerment",
+   "quote": "Supreme Court on promotions in _____: Old vacancy rule overruled, graduate degree mandatory",
    "options": [
-    "Brajesh",
-    "Zealand",
-    "Classes",
-    "Greens"
+    "Alleges",
+    "Communities",
+    "Haryana",
+    "Hindutva"
    ],
-   "answer": 0,
-   "why": "The headline reads: “UP Deputy CM Brajesh Pathak calls 33% women's reservation a major step towards empowerment”",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOVVLVU90elZHNlNZR1JVRVVmc1h3NlBWSmdPVi1JU29iakpwZWxuSTJMR3JES3R3MEduQkNEN254YXBlaG1ERkNudjM3V29mNFlUQVJ6LWxqMGVWRjd5T3A3djlxeHhJTDd0ZHhKTVEteVdYTUNxXzQyNHFJTFV4M09vUlcxcHo1U2xOU2hwTTVWWUQxcjNUUVFpcVhEY19CZVR3MjJWelczcVJsRjNDN1hrM2lwRUtZdTNTUXFTSnFMVmRSUnFpWkpZR2xEbnkxOHRYWWU1OUpXamQtQTBuT1FoNndSNTJseENBY2xDMGVZWnludWh5Y0tB0gH6AUFVX3lxTFA5VUtVT3R6Vkc2U1lHUlVFVWZzWHc2UFZKZ09WLUlTb2JqSnBlbG5JMkxHckRLdHcwR25CQ0Q3bnhhcGVobURGQ252MzdXb2Y0WVRBUnotbGowZVZGN3lPcDd2OXF4eElMN3RkeEpNUS15V1hNQ3FfNDI0cUlMVXgzT29SVzFwejVTbE5TaHBNNVZZRDFyM1RRUWlxWERjX0JlVHcyMlZ6VzNxUmxGM0M3WGszaXBFS1l1M1NRcVNKcUxWZFJScWlaSllHbERueTE4dFhZZTU5SldqZC1BMG5PUWg2d1I1Mmx4Q0FjbEMwZVlaeW51aHljS0E?oc=5",
-   "source": "ET Government",
-   "cat": "policy"
+   "answer": 2,
+   "why": "The headline reads: “Supreme Court on promotions in Haryana: Old vacancy rule overruled, graduate degree mandatory”",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVHlvX2xQdVR3OTlfZmRwVEhDWlR1Y0lIWnZ6clB2b2RONjlnLWVXR05KOXZtQnV1VGhzUFZ3Ym9SdUpxSURBRUlfN291N21EcGtKcDVfbDlBd2tLX0NxdGoyU3l4SXBrdnEtSFBYLXVmaVpXRVlSZng0Unp0bi1yc3JzWVFrajFCYTVpNWtqV3d4aVc4SW55Sm5pRDA3U0dkMEI2UmNjOU44ZEdURGZOZHhKbzhzLXpka0FHYWEyQkV2ZnQ5YTJMLU9BSlo3SUt5QVJKWHpRQTMwTGdTampQbm4yWFppdVJzcmxHV09QT2hNS0VkdXhteXZTcHlob1dNcF9XQVA0VWhQVjlPdU1lR1YxeFo?oc=5",
+   "source": "Deccan Herald",
+   "cat": "courts"
   }
  ]
 }
