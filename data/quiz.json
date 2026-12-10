@@ -1,80 +1,80 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "FCCB Issue Expenses Are Revenue _____: Bombay High Court",
+   "quote": "Supreme Court allows annual Urs festival at _____ Badusha Dargah with restrictions - India Today",
    "options": [
-    "Fraud",
-    "Swadeshi",
-    "Expenditure",
-    "Imran"
+    "Sikandar",
+    "Bench",
+    "East",
+    "Journey"
    ],
-   "answer": 2,
-   "why": "The headline reads: “FCCB Issue Expenses Are Revenue Expenditure: Bombay High Court”",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckJBdUQ2ajkyQzZQTGJlcE1rekI0Wi1OWFdEdGNUN3YwT0lleDVUWTJqRVpoNklvanhkb0JodWVQdU5wdGQ4Nk9vSFhxNHdrODQ4RUpEem5tVEdwT2VwaVZqdGpSOHdQb3lGZm1NM1J2OG5PdlQtVnJWMzVhdnVWakt1VHpsZ2dlSnVYS2VlNmhWeHdEVDFV?oc=5",
-   "source": "TaxGuru",
+   "answer": 0,
+   "why": "The headline reads: “Supreme Court allows annual Urs festival at Sikandar Badusha Dargah with restrictions - India Today”",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeFJNalN3Y0NhT2RWcmJpWFRwTlR4b0lCczlVQWtJRWJvcDFNR3dyRVh2SFhNV1FRdU9ld2tHUWhGVS1mRFRqZ1pKWVdBU3lUVFNhUEptbjNsdWtyWFlZSVVIYUI1MGtKajBRa2prNHB6TXhCQ1h1YzhvcjhzVTRHNmx0bE9nbzFXcmRkRUVzb29SQ0Z6SHVaVkhCeWZfOU0ydUJOd3VCVVlGc3hPT3c1UGtTckRhNVRScTU2bjFJNDZCWjU2cXVSTUFlajRNaHctV0RwelRnNnJHckFLLVVJWnM2bHNwSUtzV0lNcGxRY2HSAfYBQVVfeXFMTV9iOGV5WE8tMHNJV3ZzaEZKemROeU5ubzluV3JPWExSdTd2bnI1eFM5OFpsOUNSLTZrXzdvd1pHU2xFanp0a1VYTzJtZUhhMndXOVplUkZZbGxTVExSdXVGWHMwYk9odHJmaThHcVI2b0RDYW0tTUd1dDlhY0FqNnlyaDI1NXA2Q3JvTEEwOWhXUnNyNHpMWi1manUwRklXZVc5UDNYYlV0b3h4U0JVUlZSbExfcEVoaUg4bVRuYkl6X0xHblNGd0xPQkJweHZQbUNsOUQyTUU3eVlGLUVlaTJfNjV1akJCbDloRmJlNUlVLXJKOVZn?oc=5",
+   "source": "India Today",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Union Minister Shivraj Chouhan hands over approval letter to _____ CM for 50,000 houses under PMAY-G 2..",
+   "quote": "Why Is _____ Debt Rising Even as India Eyes 7% Growth? Moody’s Warns of Bad Loan Risk for Banks",
    "options": [
-    "Megaspeed",
-    "Copper",
-    "Uttarakhand",
-    "Bills"
+    "Residential",
+    "Mumbai",
+    "Household",
+    "Commissioners"
    ],
    "answer": 2,
-   "why": "The headline reads: “Union Minister Shivraj Chouhan hands over approval letter to Uttarakhand CM for 50,000 houses under PMAY-G 2..”",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQOHN4dEJlTHlGLWVKbHBzZUZDXy1NMXNqeHcwSzd4VWV4SF9CNmJnMU94S0doZFRPb3BNOXBmU1NheGhUX3E2T09pMmlLdWhOY2c1TmQ2LUcyQlp2cy1XVk12OWdMTHF1b1pFeGxOM0RBcE1XcmRxM0hBMTVvOVl2M1o0TjN3Z1Q1bjg3eVoxSTN2Z2pvSXdOdHVZTXhyTklYbkZWNUdDZzZaX2UtS2VZSy1Vd0llRC1IaFR6eXZhcWZQbmpwa21tNk5nLTNLX2wzTGs1UmpfRElQVmFZOXJocXozYmZzVUNNTllLeXUxOHducF9jX0RnVjBxYWRNSUxWUGtVRWxrbXMxX2pFc1FMQUEyUEttQdIBlgJBVV95cUxQOHN4dEJlTHlGLWVKbHBzZUZDXy1NMXNqeHcwSzd4VWV4SF9CNmJnMU94S0doZFRPb3BNOXBmU1NheGhUX3E2T09pMmlLdWhOY2c1TmQ2LUcyQlp2cy1XVk12OWdMTHF1b1pFeGxOM0RBcE1XcmRxM0hBMTVvOVl2M1o0TjN3Z1Q1bjg3eVoxSTN2Z2pvSXdOdHVZTXhyTklYbkZWNUdDZzZaX2UtS2VZSy1Vd0llRC1IaFR6eXZhcWZQbmpwa21tNk5nLTNLX2wzTGs1UmpfRElQVmFZOXJocXozYmZzVUNNTllLeXUxOHducF9jX0RnVjBxYWRNSUxWUGtVRWxrbXMxX2pFc1FMQUEyUEttQQ?oc=5",
-   "source": "ET Government",
-   "cat": "policy"
+   "why": "The headline reads: “Why Is Household Debt Rising Even as India Eyes 7% Growth? Moody’s Warns of Bad Loan Risk for Banks”",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NlpDZXdRSWd6YXBRd2ZkSzRTVHBkYjM0MDdjTWlfSWxCd0U1T2pZR2pKbVI4UjlZazJ3ODgzYVBSS0REM2dZT1E5WHRXZmdUYW44T0Nlb3VFN1I0aHE2YlI5RUNTbVBPVnFQcmczRXlKZw?oc=5",
+   "source": "NiftyTrader",
+   "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for _____ Bill",
+   "quote": "UP BJP demands withdrawal of Election _____’s December 3 order on Form 6, 8 | Hindustan Times",
    "options": [
-    "Delimitation",
-    "Challenges",
-    "Grid",
-    "Gujarat"
+    "Commission",
+    "Competitiveness",
+    "Thiruparankundram",
+    "Persons"
    ],
    "answer": 0,
-   "why": "The headline reads: “Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for Delimitation Bill”",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYzZsY1pHbHFfd1BfaldWLUI5Z0x3ZS1RcWlOUGJCZmxwOHQ4UklPZXpBWlhsaTlmWmxUNUV2UDZUNVg4U2dBX1dFYlR0R0xreTdLdG1PcE5WWFNKU3NzQk81YTNybUI1R0NSSDRpaS1oMTRoTEtMLXYzd2R4NHJuSUVGM0ZiRmFuR0xDLWp5TDQyVmY3RTVlc2tuUXptdGtUQWd4eko2RjBjQTlhUDNTMjFSZTNiZDF1SlowdVBhZG4yMXo2T1JncGZqZHBENWJCYkNucTlPNGxJSXZJdHhucTR4ZlFjM0RYSnltZ3lGNDVzNGl3UnpfWUZWUknSAYMCQVVfeXFMTzIzaHdPQXRPckc1UEg3dEZUbGh4aE8yc3ljQkNRb1REbFd1eDg0eUZMZDB0TXg1MTJuNzhOdHVnRy1MTnZ1N1ItVTBpRTIzR0JQNkJKY0Z1U0tSWmh3SU1YNUh2ZnFycGdFWFp3U1VxVmV5eE5pRVdSV0JJLVlXcG03UDBkMmNwLUFuaVk2RzVDSW1NcWNiY3E5YlVZZmtvdzFLR1F1QTc2MzFxNHlCRG11QUVDb1VZY3QxNTJuc21LYjlaM09JbEpaX1JLQk11Si1rcmpDbWxBYVVWR3FrSWdnVmZpMC1DTFM5bUt6QUpDV1dyUElIaGZiWHU1Skp3MVNJcw?oc=5",
-   "source": "The Hindu",
-   "cat": "parliament"
+   "why": "The headline reads: “UP BJP demands withdrawal of Election Commission’s December 3 order on Form 6, 8 | Hindustan Times”",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjJDUDI1QnZEMGRZeGx1VVRVMy1rdDg5U0d2d1VGTDRGUkt0ZURkY2VWRVNXMEJXNjE4a21Pal8tSkUzM0E3UUs4akVBWjNtNUlERzRtNHkwdGRLV0FqVzh5LWtVcjR4YmVWdE5HVjdrR0htbnIwVWlSMW9ZQWpQamN0bThPTGs4eXd3SjN2a3JZOUlVS25fTy1iTDNkb3NSWDlVenJXNTczUkk3bnBoVmN3RkRMN2tWNUttRloxVG1IVlVaUEFTaDJzQ3FCc04zZ1NQb2pYQWhVa09DNHZvVG11LTdTUdIB6wFBVV95cUxPT2wtM0U1amp6V25LS0JXTkV3Z2pyR05PbEJJR1VmX2pLNF9lNllPN1NQLVBTRTdzR3N1MjQ5N25PU2drWWd0bWRRWlQ5LUJ2Qjh2UGRyZXNnYy1CZEFTU2RKN2tWbUVCZENPenR5cVVJVEZFOUoyNUdEejhLR1I5Ump4VDBWSjhTdFJUd0RQRUViRHR0NVpVNEVMZnF1Rm5yeDBrTFQxNFlKaGh6WXBmMzVrbkc2ZzRTSEhzY1ZHNm5yQ0QwQmM5UjVELW1pUzlhQTQyN1RHbmxNUnhOTUJIRFhWOHRySGFWbnpZ?oc=5",
+   "source": "Hindustan Times",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Dialogue, Diplomacy Only Way to Lasting Peace: India at Global _____ on War",
+   "quote": "Flights cancelled across Japan after outage hits travel software firm _____",
    "options": [
-    "Women",
-    "Death",
-    "Yojana",
-    "Conference"
+    "Industrial",
+    "Amadeus",
+    "Threat",
+    "Capgemini"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Dialogue, Diplomacy Only Way to Lasting Peace: India at Global Conference on War”",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGRrN2tma3dXdkprbXdXdVhkNGN6dkhJX3lsUFZzc2c1ZHUxZnk3VEpGTjR5UHNpUThtVUFjZWF6MXF1SUhSV2pCRzcyRmVMSzd2QUFQbng3OHlLQnpBNVNxNTNjRmNUbWl5MlVqeGVFcXZsQ2FqbXB4eW5wT3l0ZFZEUC0yZlB2eFV2aDlTMWpyMDl3amdQeWhtc19yRzVzR1BBWWZ3bXppV3NiWXc?oc=5",
-   "source": "DD India",
+   "answer": 1,
+   "why": "The headline reads: “Flights cancelled across Japan after outage hits travel software firm Amadeus”",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "RBI's model risk framework: How India is preparing its banking system for the age of _____",
+   "quote": "UP Deputy CM _____ Pathak calls 33% women's reservation a major step towards empowerment",
    "options": [
-    "AI",
-    "SHARK",
-    "EC",
-    "TN"
+    "Brajesh",
+    "Zealand",
+    "Classes",
+    "Greens"
    ],
    "answer": 0,
-   "why": "The headline reads: “RBI's model risk framework: How India is preparing its banking system for the age of AI”",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUGx5WmlnVzlSNVU0bWZ5bExBNHZ1ZjVXS2FXNGJZTjJIMUVQSzhxQjRLTDFZODFYY0NPWE9pODA2aHp3bmJuWm1ISUk1RF9OaEotNWpuclpjOXFlZnROUEtkQkZaNnlHM2dtWk5COS1qUGEtZkpwQ1lvZDVic1RxaDNocjYxX2VwLWIyazdka1dFNURDcWQxZ1ladHNGV0REMzVqWmJ5bnZnODFmWjV0MHBaa0lvVUhQdEU5QkEyTHZXR1h0cnJYVVBNcDB0VWJqRTVDQTNEZDJKanJzdTVuenlSZU0yUzBaWDJYcHR5ZEduOEE20gH6AUFVX3lxTE56ZFZIMW5jVlh0QkFSVHVSeExBVzI4aTFhT2gxcXlGYVZrQ3Z6cVUtVWVTY2hWdHdNUHAyWWd5RUVhRVhqd2YtbUJDYkZNMkRQZmNQVUpMaFUxMnM1SDJHTEM4d3ZwQWJyUE92X1dkV0JiUS1fNlY4Y1JDbjY5STNZbUJaaVhQYzBPQWgtRWZ5N2g5VENoenpKZTFwUzk5RGFyZzFOU2ZlS0xoTk5sUTJiWGExX3VIcmxBeXhGeEU0SlVhZnlIcmNXbktORGxrRktjeE1zdDJBMjJfMm1YSUtSRFBQOV9DREVTWXFESHozcWo4Znl6a1ppYkE?oc=5",
+   "why": "The headline reads: “UP Deputy CM Brajesh Pathak calls 33% women's reservation a major step towards empowerment”",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOVVLVU90elZHNlNZR1JVRVVmc1h3NlBWSmdPVi1JU29iakpwZWxuSTJMR3JES3R3MEduQkNEN254YXBlaG1ERkNudjM3V29mNFlUQVJ6LWxqMGVWRjd5T3A3djlxeHhJTDd0ZHhKTVEteVdYTUNxXzQyNHFJTFV4M09vUlcxcHo1U2xOU2hwTTVWWUQxcjNUUVFpcVhEY19CZVR3MjJWelczcVJsRjNDN1hrM2lwRUtZdTNTUXFTSnFMVmRSUnFpWkpZR2xEbnkxOHRYWWU1OUpXamQtQTBuT1FoNndSNTJseENBY2xDMGVZWnludWh5Y0tB0gH6AUFVX3lxTFA5VUtVT3R6Vkc2U1lHUlVFVWZzWHc2UFZKZ09WLUlTb2JqSnBlbG5JMkxHckRLdHcwR25CQ0Q3bnhhcGVobURGQ252MzdXb2Y0WVRBUnotbGowZVZGN3lPcDd2OXF4eElMN3RkeEpNUS15V1hNQ3FfNDI0cUlMVXgzT29SVzFwejVTbE5TaHBNNVZZRDFyM1RRUWlxWERjX0JlVHcyMlZ6VzNxUmxGM0M3WGszaXBFS1l1M1NRcVNKcUxWZFJScWlaSllHbERueTE4dFhZZTU5SldqZC1BMG5PUWg2d1I1Mmx4Q0FjbEMwZVlaeW51aHljS0E?oc=5",
    "source": "ET Government",
-   "cat": "economy"
+   "cat": "policy"
   }
  ]
 }
