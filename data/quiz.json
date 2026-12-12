@@ -1,80 +1,80 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Parliament _____ Vote Sparks Speculation Over INDIA Bloc’s Future, Says Mallikarjun Kharge at CWC Meet",
+   "quote": "India's forex kitty drops by $802 million to $698.59 billion: _____ data",
    "options": [
-    "Bank",
-    "Bona",
-    "Ballot-Paper",
-    "Delimitation"
+    "MP",
+    "PM",
+    "RBI",
+    "PPP"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Parliament Delimitation Vote Sparks Speculation Over INDIA Bloc’s Future, Says Mallikarjun Kharge at CWC Meet”",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGlCenN4VldXNVVlQzdRZmwtbFFwOFdra1lfejBEalJMVy0zWWVYTHozcV9lQVhWTHdReXZzX1Nod2R1ZzBQanhxcEF0RC1CbDBZRGVvWHV0dHRTdEdreDJxZGV6SzB0Y29aWm5iRW01ZU9scTRKTXlYVE1WZm5tRVNsQ01NY2RxN3ZJYUdaMTVGY1NiVW9RYmFkT0ZiVHZzSnRndHRmYko2dEdSTXc5aExrREFNVjd6U3JPU0cycFBoTFAyd0V2UEJNTk8?oc=5",
-   "source": "Pragativadi",
-   "cat": "parliament"
+   "answer": 2,
+   "why": "The headline reads: “India's forex kitty drops by $802 million to $698.59 billion: RBI data”",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYm5oejRSaC1aTzY4bGlaekVHaWFLTENmR0FQNTFleHFSSHBaU1FFYlNlX01WYmdmdG9JdkswdHh5Y0h5dnVkamQ3NUZxcVdsSzBUU2ZOTzhrbDdMSkxLT2NmNFZXTG9Ga3ZGMnlyWWl0eWp2OFRFdkZFbzZyWXVjNHJNWjQ0OHlhLUJjcU5PaHd2LWptYUtvOFFpaGw3TWpwX0JNaThyUGZRUEg3UDBNTVZqR29IOS14TzVQbFFxMUp2WHRIZ09rd0xZSWRhcHfSAdQBQVVfeXFMT0RXVlc4ai1CWUZUVmFSQ0ROODFjdlpGSWdpVF9EaGhJVENBTDllM3M2NFBQTWFRRXhsajRVYzlDTGY2alN3X09ObDBiZkl5a01DempGY2xodVBBQzhlcWJKa1hoMXBvS1V4SUF0TXJuUDJWazEyWWdQbEptUWN4cFVkVzdPZXJwdjE5a2ZjcE1FU0M5TDZCdnJXLXVfbTExQ1otWmVnOGxmaGExY1lYYThjYU4zTGVTV0xqbnU4Z21uZVJfQmFIUi0yMmpZMkVfM2FYa2Y?oc=5",
+   "source": "Business Standard",
+   "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "India Revises PLI Scheme to Boost Medical Device _____",
+   "quote": "Supreme Court Refuses to Modify One-Year Legal Practice _____ for Judicial Service",
    "options": [
-    "Operation",
-    "Section",
-    "Emerging",
-    "Industry"
+    "Blast",
+    "Region",
+    "Requirement",
+    "Historic"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Supreme Court Refuses to Modify One-Year Legal Practice Requirement for Judicial Service”",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOckk0dkVhdGZ0bkhjMkltanFmUkFSNzBsRGs0ek5aeTYwUE1udEFlU1pXSjczaFRicU9feFRSMTFiTno2djFIV0VRdVdFbUp3dmFDWmVzOGQybEhJcUtWdHd0M1FNMnAxZmphb0FMNHJJQmtyZlE2ZUdEdjRpOEVaVzlTQ2h6VjFxYllsOUJkNUZvc2RO?oc=5",
+   "source": "Law Trend",
+   "cat": "courts"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "MoSJE to Organise ‘_____ to a Bhiksha Vritti Mukt Delhi’ Programme on 12th December Saturday under SMILE–Beggary Scheme",
+   "options": [
+    "Burnham",
+    "Disability",
+    "Kosovo",
+    "Advancing"
    ],
    "answer": 3,
-   "why": "The headline reads: “India Revises PLI Scheme to Boost Medical Device Industry”",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmR2OHpVcVpDZjJ5WlVSMlB4OENWdU5sWnJvODNtOHByczB0SnJER3B3NDBWMjhHOGlLVnlSNUsydS02dFJ3NW9NRDZ6U3NhMkpqcmMySlJ2MWk3OHgyZ24weDJnNHZtY3FveTdrNC1sUEpFVklucWRuWm14U3Zvd1hmcU5GSEFKV0N6VmNweDNfQQ?oc=5",
-   "source": "Voice of Healthcare",
+   "why": "The headline reads: “MoSJE to Organise ‘Advancing to a Bhiksha Vritti Mukt Delhi’ Programme on 12th December Saturday under SMILE–Beggary Scheme”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yU1pzd1JJSWFidnUzb21rNzlpUGd4SzlHVE9jMFMwa0NBblpuZWV1UVpINU9XR0stemxPZVF6Mjd3RWxtZ01GMUxiWE51MnJFYWU0cEh3RktvTC1iLXVJcXRfS21SRWVwWUx3?oc=5",
+   "source": "Press Information Bureau",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "ECI team visits _____ to review election preparedness",
+   "quote": "Tamil _____: 4 lakh submit forms in special SSR drive",
    "options": [
-    "Kapoor",
-    "Diplomacy",
-    "North-East",
-    "Manipur"
+    "Nadu",
+    "Scheme",
+    "Steady",
+    "Milon"
    ],
-   "answer": 3,
-   "why": "The headline reads: “ECI team visits Manipur to review election preparedness”",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXB1WFlNcHNSeWp1aXBHcDBRMGRycEI0blU1U0lDeWU2UHFaTUtOb1MwcWVXa1pYRlhhWnE0cXpxYnJ6VlJ2c2FBNjhyaXU4Ul8ycmpYV1kwUFh6cHhHNENIT0JXNlJabkpsRDR2RkZDQXlXa25xaFFxRjYzbzV2eER3bl9QZFRpZjJ4WC1CU3BLaEVIenFPVEN0SkJGSkNGN3B3em9PeUY4NzkwWFc1RXdqcVdZLUV5dmRxUXB6N25BMzJ2OUHSAcYBQVVfeXFMT1FwdVhZTXBzUnlqdWlwR3AwUTBkcnBCNG5VNVNJQ3llNlBxWk1LTm9TMHFlV2taWEZYYVpxNHF6cWJyelZSdnNhQTY4cml1OFJfMnJqWFdZMFBYenB4RzRDSE9CVzZSWm5KbEQ0dkZGQ0F5V2tucWhRcUY2M281dnhEd25fUGRUaWYyeFgtQlNwS2hFSHpxT1RDdEpCRkpDRjdwd3pvT3lGODc5MFhXNUV3anFXWS1FeXZkcVFwejduQTMydjlB?oc=5",
-   "source": "The Hindu",
+   "answer": 0,
+   "why": "The headline reads: “Tamil Nadu: 4 lakh submit forms in special SSR drive”",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzBGekRvX1dWOGV1OEZCR3dmbWFfLThVYVZhSkU4ejFaMExfSER2R3d0V2hmM1hwYjd5VXVKQzc2eVR2TW1WcWJ4RndNZWNyNUdQcE9GOEpxRXpnZnBTTC13WTRQMXZ2cjJOeHk5VE5yU1lkbTlqTnJTR1U5UDlpY0JRR2NxTXR2Q21KT245VVh3Z9IBnwFBVV95cUxQb2FQYlZ2aVQ0aHl6RmdfQlR1Z1IxX3VLaVVWWnNPVjQzdGhvSkh0VFBCZThVTC1PaUtfSkk3cGt1RVh2Q29yejIwdEc1emJnQUQzaWVKZGppN08zMkdtX0pZT1ZMTzhMb1VEQUx0ZGc0TU85cl95TEJ4cVF0NEpuVDNZbnB6akgzSHpTb1dFQmdvWEVfX2J4cXpOQzRHaU0?oc=5",
+   "source": "DT Next",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "New York City Mayor _____ apologised for response to subway attack, community leaders say",
+   "quote": "Who is Time _____ of The Year Dario Amodei?",
    "options": [
-    "Mamdani",
-    "Happened",
-    "Inclusion",
-    "Marking"
+    "Crore",
+    "Person",
+    "Terrorist",
+    "Assures"
    ],
-   "answer": 0,
-   "why": "The headline reads: “New York City Mayor Mamdani apologised for response to subway attack, community leaders say”",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "answer": 1,
+   "why": "The headline reads: “Who is Time Person of The Year Dario Amodei?”",
+   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Supreme Court on promotions in _____: Old vacancy rule overruled, graduate degree mandatory",
-   "options": [
-    "Alleges",
-    "Communities",
-    "Haryana",
-    "Hindutva"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Supreme Court on promotions in Haryana: Old vacancy rule overruled, graduate degree mandatory”",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVHlvX2xQdVR3OTlfZmRwVEhDWlR1Y0lIWnZ6clB2b2RONjlnLWVXR05KOXZtQnV1VGhzUFZ3Ym9SdUpxSURBRUlfN291N21EcGtKcDVfbDlBd2tLX0NxdGoyU3l4SXBrdnEtSFBYLXVmaVpXRVlSZng0Unp0bi1yc3JzWVFrajFCYTVpNWtqV3d4aVc4SW55Sm5pRDA3U0dkMEI2UmNjOU44ZEdURGZOZHhKbzhzLXpka0FHYWEyQkV2ZnQ5YTJMLU9BSlo3SUt5QVJKWHpRQTMwTGdTampQbm4yWFppdVJzcmxHV09QT2hNS0VkdXhteXZTcHlob1dNcF9XQVA0VWhQVjlPdU1lR1YxeFo?oc=5",
-   "source": "Deccan Herald",
-   "cat": "courts"
   }
  ]
 }
