@@ -1,80 +1,80 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Liberty granted by _____ Court to reapproach NCLAT cannot extend IBC appeal limitation period",
+   "quote": "Supreme Court pulls up Karnataka Election _____ for delaying Bengaluru municipal elections, seeks timeline",
    "options": [
-    "Divisions",
-    "Notices",
-    "Supreme",
-    "Secures"
+    "Commission",
+    "Geopolitics",
+    "Aided",
+    "Quickens"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Liberty granted by Supreme Court to reapproach NCLAT cannot extend IBC appeal limitation period”",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjNIWXp1MjhXV0k5bU8zUVFTT3pIaHBSY05GNHR5VnBnQVlGTHpiaXllXzNoRzQyU1V2OHZ5dnZDbjh1SzRFSVJJZWs1V3NleXpxZVJmbkFZQl9TVXVsMi1BWkRNMzlEd0ZBN0lURlBFNWhNeTc4YmV1SXlLWXpmMmtoOEZTT05qUHU1b0JkN19MaGJLekZoT0FDeERmSlF5SHRkT1UzYUxoZm5RX05PYVFGVWhxVXp6LTNyMGFUR3VtTWVlNUFmNk9mY2dsZEQ5WUdVTXhYb1FVcVUtcDVhekU3dmNINFpPMnlfenRXUXNrcWY5cFRJ0gH8AUFVX3lxTE83NFZpYXlBcjVUT3FsRnZ1Tk14dmxWcTRzUFdJSks0UEpMYkpFcVRGTjBXUk9FQVV2TzE0YzJzQUs3eGJMYUFyLVVXOUMtUnlJRV9zYXlBZlU5TXh2U2x0alhmWGxlRExVei1yeVJ1RUdITXlOUDk1cEU3eF82a3FnVFoxQzhUaHRBMTdyOGp3SkcwZkF5QjVCSWl4YjFUblhMRzVGWVk5d0c5cHhxNkNEanpCWmJmc1QtTWdSTnRmOXpFSlhsbXVXSGdDcUpXNlc2Z3ZSbk43NHM3Y3ByaHM0VlFCMExOOWlXQU9KMTZhTnRvLTRCRnZ1Uy04Rg?oc=5",
-   "source": "ETLegalWorld",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Jharkhand's _____ goes for first by-poll in state post SIR",
-   "options": [
-    "Cash",
-    "Sibal",
-    "Rise",
-    "Giridih"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “Jharkhand's Giridih goes for first by-poll in state post SIR”",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFVkYktkRVA0eEpFVVBscFlwS0E2Y2hhdFViSjZtUG9WVXNIWk1ScnNDOFctOTRnRXJOa3dXTEJFWGN2akVweXRzdW44Rk1GVnRMRzlUWEVCZV83YkJ5YnZ0UUpWbVRoWFRFcHM3S2FOMk01QzB4NS05UzYxNjBPeDRGUmNqYkZ2ZXFXQlMzSmp1MnIwbnBpR05PVllXVWNVOHNGRm16YnRiME9KdDZV0gG8AUFVX3lxTFB4TEh0YkFxeWEwRGduTjJ4Snl6VjBXVmhEMzFCRDNZbU5uTTNqM1hnTTlPZXRtbVU5MjQyRXloUXd6REFrTGl4MDM5WTR1WGprQkpiNVhMTDUtM3l6RUlYUDhYOE56QUJaTFpHSzBtLWt1aUVLMlNwelA1bTJpV01ZUFRuc1JBTXhuT0l5cDFQUXRuQ2lDZVJ5R3pYVGZNV21rTVF0bnBrS2V6ZWZDUUljOXRZT2pzMjJiZ2dz?oc=5",
-   "source": "The New Indian Express",
+   "answer": 0,
+   "why": "The headline reads: “Supreme Court pulls up Karnataka Election Commission for delaying Bengaluru municipal elections, seeks timeline”",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFhzVlBMTmNJdWhqOE1PdlhtS1JVYzNfTWJZQWZRZjlMSGFJcXZGbVRxMS1PZi1oVWVyby1YT1IzVTZ3V0lnS2p3RnJnMERoSThMelk0NnN4bUlENVN6cG5PQ1Z6clhYZm9ST2RDaHo3TFgtSHRrQjYwc2liVWhpbkRhbnkzVHhpMEVvVTlkZVVnYThoOWxiWjIzTTlTMjF0NWE4VE1qbUNKVkV0dUt2eFpFRmNuXzhaNTNhaXk5Sk1OMDVqbHdJSG5ydUU1bGFRN3p6Yzd0Ri04eG_SAegBQVVfeXFMTVZvdVVrRFdFanB4bjBPbkFmQ0FvVGhBV3lUdTZFUmVyb2lscFlPY0lmZm9XejRocUZPUlJRd25mNE5JMjBSakxNSUo5eWhvalU1MTdZczNuUlhLVUs5VjRuTDdpRWkyOUlhMEQ1ZmNISVI0RmpKQW1ZcjVLT3ZEQ3ZnMlpHLVM0NXMtdXNibFlEZWd4ZlR0anJrN2trZTNZemRVSXhoQk80SDZwYW1yR2dod3huT0llSjlkZ1VwTTg1d1FXRVRFbV9hc2tRcDczTVNDb1NXSEt3bGZYaENFRXJ1c1hKdjRUdw?oc=5",
+   "source": "Bar and Bench",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Women's _____: President Murmu Gives Assent To Three Laws Providing For 50% Increase In Lok Sabha,...",
+   "quote": "Plaint Cannot Be Rejected If _____ Cause Survives: Supreme Court",
    "options": [
-    "Reservation",
-    "Signal",
-    "Office-Bearers",
-    "Forms"
+    "Independent",
+    "Holiday",
+    "Informs",
+    "Defense"
    ],
    "answer": 0,
-   "why": "The headline reads: “Women's Reservation: President Murmu Gives Assent To Three Laws Providing For 50% Increase In Lok Sabha,...”",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGlyVmlTS08xemFhR3VKNjE0UkRnM2xpQnBsekM3dXJVZkI1aVRaUlZaQjJvSkZPZmN6aWczejVsUTBabE9CZ09PSUxMSTBFMldLUVFVeEcyYkF0aEdMYklpUElDR2d3UzVoSXN3N2c3RUtZaTZMaVJ2Qkh5S0JFc0N1eDFKY1RKRXVZUENHYzdyUnBtN0N0c3RSM292ZGJtU3h5d2swVHZ6VGs4RmVjUldjUjg0ZzRxczdEZE9BY1RWNm1rR1U3WXhIMzhQeDBzSHZHMU5SYWpQQ0RwUGpoQkRQVU9uNWFR0gHuAUFVX3lxTE9QUnV2M3ZJYkFKTmxNcUdvbEU3aFpnS19nSUFnckFzMDdHbXh5dElFWXpmR2UyckVkeU5MUVVTTWcxWUstcDNmZUxvbkxnNVJMdHVVQUU4ZnI5RmJGV3dyM0tJMDFiTHkwMG51RjlpekJZV2Rwc1JwbkQtZ0I2Z1NWSWlvZFM4TUxQZjlXTTVfcDNfZ1ROOWJLNUE5QkZlOHpEemVka3FSaE5aTlk4SFJyM01kS1NUcjgzSFg1Z0dPOU9nYWk0MjJ5UzNyYWp4XzRkenVoZ3VtZWJOZnZRb3NoUnkxekd6dGcxR2RiaGc?oc=5",
-   "source": "LawBeat",
-   "cat": "parliament"
+   "why": "The headline reads: “Plaint Cannot Be Rejected If Independent Cause Survives: Supreme Court”",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmY1Tmhhemo1cXl2YVpGdDY4UHVlMlZTc21wWDZTUERHX3Bmem5xZWotNHZWMjdxQTZiODdnQ3B3T09uQzl6aGRfRlE5NHh4eHF4OEk3dlFYNDFhQXh4c0M2UEtIUjdndGZQNVZIMlhsQ1FzZjRXQlRCblJGcDdmcWc0eUdYV3Q3c2EtMFFwSEtFQkVsUktz?oc=5",
+   "source": "TaxGuru",
+   "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "India-Canada Joint _____ Task Force announced, MEA says ‘significant progress on security track’",
+   "quote": "The Doral G20: _____ Trumps Economics",
    "options": [
-    "Security",
-    "Moscow",
-    "Attacks",
-    "Cannot"
+    "Corporations",
+    "Geopolitics",
+    "Laying",
+    "Global"
    ],
-   "answer": 0,
-   "why": "The headline reads: “India-Canada Joint Security Task Force announced, MEA says ‘significant progress on security track’”",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDM3VGk1eHZpbEhZdnVQZVd5YU1LV1lOR2M1a1BNZl83LUdTZWxJSUowbjVwdzRDRXpWRVRpdjV4WVJxWlI0aTFDSHBlcXljdGVyV0JVZHBvM2k0bDFsVFQ4Z2h2aHQxcUZvX3ZyTW9peHREQ2RoYXY4c2cyTTR1dXFKWGFMN2laVmpIWGEtdXpoUElHd1RVamxaOWZVYnUzbldtSXREMVZmbGR2LVh6eG9qQ0o1aWdrQVBiWDdmN3hOdmhRX0tyLWFHdFBOakNn0gHWAUFVX3lxTFBFVWtaS1pqeWw5U2tWaEh2emo2NE15QmRSM0dzOTFPS0NfWmYxUmw1MVZpWElnOTg4NEhOc3JPTWJxRkhzbG5RZWNveF9peVBKdlFDNVdqQU1jVUJSdzM3bkw0UlVKTnpsZXc3cXhIUHNjc01WODJTekRnOEE5UklZdVBhd0RLNHpXOFZRcVFrZ2NHcXZsMjVRVjg4UG9NMENxTURyaGFZN1V3aDZaSFg2enZMd25tSHZZTms2VUtRTlljVndOb3RXTEtxTzZja05aSmhld3c?oc=5",
-   "source": "ThePrint",
+   "answer": 1,
+   "why": "The headline reads: “The Doral G20: Geopolitics Trumps Economics”",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YNTFQQjNxOGdrS2tUYnROYzFURzRwZzlYanZEWWdzZUpJVjVFSjdMaTI1XzRUWnBpa21BcUt5cGJKZXYyd3VmaGY1NDg0MjNBY0UwRGRhOTRYdlNDMHFXUnY2bnQ2NFh2LWhfS2ljQjFHUWVtRVBXbmxEMA?oc=5",
+   "source": "Council on Foreign Relations",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "From Rs 90 crore to Rs 1,000 crore: _____ plans 10 stores, expands beyond supplements",
+   "quote": "Union _____ 2027-28: CII seeks 4 pc fiscal deficit target, Rs 12.7 lakh crore capex",
    "options": [
-    "HyugaLife",
-    "Seeking",
-    "Three",
-    "Tushar"
+    "Disruptions",
+    "Former",
+    "Budget",
+    "Equation"
    ],
-   "answer": 0,
-   "why": "The headline reads: “From Rs 90 crore to Rs 1,000 crore: HyugaLife plans 10 stores, expands beyond supplements”",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPampITWhDUERuQXNPUGwta0lfRUJnZzRPTmJwUXQ4Q3RpbURaTzdOS01xYktkMlFWNnBheFhzN1c0eFNGOUM2clBfMWFHeWcxTml2cVNHZ0RNN3hZdzZEVC05dzhudi1TTDBwN0JwTERDNEppNmlzaktpdnl6Tk9XMDlzM0pCM3A3dEI5R0s2NVh1VU5ndFluS081RUMzWS1kR2VWQWlEOFd4aGdYTG1TXy00eTFaMjZ3bElXckg5V0pyNGRsODNvOGJRcXNGSkFmcER2cmI2SFNWc05PUFZsdWdJbUlINW1BQUFOZDVVSjVQTzlUYk4yYmNoWnVfRFli0gGGAkFVX3lxTFBuLW11cExrWDVLdGgyaDRoaHZXWGJJcmtiOHdSY0NaWmluemhmSFE3N1dfNXpkRlpnWGRrRVN4WmwzZ0YtbTViaExjYTEzcnd6OXF0d3VNWFEyVk9qWndiRndzZFkxR3FaTENrSXFXXzZRMDVLMUppZVh2V184ZXpweVhndDN6ZHE1WkxHWnhaNFVtZjhtaUdhcWNQeWUwM3poQWRWQTMwd1d3LW5jXzctMWprMUJvOVRHeXNpRm5tc2xRQ1I1N3B5OTVnWWdRZ1hveVdVR2wyWVRGTElqZzhDZUhWTGVmU3M3Vkd0bDY2THF2elZOc3RvLWxqeVNzUDRWUk0wWUE?oc=5",
-   "source": "ET Retail",
-   "cat": "policy"
+   "answer": 2,
+   "why": "The headline reads: “Union Budget 2027-28: CII seeks 4 pc fiscal deficit target, Rs 12.7 lakh crore capex”",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDRocE5kZnV2VTdkNVF1ZjJHdDljQXBKbVl6dkdBZUtmcUFVMi1IRDgxcUc1S1o1ZFBNSDQycUNhT0VIUWdQc2VTeVhfSGthTTh5SjBOMGJ4OVhZNWpXY3RIZ1FuZkJJNVBoUGJNSkx2VUotZmJmYnJzOWUtYWtyOG9DSVR4Yk4tWENSNWh5a3llX0hpM0FnWlNoVU1YOFdieGk0RUtub01nZmZxZ0dsWkFLaHUzQ1dTNmprN04tZGVuR1RqQUwwWTV0NmlwX211RHRUTw?oc=5",
+   "source": "The Hawk",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "'With 850 Seats, Lok Sabha To Become Like Chinese Parliament': Congress On _____",
+   "options": [
+    "Nalanda",
+    "Screening",
+    "Delimitation",
+    "Irregularities"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “'With 850 Seats, Lok Sabha To Become Like Chinese Parliament': Congress On Delimitation”",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDZ2NjhJcmVsTi1CREFsY2FoSmtBcktJSlg5UjN2dVRLNGNjZ1hFX1BiRjg2MEhLUG1BQUIyMFFpOVM4OEdZVXhpSWlpN2lfOHQtcS1MMnEzNFZzaEVDZjVLREF5cVg0bUJMaHF5V3l6ajk2dy1ZQkFaUDI0U1dpekw3WmNsM1AtMkJpM0F0YTIwN2RtVHlXM3hYWm5LY3k0ZEhja1pRSUFpVFFhUkV6bkNmV3NTNWgteTdFSm5xTmPSAc4BQVVfeXFMT0RMdC11YWl3RzZyeWpJblVueHZGVGhLTlBXLXpIYmlSakhpakJSMngweFJ1ZHZ1YzhNZ3p3Z0x3ZXlhN1A5YjlBeGRIR011Z1VUcElTeVZkZGcyMEp3Qk9LOVFDUGdvY2pyVlo5N21OSnpHZGx1S2VRRE10bEZtQnRuczJKYU03WTQzQ3N3aFc4a0M1THV3VEhYYTNzZGpmUXFfaDh0ZmlKdURoZ0RJZ3pKaUhVYU1LUEo4dFJTc25GRnR1SC1tbFloVTNINFE?oc=5",
+   "source": "Outlook India",
+   "cat": "parliament"
   }
  ]
 }
