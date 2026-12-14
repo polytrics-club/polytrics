@@ -1,37 +1,37 @@
 {
- "week": "2026-12-07",
- "start": "2026-12-07",
- "end": "2026-12-13",
+ "week": "2026-12-14",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
  "topics": [
   {
-   "id": "motion-2026-12-07",
+   "id": "motion-2026-12-14",
    "kind": "motion",
    "label": "Debate motion",
-   "title": "Should Parliament have to sit for a minimum number of days each year?"
+   "title": "Is a universal basic income right for India?"
   },
   {
-   "id": "news-2026-12-07-courts",
+   "id": "news-2026-12-14-courts",
    "kind": "news",
    "label": "In the news · Courts & Law",
-   "title": "Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWVMtXy1lZDhuMElHQUU2VlZUb2RLM0Zac09yMy1zZ3FMdTEwSFQ0T1pXbkNPREtOa0JtVGJ2YnUzWGt4WDQ3T1dvMTJCZ08zQWhjd3pwSmZXdGY1eWN3cWlVMFJ6U1htOTFvUXh0ZHBCdFMwTHIxdk4wUkhFc21iaXRHNi1mRGthRGRjTzZlTFNtdFVXclZyd2d0STdVS1ViOUNKX0pTdDVGQ05taWE0cUdjQmFDY2tRUEMwOXAtTlBMWl81cjRBb2dpNm5lYmUzV3R3UUd5THp1ckpocUHSAd4BQVVfeXFMUFlTLV8tZWQ4bjBJR0FFNlZWVG9kSzNGWnNPcjMtc2dxTHUxMEhUNE9aV25DT0RLTmtCbVRidmJ1M1hreFg0N09XbzEyQmdPM0FoY3d6cEpmV3RmNXljd3FpVTBSelNYbTkxb1F4dGRwQnRTMExyMXZOMFJIRXNtYml0RzYtZkRrYURkY082ZUxTbXRVV3JWcndndEk3VUtVYjlDSl9KU3Q1RkNObWlhNHFHY0JhQ2NrUVBDMDlwLU5QTFpfNXI0QW9naTZuZWJlM1d0d1FHeUx6dXJKaHFB?oc=5",
-   "source": "The Hindu"
+   "title": "Section 21 notice mandatory for arbitration; BPCL’s appeal against setting aside of award dismissed: Delhi High Court",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3BPX0ZvTVp2bl9VOW9UWEVhNjVZbUxlbUI0SGtNaTdYZ2YycGNLMDZZbGlEUkFjYlJ0RUp1djllQy1QSFJidkNSRDA3QWc5N0d1T2JTX2RqaXFQVGUxd0ZHUHBIT2ZCMVROcU04UC1hQTduT0lFOGFOZjVrNWN0MGZESkwwdmxHRzM1bU5hczE1NEd4dzBHemZkbTRWQ3RLQ09EYjNpUE5DRW41Y1E?oc=5",
+   "source": "SCC Online"
   },
   {
-   "id": "news-2026-12-07-parliament",
+   "id": "news-2026-12-14-parliament",
    "kind": "news",
    "label": "In the news · Parliament",
-   "title": "Rajya Sabha Secretariat asks State Legislatures to ratify Women’s Reservation Bill before Presidential assent",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY1hnVmFkb1VOMHU2bUJnZDh6V2tRdVA2MFdPVjlLa2JBczRXdzhITUE1d2dSbnFRMmJuRDZmbjRsX21VWV9kQkdzSUxfdl8yZnltcHJ2VVl6MWJaMHFzWWlkVXlEbS13RUxtN1FuSHJRbnJjZlFQY1BRc2p1aGNEQlA1WGVXalNOUUdQMWM0UUF6VkNWYmQ1NEJzWlFzNVpDWDE0T0QtdnJ4WlpRYmpkVUwyT0tPSDBZM3Z6OU9zbFU2UkJoanQtSXJQa2pDLTg?oc=5",
-   "source": "News On AIR"
+   "title": "Akhilesh Yadav under 'Rahu Ki Mahadasha': BJP MLA Nand Kishore Gurjar",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOS1JVldYOVZrS041MjE4dGw0aUNBTmFxUU5nMXlOMV9vTS1ZSXQ5MHhfcWNKaWlsbVhhY3g0RkFLcXpJdGNWcGNocm9EaE54R1h2ZzNvMHExdXo2Q0l1UHdjS3ItTmVYeXZvaFVHX09MV0E1QzJTWmpEUHc4MGxxRlNDcTV0SWxfYTlrMmFXVWNwN2xhcWtvWkFYQVczeno5NmlWQmo5aDNSOHdQcFFTNHhPSEJXU0p5b2E2WV9QblN1UElRZnc?oc=5",
+   "source": "ANI News"
   },
   {
-   "id": "news-2026-12-07-policy",
+   "id": "news-2026-12-14-policy",
    "kind": "news",
    "label": "In the news · Policy & Schemes",
-   "title": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ENTBtd1F2dWl5a0xpeXlHRzl5VVJaQ0J1alBnZlR6S2lxNk1Uekh1OTNxdDNZUUhvdTY5Q1cyZjI3c3J5TFRpVGJXUS16cGVudTI1Ykg2QkdMdV96cWZaY2ZGUmRUS0lEMWswak1wMFB0clBIVWU3QnJ3?oc=5",
-   "source": "pib.gov.in"
+   "title": "OpenAI and Telangana Explore AI Investment and Cybersecurity Partnership",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZVJhbjRFdVdIY3FkQko1Rm5nUUdYcDZDQ2l0WURrYzgyaVIySEVDRkstMG1FdXVVaHQ4WmFwdlNJeUVXY3cxd0tKSklWc0xNMmVCNXdWcnppcVVZNTNUSVlQX3VReEdadnVlLQ?oc=5",
+   "source": "The 420.in"
   },
   {
    "id": "open",
