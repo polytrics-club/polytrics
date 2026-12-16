@@ -1,80 +1,80 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Nadda calls for integrated planning, better resource utilisation at _____, Delhi",
+   "quote": "Fake News, Paid News, Voter Rolls Top Poll Panel's Talks with _____ Parties",
    "options": [
-    "EU",
-    "AIIMS",
-    "FD",
-    "SAD"
+    "Voting",
+    "Uttarakhand",
+    "Revision",
+    "Ganga"
    ],
    "answer": 1,
-   "why": "The headline reads: “Nadda calls for integrated planning, better resource utilisation at AIIMS, Delhi”",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGRnUXotS0JuZndYZVZOdmFRSVdwOFZ1NUI1QnpYanlpdktQUkdPQXlBNS05WkNJbFc2bE93Y2UtZmp5bTJLT1A5YmsyTTVwdFVwR0ZaYXdQOXd3OV9vQVhOb3RLSG9sU01PMzZzdDZjZVROZ0VsTm5QeW1lY0NKVnRMeDc5ZnVfVHVGekVlNzI5Z3pxNWNaOHBfR0R0SXdZRWpnNUN2cjM5aVZIOGJZN2MxM21qdGpKc0pucUc0bER4Rm43Y3Nrdk5Fd0hRVHA1SE1zaGhRazVuVlVP0gHiAUFVX3lxTE9rVHFmMUdQU1RmUXZnc09teHk0amVObVQ5TlRVR2FpREpickxVX3pUODFwdjh3NlpvQllzS2J0bklGT241S1FaSjRlMlJuSVFIZ2JISDZGVjRENDZ1b1dOTzRfWFRqSS1pN2JhRHBETElNMFM0QnV5bFNPYndjb2lMcmJNUjZLcFkzdlR3SHF1aG1vVmhndVhKSVRVU0wyQWlpczhBMjJrcnZ0M2lKbTlwTHN0QWNnak9LdUp4SFNXdS0wZFh2V2pmSEhJOHAtVDFmUnZwdzluQWxvM0RMUklfYlE?oc=5",
-   "source": "ET HealthWorld",
-   "cat": "policy"
+   "why": "The headline reads: “Fake News, Paid News, Voter Rolls Top Poll Panel's Talks with Uttarakhand Parties”",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2Z2NW1iREI5SXQyRm5uMUtlOHNsWV9MbkhXaFpXQTZRZjdmSkVNTjNUalNwTDJ1aGtGUEFkaHZpZktyUG1EZEhDdTlSOU1jRURfWDJ2WlBURjd3ZmJQeEY5cl9aZjdBdHJ4WVhxNEN2ZzRRNUdGM1RhaFNFb1VJUkR0WnJ5cmNDZWRnRmc1TVJMX3drcEtoSC1SZ0tVR0FDdXVXTEwxMExrRlVsUExwejBfOUs3Q3Atc1dndFE5QWZGQVRBN050VWNLT05DREJV0gHYAUFVX3lxTE9UaHFTSlh6a0t3ZHJpenFDNDlPR0czWVVkekdZcFJWaHZDVnhpMnZlRjdpLVpPallYRU94NVZRcFN6dXY4TEotYkdzLVZBSzZibXpKYzZBMTBXdFA4UmsxSTJ0Y3Fjb0pNZUM3NkZJNG9JU3lfTjFmU3RCZk9pc3c4dmN5c29EdWI2bmFOdkFsZ1RUeHFzOTIySTdDR3lVSnJOTjJhQnA3V0tjX1k2RWhPaURMRmVneFc4bUFmVHFjSzRlX2VxYlJNRW84WnFMQlFPU0NsdGtVMA?oc=5",
+   "source": "NDTV",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Amit Shah on Jinnah Remark: UP Will Not Forgive _____, SP",
+   "quote": "What if a man rapes another man? _____ Court urges Centre to revisit criminal law | India News",
    "options": [
-    "Rise",
-    "Warns",
-    "Park",
-    "Congress"
+    "Nasa",
+    "Plans",
+    "Five",
+    "Supreme"
    ],
    "answer": 3,
-   "why": "The headline reads: “Amit Shah on Jinnah Remark: UP Will Not Forgive Congress, SP”",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQTRqWl9Qd0d0SHhBMUR0Q0VfZWNiQUJFYmRWWGFNYWYxUy1CbUp6Nk5OVmhfb0tEYW1GeDFkdnZmbDNEbVVjek9DTC1CVnhLMFFXVWhIVmNIQ1hSd3ZuTTJfbXBvYXROaXJIRTJwN1RNUldNZ0pvR2FVeXppcUo4NkF6N0xQQW5yZ3dXUE8xTm5DYXZPQnRyTjBpMlNFSWxldEE?oc=5",
-   "source": "News Arena India",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Omitted Rule 89(4B) Can’t Be Applied to Pending Refund _____: Bombay High Court Allows Rs. 87.21 Lakh GST Refund",
-   "options": [
-    "Sukesh",
-    "Proceedings",
-    "Section",
-    "Punjab"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Omitted Rule 89(4B) Can’t Be Applied to Pending Refund Proceedings: Bombay High Court Allows Rs. 87.21 Lakh GST Refund”",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFV4TTUxMmJpY3Fac3Y3c0o5d0RDWU9SVGV1MEtILXpFdDBUQ0Z0VjhLeWdrYUlnZTc4c0dWR2Q1S2F3NVRXT0NjUDNuRjJnWThYOWJuQW9JTlZvd0gtVDB4VjFvUW1qOUJoQlhLNU9QXzJMS2hwY3EwbTI0UmpkbQ?oc=5",
-   "source": "Juris Hour",
+   "why": "The headline reads: “What if a man rapes another man? Supreme Court urges Centre to revisit criminal law | India News”",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZmVRZTBoZi1OUWR1Si1Ma3RfZU15bl9RMnpwUlRXSmdYbmhTQjRKVzRONW50ZWR3MGo5eWNxd0JNSHR5UGEwQlFhaklVRGlHN204d0tsYmp0N09IRVF2bnJyM081akRWSlUtVWYwVjBXMG81eGdQS2tUUzdwSEJ5QVZIdnFCdU1VWWFMaFNXdTR1VFJBSEZ6WUdFNkhwR25vM2MtNDNqS2g1ZTdpMXZzZXR2dDgyNWFkS0lUZVg3Vjk4c2I3dUJRYWJEQkVCb09PZ2NMS2xBVHU3Qi16TmfSAeMBQVVfeXFMT3NOaVF0b2FjSnJOcmY5VXBrRU9IbzFjRTNzTXhob2Mxd1hVUFE3M0tmOUFDV1c1cm11NWh5LTlGTVd6Y1lsNHRuX3hsN0daeDRvZDJndGJ3Y2tJZlpQQTNueVJMNUMxeGNaYWFFX2RQRTZVNm5YS1BIX25qb2hMNjc0d1ZySmdXWEUydXlPN1FIWGNSaFNsTXM0UzNvMnBqR1k5b3lsRi1CeVQzc1E5TUhFNXlXeVFJeUlDUllkLV9RX3hUNDJIVEpOY3U0QUVBRGlha1pRQnk3UXRqeW1hUHZjTWs?oc=5",
+   "source": "Hindustan Times",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Russia and _____ begin largest prisoner exchange of the war",
+   "quote": "Bihar _____ recommends ending nearly three-decade alliance with RJD",
    "options": [
-    "Taxable",
-    "Ukraine",
-    "Schedule",
-    "Serote"
+    "Derivatives",
+    "Bhagalpur",
+    "Bentahila",
+    "Congress"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Russia and Ukraine begin largest prisoner exchange of the war”",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "cat": "world"
+   "answer": 3,
+   "why": "The headline reads: “Bihar Congress recommends ending nearly three-decade alliance with RJD”",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1BnZkswcFVJbjQxNWtwTDB2bzUtOFNDeXhDNmd1Tnk3dE53YV9aNDF5TWg2YjZEcEdubzM3Yk1hQ3FrTWxTV1pHVzZJeVNRNWpGUGJXZFluMVhFWURDQjFlZWJFYzRDUW52VXZZS1J5NWI5Z044MDlCTWdJS2w5QTdvWFlBVW1FZEJyeER0UEd2QkJKWVdYX3FSTkw?oc=5",
+   "source": "Goa Chronicle",
+   "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Inflation May Stay Above 6%, But Is RBI Done Hiking Rates? Here's What _____ Say",
+   "quote": "India’s growth surge | 7.9% _____, GST collections jump to Rs 16.94 lakh crore",
    "options": [
-    "Brokerages",
-    "Sole",
-    "Japan",
-    "Affairs"
+    "WINDS",
+    "GDP",
+    "SEC",
+    "TET"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Inflation May Stay Above 6%, But Is RBI Done Hiking Rates? Here's What Brokerages Say”",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVlhTC1JRVlmdzZuN3lvQndKNkZPcnBnbDQyTk5VRzhrUG1DZTc0NHJUVFRTYUEwWHd4dndZYWNQS0JJeTZQazdUWXVzMmdueVpuQjAxeWVCQzFKRUx2RnhCN1YzbERfME54RVNWRHV6NGRnTjNKQzQ5SmJMbEVDdF9QSDZuTjZnVzJrYy1CRWlsUGFhRHpDLV9vaERKTnROd0pEUURmRktLQVlGWUlfUHZON0RmcVVMeG9NallxQ0RybHp5OWtXeGJERVFwUdIB1gFBVV95cUxQamczX21LMTExRmsxRDZLbmV5aTlmNzc5djcyZVM5RWoxLWZsMDdUSjY1aDAwdS05c3YwQmpzWnhORHA0eElrS1N6NllIQ1IxX2NTZTBTRXV6Qy00WVl2Z0g3X0Z6eTlteXhpdnIzV2VveGtHMkJFOE1ORV85d2lrWFRsY2F3WW9JekRnUm5JWGdOVEFfaDR0QW1sQ3BZZElUV2tETlZnM0hIWHJfRUFZWlhMZFFhQV9EQUFrS1FaX2cxUzY1eFBzMEFIZ2VLMTd2U3dIUG9B?oc=5",
-   "source": "NDTV Profit",
+   "answer": 1,
+   "why": "The headline reads: “India’s growth surge | 7.9% GDP, GST collections jump to Rs 16.94 lakh crore”",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjlZYVd3VElkTTg2YzhDZ1ZyX0Fhd1JmZkFUQTJpQTVmRlYtRFVBTFQ5aE10Nl9ZT3lVNHJNRTJBWGxMWXpBc2NnN3cxUFM3dW4zTHVKVkgtazFBZGR4YmVXd045UDJjZ2hKai1sLUZaQ1VjY2kxUWZtZkhKTEFSVDdUU1hKTlUzeXRQcWcybjZlVEZXSnZuRzRVV3VYaFpBVHppSXJ2ekY?oc=5",
+   "source": "DD India",
    "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Salary review may stall efforts to narrow fiscal deficit: Morgan _____",
+   "options": [
+    "Coercion",
+    "Removed",
+    "Stanley",
+    "Morocco"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Salary review may stall efforts to narrow fiscal deficit: Morgan Stanley”",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbUhRbjM5VkhaTG5GWExrRVdHTjZGY1VzUk96N01lSDAwMmpfMi1MR0JsSU5lSlhyM3FXM1J4NDFPVXZRM1M1MFRCVG92RFM1REVxU0p0WlNtUlJoMHAxdkpBU1JqeVpjaXRHM0ZabWhQUXZzdTZ1STVsVzBfQUthajJaNVZ4Q0NfWVNzdFhGaEVhZ2dtT3A0b2JpYThTT2Vib1ZFUnhPRGc3Y004cTJtWkFRZE1xY0dFMzhmQW9URlNheWZEMXB1S2JZZzhid3RwdmVuddIB2gFBVV95cUxQbTg5RE9DWDZ4SXExS2tqNDVWMFVJUjhUZ21UbUktZmFkbGVBY00wajhPeVhZMzNzUW9UMlR5UVVTcmhrSThSVHNQOWlBZUFGcGh0VVlXdEFKYlZJSk5GbGlHNV9ObUhGYTNmeHNUV0RrZF96YUN0X0Ftb0k4ckZLdXlVeDhQd0ExUENVRVZRQ2FHZkJkX1hLdDN1T25wakRVajJPb3FlUERUd3R6bXF2M2ZPd0lyX0JlblVBX0ZnbUdTTDMzSVBFYWE2ejVJYjVYRTVjTExnVXNEUQ?oc=5",
+   "source": "Business Standard",
+   "cat": "policy"
   }
  ]
 }
