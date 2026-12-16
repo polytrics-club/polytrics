@@ -1,80 +1,80 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Supreme Court pulls up Karnataka Election _____ for delaying Bengaluru municipal elections, seeks timeline",
+   "quote": "Nadda calls for integrated planning, better resource utilisation at _____, Delhi",
    "options": [
-    "Commission",
-    "Geopolitics",
-    "Aided",
-    "Quickens"
+    "EU",
+    "AIIMS",
+    "FD",
+    "SAD"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Supreme Court pulls up Karnataka Election Commission for delaying Bengaluru municipal elections, seeks timeline”",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFhzVlBMTmNJdWhqOE1PdlhtS1JVYzNfTWJZQWZRZjlMSGFJcXZGbVRxMS1PZi1oVWVyby1YT1IzVTZ3V0lnS2p3RnJnMERoSThMelk0NnN4bUlENVN6cG5PQ1Z6clhYZm9ST2RDaHo3TFgtSHRrQjYwc2liVWhpbkRhbnkzVHhpMEVvVTlkZVVnYThoOWxiWjIzTTlTMjF0NWE4VE1qbUNKVkV0dUt2eFpFRmNuXzhaNTNhaXk5Sk1OMDVqbHdJSG5ydUU1bGFRN3p6Yzd0Ri04eG_SAegBQVVfeXFMTVZvdVVrRFdFanB4bjBPbkFmQ0FvVGhBV3lUdTZFUmVyb2lscFlPY0lmZm9XejRocUZPUlJRd25mNE5JMjBSakxNSUo5eWhvalU1MTdZczNuUlhLVUs5VjRuTDdpRWkyOUlhMEQ1ZmNISVI0RmpKQW1ZcjVLT3ZEQ3ZnMlpHLVM0NXMtdXNibFlEZWd4ZlR0anJrN2trZTNZemRVSXhoQk80SDZwYW1yR2dod3huT0llSjlkZ1VwTTg1d1FXRVRFbV9hc2tRcDczTVNDb1NXSEt3bGZYaENFRXJ1c1hKdjRUdw?oc=5",
-   "source": "Bar and Bench",
-   "cat": "elections"
+   "answer": 1,
+   "why": "The headline reads: “Nadda calls for integrated planning, better resource utilisation at AIIMS, Delhi”",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGRnUXotS0JuZndYZVZOdmFRSVdwOFZ1NUI1QnpYanlpdktQUkdPQXlBNS05WkNJbFc2bE93Y2UtZmp5bTJLT1A5YmsyTTVwdFVwR0ZaYXdQOXd3OV9vQVhOb3RLSG9sU01PMzZzdDZjZVROZ0VsTm5QeW1lY0NKVnRMeDc5ZnVfVHVGekVlNzI5Z3pxNWNaOHBfR0R0SXdZRWpnNUN2cjM5aVZIOGJZN2MxM21qdGpKc0pucUc0bER4Rm43Y3Nrdk5Fd0hRVHA1SE1zaGhRazVuVlVP0gHiAUFVX3lxTE9rVHFmMUdQU1RmUXZnc09teHk0amVObVQ5TlRVR2FpREpickxVX3pUODFwdjh3NlpvQllzS2J0bklGT241S1FaSjRlMlJuSVFIZ2JISDZGVjRENDZ1b1dOTzRfWFRqSS1pN2JhRHBETElNMFM0QnV5bFNPYndjb2lMcmJNUjZLcFkzdlR3SHF1aG1vVmhndVhKSVRVU0wyQWlpczhBMjJrcnZ0M2lKbTlwTHN0QWNnak9LdUp4SFNXdS0wZFh2V2pmSEhJOHAtVDFmUnZwdzluQWxvM0RMUklfYlE?oc=5",
+   "source": "ET HealthWorld",
+   "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Plaint Cannot Be Rejected If _____ Cause Survives: Supreme Court",
+   "quote": "Amit Shah on Jinnah Remark: UP Will Not Forgive _____, SP",
    "options": [
-    "Independent",
-    "Holiday",
-    "Informs",
-    "Defense"
+    "Rise",
+    "Warns",
+    "Park",
+    "Congress"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Plaint Cannot Be Rejected If Independent Cause Survives: Supreme Court”",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmY1Tmhhemo1cXl2YVpGdDY4UHVlMlZTc21wWDZTUERHX3Bmem5xZWotNHZWMjdxQTZiODdnQ3B3T09uQzl6aGRfRlE5NHh4eHF4OEk3dlFYNDFhQXh4c0M2UEtIUjdndGZQNVZIMlhsQ1FzZjRXQlRCblJGcDdmcWc0eUdYV3Q3c2EtMFFwSEtFQkVsUktz?oc=5",
-   "source": "TaxGuru",
+   "answer": 3,
+   "why": "The headline reads: “Amit Shah on Jinnah Remark: UP Will Not Forgive Congress, SP”",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQTRqWl9Qd0d0SHhBMUR0Q0VfZWNiQUJFYmRWWGFNYWYxUy1CbUp6Nk5OVmhfb0tEYW1GeDFkdnZmbDNEbVVjek9DTC1CVnhLMFFXVWhIVmNIQ1hSd3ZuTTJfbXBvYXROaXJIRTJwN1RNUldNZ0pvR2FVeXppcUo4NkF6N0xQQW5yZ3dXUE8xTm5DYXZPQnRyTjBpMlNFSWxldEE?oc=5",
+   "source": "News Arena India",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Omitted Rule 89(4B) Can’t Be Applied to Pending Refund _____: Bombay High Court Allows Rs. 87.21 Lakh GST Refund",
+   "options": [
+    "Sukesh",
+    "Proceedings",
+    "Section",
+    "Punjab"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Omitted Rule 89(4B) Can’t Be Applied to Pending Refund Proceedings: Bombay High Court Allows Rs. 87.21 Lakh GST Refund”",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFV4TTUxMmJpY3Fac3Y3c0o5d0RDWU9SVGV1MEtILXpFdDBUQ0Z0VjhLeWdrYUlnZTc4c0dWR2Q1S2F3NVRXT0NjUDNuRjJnWThYOWJuQW9JTlZvd0gtVDB4VjFvUW1qOUJoQlhLNU9QXzJMS2hwY3EwbTI0UmpkbQ?oc=5",
+   "source": "Juris Hour",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "The Doral G20: _____ Trumps Economics",
+   "quote": "Russia and _____ begin largest prisoner exchange of the war",
    "options": [
-    "Corporations",
-    "Geopolitics",
-    "Laying",
-    "Global"
+    "Taxable",
+    "Ukraine",
+    "Schedule",
+    "Serote"
    ],
    "answer": 1,
-   "why": "The headline reads: “The Doral G20: Geopolitics Trumps Economics”",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YNTFQQjNxOGdrS2tUYnROYzFURzRwZzlYanZEWWdzZUpJVjVFSjdMaTI1XzRUWnBpa21BcUt5cGJKZXYyd3VmaGY1NDg0MjNBY0UwRGRhOTRYdlNDMHFXUnY2bnQ2NFh2LWhfS2ljQjFHUWVtRVBXbmxEMA?oc=5",
-   "source": "Council on Foreign Relations",
+   "why": "The headline reads: “Russia and Ukraine begin largest prisoner exchange of the war”",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Union _____ 2027-28: CII seeks 4 pc fiscal deficit target, Rs 12.7 lakh crore capex",
+   "quote": "Inflation May Stay Above 6%, But Is RBI Done Hiking Rates? Here's What _____ Say",
    "options": [
-    "Disruptions",
-    "Former",
-    "Budget",
-    "Equation"
+    "Brokerages",
+    "Sole",
+    "Japan",
+    "Affairs"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Union Budget 2027-28: CII seeks 4 pc fiscal deficit target, Rs 12.7 lakh crore capex”",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDRocE5kZnV2VTdkNVF1ZjJHdDljQXBKbVl6dkdBZUtmcUFVMi1IRDgxcUc1S1o1ZFBNSDQycUNhT0VIUWdQc2VTeVhfSGthTTh5SjBOMGJ4OVhZNWpXY3RIZ1FuZkJJNVBoUGJNSkx2VUotZmJmYnJzOWUtYWtyOG9DSVR4Yk4tWENSNWh5a3llX0hpM0FnWlNoVU1YOFdieGk0RUtub01nZmZxZ0dsWkFLaHUzQ1dTNmprN04tZGVuR1RqQUwwWTV0NmlwX211RHRUTw?oc=5",
-   "source": "The Hawk",
+   "answer": 0,
+   "why": "The headline reads: “Inflation May Stay Above 6%, But Is RBI Done Hiking Rates? Here's What Brokerages Say”",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVlhTC1JRVlmdzZuN3lvQndKNkZPcnBnbDQyTk5VRzhrUG1DZTc0NHJUVFRTYUEwWHd4dndZYWNQS0JJeTZQazdUWXVzMmdueVpuQjAxeWVCQzFKRUx2RnhCN1YzbERfME54RVNWRHV6NGRnTjNKQzQ5SmJMbEVDdF9QSDZuTjZnVzJrYy1CRWlsUGFhRHpDLV9vaERKTnROd0pEUURmRktLQVlGWUlfUHZON0RmcVVMeG9NallxQ0RybHp5OWtXeGJERVFwUdIB1gFBVV95cUxQamczX21LMTExRmsxRDZLbmV5aTlmNzc5djcyZVM5RWoxLWZsMDdUSjY1aDAwdS05c3YwQmpzWnhORHA0eElrS1N6NllIQ1IxX2NTZTBTRXV6Qy00WVl2Z0g3X0Z6eTlteXhpdnIzV2VveGtHMkJFOE1ORV85d2lrWFRsY2F3WW9JekRnUm5JWGdOVEFfaDR0QW1sQ3BZZElUV2tETlZnM0hIWHJfRUFZWlhMZFFhQV9EQUFrS1FaX2cxUzY1eFBzMEFIZ2VLMTd2U3dIUG9B?oc=5",
+   "source": "NDTV Profit",
    "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "'With 850 Seats, Lok Sabha To Become Like Chinese Parliament': Congress On _____",
-   "options": [
-    "Nalanda",
-    "Screening",
-    "Delimitation",
-    "Irregularities"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “'With 850 Seats, Lok Sabha To Become Like Chinese Parliament': Congress On Delimitation”",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDZ2NjhJcmVsTi1CREFsY2FoSmtBcktJSlg5UjN2dVRLNGNjZ1hFX1BiRjg2MEhLUG1BQUIyMFFpOVM4OEdZVXhpSWlpN2lfOHQtcS1MMnEzNFZzaEVDZjVLREF5cVg0bUJMaHF5V3l6ajk2dy1ZQkFaUDI0U1dpekw3WmNsM1AtMkJpM0F0YTIwN2RtVHlXM3hYWm5LY3k0ZEhja1pRSUFpVFFhUkV6bkNmV3NTNWgteTdFSm5xTmPSAc4BQVVfeXFMT0RMdC11YWl3RzZyeWpJblVueHZGVGhLTlBXLXpIYmlSakhpakJSMngweFJ1ZHZ1YzhNZ3p3Z0x3ZXlhN1A5YjlBeGRIR011Z1VUcElTeVZkZGcyMEp3Qk9LOVFDUGdvY2pyVlo5N21OSnpHZGx1S2VRRE10bEZtQnRuczJKYU03WTQzQ3N3aFc4a0M1THV3VEhYYTNzZGpmUXFfaDh0ZmlKdURoZ0RJZ3pKaUhVYU1LUEo4dFJTc25GRnR1SC1tbFloVTNINFE?oc=5",
-   "source": "Outlook India",
-   "cat": "parliament"
   }
  ]
 }
