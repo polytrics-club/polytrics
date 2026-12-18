@@ -1,80 +1,80 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Modi’s Global Economic _____: A Defining Triumph for Indian Diplomacy",
+   "quote": "All election and SIR-related files safe after fire at Kolkata office: Election _____",
    "options": [
-    "Filing",
-    "Seeks",
-    "Procedural",
-    "Leadership"
+    "Pillar",
+    "Uttarakhand",
+    "Recycling",
+    "Commission"
    ],
    "answer": 3,
-   "why": "The headline reads: “Modi’s Global Economic Leadership: A Defining Triumph for Indian Diplomacy”",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjAzU2dpRnVjU2F3dGYyWnN0bjFQQ0pZSjJJU3FmUFBtb1VyTDFFX0ctaDVfc2h4WEZzU0dZdDhXYVk3Z0RxUDNta2Z6UmVIcW15Q3pKUjMwOC05eS01Vmk5S1F6c1NwMF83RWNneko2MUxCN2RPdEhhRzBQMXVwa3JnS25YM0phdDdHd1RIa1hqRk1lMmNPTzhmSXFmclVoWnRka3liVkFEQUh6ZFotd05nTktSNUt5dkoyOTIzWHbSAcYBQVVfeXFMTU1ta1h1aWJyb2lZSGtiUDhkQlMzdmJyRm9wcW9YS0MzcFFhSGl6UUhySkJmd29OaW1fa2pVaF9qZmxBa1c2akh0ZlpIYm5ING1RS2I4QmxOeFl0LUFkNVcxNTFNSU5HbWtTLUlCNHVnTGdDV2ZNRnlFMXNoVWVuMkpPaFpxS25wOGkwYU1ab2YyMHVpTk02bVZjZklyVGo2anRZR1I5em9aNkJQeHJXWS12VUVtbDFUeGRuXzNKS2hEOFh3eEpB?oc=5",
-   "source": "The Hans India",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Govt lists 6 new bills for _____ Winter Session",
-   "options": [
-    "Passed",
-    "Broadcasting",
-    "Parliament",
-    "Resignations"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Govt lists 6 new bills for Parliament Winter Session”",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDBDR3poZHpiYlpuVWpQVVh5cXlFSk93OTJNMWxpc1U5M1JQbDlFakNnX3ZfMTNGbGhFZ0NVTEpPb0lHZmxnWlhXZTZNaW1ZNE81clJhUTJtNVZ5cDlVYXpmdGVNcXlCZFRpZlBORWQzRGpqVDYxekdqMDYxYy1WQjhEeTNWdThqdmx5NGwzNUI2bGMwS2NjejBVOHJ0YU5OWmfSAaQBQVVfeXFMUDVaV0V5eXZKVDg4TUVZWU53cEJIc000ODhrLWVnbXpJUTloa0ZVakUxOTBXdVBuNHRfcVdjVWx3TnJBeUtIT1czWkNEV3VkT3gzdW15M1RuLTc5cWZXel84b3B3dldyR0RQQlZpQS1TQmJFb01tb1RZMFRpZG5NVHdiV2J4U1dsdGU2cG5ZMVR3ams1Tmw1TVJTMFZISVE2Y2Vualk?oc=5",
-   "source": "Rediff.com",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Amritpal Singh's Akali Dal (Waris Punjab De) _____ Row: Supreme Court Asks Party To Approach Delhi ...",
-   "options": [
-    "Water",
-    "Reviews",
-    "Bail",
-    "Registration"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “Amritpal Singh's Akali Dal (Waris Punjab De) Registration Row: Supreme Court Asks Party To Approach Delhi ...”",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZEhmSnkxdTFlSGhBYl9zbk9Gbk1xUi1KM2NxSlBMNnh3RGJtS1NBa0l0akxxVWQtZV96MUlJbDAzRHdiQjAtemR6TURDSXpWdHd0bmJ4SWFNbVh0aUtKLXNPYWQtR1k4WDU3UnBDdVJ2T2lCN1RNaHZOanNERC1Ha2JFcnZtSE5ZRGNWTk9Xc1FaR3ZUSi1wSzhfRGpBaTRxLUxqdFJHNDN2dzIxZGtoUDZRZnlxcmZjUzNQNk5TOENuTXo1dXJWV0RmQ190eWdWbDhCVm9wY0JZemdGejFGVGgwY05pZ9IB6wFBVV95cUxPVTNROEY3enVtSEhtN2VhcG9Pcl9ZaEhTTFhZbWpjckU4NGQyUk1rZXlYdkhRTkpmNGZhd0Q1R0ZjTVZyRFdIZ0g0c2M0YWZ6Q0dNU3A3MW5RVUZlYUVaNnpxMDVVaGZjeTBsMEE5Vm1TYUZJdGtoaGluUzFoUWo1bkVEUWU5NXRUZTlidDFtbm5FSE91WDNDXzRuRWRLbW1XdFd6VTJ1a1JUU0VpS0plSWhRUHltTXRtZGVfcXpCX2hNVU5IZDlUcnVtdTlrR2I2Ti1KV0Naa2JYeVpaYWpjam5IVmZJdG1TbjZF?oc=5",
-   "source": "LawBeat",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "BJP to Decide Candidates for Vacant J&K Seats After ECI _____: Sunil Sharma",
-   "options": [
-    "Deputy",
-    "Notification",
-    "Expands",
-    "Domestic"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “BJP to Decide Candidates for Vacant J&K Seats After ECI Notification: Sunil Sharma”",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDFud2dyQWdGcGdiaHZBVUN3VXpFc3JXVXB4YW1KT0owQm9DZzJoZTZudWxab2dGbEIzbzVTUldfTWtUWVhUSWxEamdxWFZyRUtYTkFrTFhNcVpDRi1zVWdFR280YlgxejlMdURLdFFlTnktTUhfb3p3R0VyZXlHZHU4RnNmc25Kb2d5Z2dMLXdNMG81RkQwazQ1bENSbm96bEtIV2lDWTVUcmM0SmVCNEdzWVNpTHc?oc=5",
-   "source": "Kashmir News Service",
+   "why": "The headline reads: “All election and SIR-related files safe after fire at Kolkata office: Election Commission”",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYTBmcGlkejI2RHFEN0Q3RC04QVM3ZHBFV0RMVlNLT19RbTEtckRhZGJCSGdMdkJDZnZTNHg2em1ZYzY3cWpMb2lBenBiVjNGb1dKR0ljbFpnSU1ZeXlONWx3NFlYZVpLaDYtVU1iS2s4VFE5Wms5cF90WDVhcVkwdW9hVVBGWG90eDJEQXpfMmE5Qi1URGlHc0ViMHFxd0hyTHJFTDRpclN2NXdrR3RMZ0VUWjhtVkx4U21ZR3ZZVVVpM2l1X0t0TWhXZWpXRXNlR213VHNpM09IeEVTanRLVWE1ZktseDdKM3V5ck9yRlHSAfcBQVVfeXFMT3ZRZDh2aGVpWkhuODNNb0h1V2lLd0ctdEh0ZVc3U1hnRnVoM05zenY2LUhFeFNXWjBHeVV5MmJxOGxpUFB1ZnhsOU4wdkQ5SThqM0k3NHV6cWRSZGcwdDBxMG5iUjFzMm8xeWQ2YXYxbDhTTVloNXhWLUdncDhVdmtxNHlZMkFsOS14OVpvUVhFZWJaUnE5SC1zU19kSmZsaWJ4SXJLWjN5S2VleUhQeUI1VVNmdFZsZUJRNTU2ZGh1Y2lNUFl2U0lNWWlWX0JmLWQyOVY0ZHNfQ21PUEdwQWRRVC1HaDJ1V05TZnhoTlVMZ3BkSTNoUQ?oc=5",
+   "source": "The Hindu",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Hyderabad's _____ becomes deemed-to-be university, plans courses in AI, quantum computing",
+   "quote": "Congress to raise tribal unrest, electoral irregularities, inflation during Winter Session of _____",
    "options": [
-    "SFI",
-    "TV",
-    "GRIET",
-    "ACP"
+    "Mangione",
+    "Parliament",
+    "Absent",
+    "Placing"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Hyderabad's GRIET becomes deemed-to-be university, plans courses in AI, quantum computing”",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbXFvdXJFTGhXb2l5UUx0UW5zUXVBVU5ucWptRDlxWVBXSkcwWFU1QkZVZ1RfMlhObnFvMmJSa3V1Z19uM2ZqTnFvYXpVb0JURWJWLUdrLVBKbEdPYndWYWZoVU9hWGdNZGFTWFktcF9rYllkeWktdWpaaUxYNlZFa0Z2dUVYRFRzdnNxaUxKckRiRnRldVBTVDVBMG1obHRRb3pEbWJOczExdUtWUGtUN1dSY0lvd3BXc0tDeVZVYjVWOE9hOTdNblBWcXkxOXQ4a245MkZkbHFkNDRKaGs4Si1kVUF2ZHBneV94dGw0c3dfTjh5clhrRtIB_gFBVV95cUxPblNwcFNybzdURHpzMENCWE9RUjI5bl9jajhWNU5wc1NaLWNpZFd4bHRvb3FiQTBiRTNRQ1M1Y1prMy1sbDAzT0hrMTdCSkg1WExFbi1jRE84VW9IRTZBZk9fM2ZsV096aEx5YkRJdW1CSkhKSHNhb0FueENXblZqaWh0eUtDOWpPbWlEZTkzMVoyNFJlWWt3cXlObm5RcG9GSGZVTDZzbTMxeXlWb2lEdF92VmRPT3IxdktmZHJnVEwxQV9DcWdrb3MyU3pZU201WXlBd3N2cy1CNTZrZTdpeGpCS1dpQnVpemlvM2d5X1ptSExJMmk0SHV3bXpZQQ?oc=5",
-   "source": "ET Education",
-   "cat": "policy"
+   "answer": 1,
+   "why": "The headline reads: “Congress to raise tribal unrest, electoral irregularities, inflation during Winter Session of Parliament”",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZzhaem5WekdVSkk5Vm5UWUN3TjJDRWV2ejBiRzhCRWZJeDllLWtPbi1HSkFhOUFTNmlkNWV6VldyYWhsa3JSdmhYMGxlY1RLR0hQMU1vUGFnVVd5U0xJWDdwYnl0ZTJOMlNwZDNlM0gxS1pRMUt4WGFDNEZBNVZQZGh5cTRDdEdEYXpEX01XRUNDWUllOGczRm9OazhpVktfaGxyVGJIaEJiXzUydWJHbWdVdzNyNmt0OHVzN3RRNzY5aEs1STIxWGZ5UXAyUElSS0xOa3EzMENxNmp1U3Z6VjV1amNHMGlL0gH2AUFVX3lxTFB5UV9zTWw0NjhlcEkwdW00RTRGSENJdnVuNmFHS20tOTE3aFk3TURMNjhrUVFTWUp3LThQUGI0UjFzUzhObWJMWEZyV0dUQTM1YnF5OEp3S3pmeHJSek9tN3d6R21EeDhTMlMzYUMxa1NROWZjYjJFYXZGUVJfSVFQUFdIb3plN1F3TXRyaWFoYTNya1kybkdGcUJLQVBMbnlJQ1JDTl9Vd2NWMGFoRUttVXg0NzJaWVRGY1hNQ1d2RGFWblBNTUUzYVcySl85S0NFZUNVR3F2R0NLNFNndGtlazZybGM0TWxnMFpsaTBlQkQyS2xCZw?oc=5",
+   "source": "The New Indian Express",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "US fans enjoy '_____' as blockbuster films released on same day",
+   "options": [
+    "Dunesday",
+    "Used",
+    "Liang",
+    "Express"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “US fans enjoy 'Dunesday' as blockbuster films released on same day”",
+   "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "RBI Repo Rate _____ to 6%: Home and Car Loan EMIs May Rise",
+   "options": [
+    "Increased",
+    "Capacity-Building",
+    "Household",
+    "Visit"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “RBI Repo Rate Increased to 6%: Home and Car Loan EMIs May Rise”",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOeTBUNFJOSFJpTEkzYWV1Z3dLYVlwbE5kajNLenFtYllHWVVSdENBZkNoYUpITFVfVF9jZ21iWFR6ZExjX3JKdWZ6Z0ZuWW1CTUNiREE0Uzh3OXhGeG9USk5YSjZxdE9jU1RxX0hMRjFKaURTSkJz?oc=5",
+   "source": "LiveChennai",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "LiveLaw Daily | Pawan Khera | Mehul Choksi | _____ Mosque | Bilkis Bano | West Bengal & More",
+   "options": [
+    "Policies",
+    "Russian",
+    "Brotherhood",
+    "Sambhal"
+   ],
+   "answer": 3,
+   "why": "The headline reads: “LiveLaw Daily | Pawan Khera | Mehul Choksi | Sambhal Mosque | Bilkis Bano | West Bengal & More”",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVNYWVQR3c4bUotVTA2bXRjcjZsek42bUFNUEJfcy1UVWMzT0FKb2x2M1ZnZS1rQ04tWnNDMENxSzBuV1c0eU51OG5mUkt5djh6ZlhwcnBvZEh2M0FESFlXMmFxNkcxOVZIU1VzV0NlWm4wY0FVUUNFTERmQ0VSQ3BTVEpMRDVXM1I4MHRUVk83QVdMczRwWU9BNlc0dGstYmxWVFp6Q3k3cXg4bXprbkdSUXTSAbQBQVVfeXFMT2s1TWFlUEd3OG1KLVUwNm10Y3I2bHpONm1BTVBCX3MtVFVjM09BSm9sdjNWZ2Uta0NOLVpzQzBDcUswbldXNHlOdThuZlJLeXY4emZYcHJwb2RIdjNBREhZVzJhcTZHMTlWSFNVc1dDZVpuMGNBVVFDRUxEZkNFUkNwU1RKTEQ1VzNSODB0VFZPN0FXTHM0cFlPQTZXNHRrLWJsVlRaekN5N3F4OG16a25HUlF0?oc=5",
+   "source": "Live Law",
+   "cat": "courts"
   }
  ]
 }
