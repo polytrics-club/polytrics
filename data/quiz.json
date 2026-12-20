@@ -1,80 +1,80 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Inflation At 6.1% Wasn't The Only Worry: RBI _____ Flag A Deeper Problem After 75 Bps Rate Hike",
+   "quote": "Centre Extends _____ Oil Block Bidding Deadline For Ninth Time",
    "options": [
-    "Somali",
-    "Rasayan",
-    "Split",
-    "Minutes"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike”",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMFdrQmtRZzFraVNNSzhiOEhNdV9FRHNtUGNSVG5SMUdCeUhnbk93Y3pVRFZkdXpxVFY0Tjl6NzFPRzJ5Z2JOZ2hrYkY5cmVaR1pXVVBDT192Vk9raklYYVZ5WDRVbjU3NlVhdEh6eFJKcGUtSzVIVlc3WHN5eGN0WVJlUFlvQlB6U25QSmFMa0RlRVZBR1I4ZFVhNUpPbnJuUW1xdEl0X2JsT2FKVURBVlZxbVBJLTRwT29TTjhRX24xWm15cUZTUlBzbWd0WFhDQ1ZPM9IB3AFBVV95cUxNdnA0OTZtRVNzOEZOY2VTRE8zX1ZodHlKSXpQd085SXFMbzBsNktzMkhob2MtZUhwa0phLXhGV2FaMXlfUDhWbEx5c1FtR19qSnZ4UGFRY09CY0N4ZDBxb1FRc1hNUUkzWkF0b3QzUHBjRjVwTmhaV051VjFBMDlQc182c3VXRDFXN3B2NGlPZ3lSeXAwRW0zZ2tPZFV1dDQwRlZTWEt3TlVRbGhuSmlTSU52bmlqZWVhZ1NsejhXZGZ0a2lVcVFqNDdrWThzc0NSY0pENWR6YkhCQ0tO?oc=5",
-   "source": "NDTV Profit",
-   "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "An Election _____ for colleges: What will change in Keralam's campus polls?",
-   "options": [
-    "Lawyer",
-    "Shah",
-    "Infrastructure",
-    "Commission"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “An Election Commission for colleges: What will change in Keralam's campus polls?”",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcmhaR2tBQ0I1cmRsaXhNU25XVXBuWU9jcVQ0V0hpZ0hvbExkWTZ5MmkwZzhTRzAzUzBYTVp3aFdjNDFRY2VjUFVpWG9Da25vNzBRWTVGX2h6WkpRMUQxSVZSMnd0OVQxeE81X2JQSEdGWVVlVEZVZl9QR2ZwQlJ6TGlVOEFNT0Y0V0VlbHhDUXRmeFg1YzZaNDVFcGViTGtxemNrelk0UFRpUG5tb0U4Rkx6Wk5LM0taWkVnRGwyLWxHc1RVRW9oV0F3?oc=5",
-   "source": "Onmanorama",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Explained: Why Madras High Court Cited _____’s Rule and Article 356 in Tamil Nadu Land Dispute",
-   "options": [
-    "Crown",
-    "President",
-    "Cong",
-    "Public"
+    "Delimitation",
+    "Deepwater",
+    "Poll",
+    "Obey"
    ],
    "answer": 1,
-   "why": "The headline reads: “Explained: Why Madras High Court Cited President’s Rule and Article 356 in Tamil Nadu Land Dispute”",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZUNQeUVFZTJkd0R1MDBmbDJiYV9keVNDODBpdk1ubWptNUhadllfb3Y1TW9TMjJhcXJncUVCWXdfN3ExcWVuQ3d0UnJhWmJaZnUxNktVZUFWSUY1NDJHV3ZlYnEtZjdGZGF4YnNCS1c4R1dscE1rMmNmbklUNGU3dHVkX0I4Ny1wSkgwMVNqWnZXRWg0ZVhTN2N3Rkswa1R2RFdXOV9jdV9jckxCbmRHQjlqMjRCa3MxMG5YbzlzSi1Ucl81Y2NOWnFuVXFqOWQ1ODUwRmo1ODVFaXoxOEE?oc=5",
-   "source": "Open Magazine",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "India Launches Semicon 2.0 Chip Design Programme to Boost Domestic _____ Industry",
-   "options": [
-    "Threat",
-    "Higher",
-    "Semiconductor",
-    "Trade"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “India Launches Semicon 2.0 Chip Design Programme to Boost Domestic Semiconductor Industry”",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzZISW01NERLYXFKV1ZGY3Z4RnFBc0xKcnFQTWFvRHpObUhHUGR6UC13V0ZQSkdFbmJkNjQ2c3Y0NkRvS0lGTmlua3pDWFozTlBqVVBMWmtxVzRERXlHNkliei1WUjJ1MEpfQl9SR3VOSGZJZkk2YVgyM1ZkbE9aSGs2ZzY5Z1dJLXNEdzRFS2J1MVRYZlpaT0huYUNJSTlSYTc2UzdHTUlpSkl4Y09YQXQyVVZkVTZw?oc=5",
-   "source": "Bold News",
+   "why": "The headline reads: “Centre Extends Deepwater Oil Block Bidding Deadline For Ninth Time”",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV052TkYyQzZ4ZUsycFByckRRWlJYQl80amJwcEtmOFpGS2ZRdHRZbGNaUjY4NDQ0UEp3MG5OcG1nQW5YcEhXNnFKNGhqWHI3b0p3ellkSXNGTlFXZFIwOC1pNHk4UE1IUUJBZEdPOTdkTVJoei1wbWRjb3g0MFRQb0o4WS02OGtyenFGSEw3N2hsRk5LRWt3eTZTbnUwWUI5dkNlLVBBQXh3MEJx0gG0AUFVX3lxTFBnT0xOUktfUFlqTmhCV096VVZZVXlpNHU3NFFBZkt4VWw2YllyS2c4clh5T0R0M3gwS1czZzY1c3ZKX0Jaa0Z0Q0pHdEgySHJEcFAybGp5ZEFvWWxZRkRnZ3Q2WGxVSURIclhIWnNyaDhYZVlEUGVxc2M1VEg2SFQ0LTBXZEV0bjRLQjJyZnJCZ2NyaUJlSUd3Z1JtUjF0bFVkODlLZ0hVSG1kXzZMZnJmRXFnUg?oc=5",
+   "source": "NDTV Profit",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "\"An alliance rests on mutual respect, not unilateral decisions\": NCP (SP) hits back at Rahul _____ over Sharad Pawar remarks",
+   "quote": "Seven Sittings, Six Bills: _____ Braces for Stormy Winter Session",
    "options": [
-    "Hope",
-    "Britain",
-    "Challenging",
-    "Gandhi"
+    "Party",
+    "Three",
+    "Parliament",
+    "Creators"
    ],
-   "answer": 3,
-   "why": "The headline reads: “\"An alliance rests on mutual respect, not unilateral decisions\": NCP (SP) hits back at Rahul Gandhi over Sharad Pawar remarks”",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOTFiNzB5M2RhYXNtYk8tTGlIUnhDWU9udVl2dGhLTzh1UnNYWnBNWmZkbXhObDNobTZ6NE9NbVQ2dk01S2VFREVwYTI1SkF3X0dGT2t1eThVVlhvQ01ldERkNUNlNkM4VWVsdFpuTk5pNjRVc3Q3dXlKSWxfcXNmRWp0YlgzZzlrMmVrQnBHSFNTci11S25UYzFsSnJRN1E4TG10Q1pTTGdaLTFOaWF4VlptMDNOQ2luaHNPMlZ5UzRDOFlwT2hxWlhNekowdGMzbWtHMGFUQVhYamhub1FRcXRweVlwY3J4TjhTMjIxZjJLRjBYaEhKNnNUNFBQNWlZMlhOdndBdlUxLURj?oc=5",
-   "source": "ANI News",
+   "answer": 2,
+   "why": "The headline reads: “Seven Sittings, Six Bills: Parliament Braces for Stormy Winter Session”",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVndlaVB6a2RIU1ZwRVV5M3dHR1k5RzE3SzQtOHFXUElXVi15MFBnV0RTcUN0ZF9NUUJNLTJpYXQyV2dFU2VMc3dPU1kwc01iOF9GeGdJN1VPMF9jN3RBRVU3LXFvT0U2VlJJOXZtNDJRYzdteExhV2JrcUNvMzdyV2RJb1BrV3M?oc=5",
+   "source": "Pragativadi",
    "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Odisha Holds Third Special Campaign Day Under SSR-2027, Officials Push Youth Voter _____",
+   "options": [
+    "Bring",
+    "Details",
+    "Registration",
+    "Party"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Odisha Holds Third Special Campaign Day Under SSR-2027, Officials Push Youth Voter Registration”",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0ZmdXdwcXRhRUw5RXhKcTVOcGpCNnZzMzY4VVhhdnVQNW84U0g2UU5WdVZKSXhDNFVaVE5hcWpobjNpYjctNGNUMGhHcWo3ODFhWkJHNnhLaWswc2ZWVnpiYURCVjR4RWpXMzg1YVVha3NhN1NHaDI1V1J1Y3ZNNUNUTEFLeEtvaW9uSjhTVlNkaDZZQUduRW14SXQwTEQy?oc=5",
+   "source": "Pragativadi",
+   "cat": "elections"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Maldives says it has documents showing historic claim to Chagos _____",
+   "options": [
+    "Revealed",
+    "Urges",
+    "Islands",
+    "Secure"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “Maldives says it has documents showing historic claim to Chagos Islands”",
+   "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Man living with woman as husband can face dowry harassment charges even if marriage validity is disputed: _____ Court",
+   "options": [
+    "Supreme",
+    "John",
+    "Explores",
+    "Office"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “Man living with woman as husband can face dowry harassment charges even if marriage validity is disputed: Supreme Court”",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYjkyYjZDLXNlOUdDMTQ2SG85U0xYM2dTekM4NHhmNDJqay11SHVhRTNBVXNmOGJPd1hlOHRxWWtsQnExZ2pEZWYzQS1BU0N1NDFURTAzZVdkYWFnTTNIZ0V1dk5BNFIwWnJRcng1ekplWjRmVlBJeVZKNEdET2d2LTdXWDd3WFdJMjhoby1KVm1kT1JDVXQtSkNpMUs2dG91Smg0QWNnZmJyeWF3V2YtRUZHY21hUXVGck1Od212ZEVKeFFtcUtiM3VRbzV6aVE2cVVZNE5BUlFkdVhjSG15bUVGMkY2R0s4Q0IySWR5bS1VeHM?oc=5",
+   "source": "Deccan Herald",
+   "cat": "courts"
   }
  ]
 }

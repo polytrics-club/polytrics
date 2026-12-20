@@ -1,37 +1,37 @@
 {
- "week": "2026-12-14",
- "start": "2026-12-14",
- "end": "2026-12-20",
+ "week": "2026-12-21",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
  "topics": [
   {
-   "id": "motion-2026-12-14",
+   "id": "motion-2026-12-21",
    "kind": "motion",
    "label": "Debate motion",
-   "title": "Is a universal basic income right for India?"
+   "title": "Should the death penalty be abolished?"
   },
   {
-   "id": "news-2026-12-14-courts",
+   "id": "news-2026-12-21-courts",
    "kind": "news",
    "label": "In the news · Courts & Law",
-   "title": "Section 21 notice mandatory for arbitration; BPCL’s appeal against setting aside of award dismissed: Delhi High Court",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3BPX0ZvTVp2bl9VOW9UWEVhNjVZbUxlbUI0SGtNaTdYZ2YycGNLMDZZbGlEUkFjYlJ0RUp1djllQy1QSFJidkNSRDA3QWc5N0d1T2JTX2RqaXFQVGUxd0ZHUHBIT2ZCMVROcU04UC1hQTduT0lFOGFOZjVrNWN0MGZESkwwdmxHRzM1bU5hczE1NEd4dzBHemZkbTRWQ3RLQ09EYjNpUE5DRW41Y1E?oc=5",
-   "source": "SCC Online"
+   "title": "IndiGo board okays record order for 1,000 CFM engines",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUs5NXkwMmdUTGhBN0pkeUNwVTdhRUJFOVJVNkJULTBKenF3eEEzampyalpJMmdIYVg3a29mb3cxM3V0ZHpXSzlmbzN4WE02SmYwSDhwZ0MxRnUxNmRSQ3dzRTNFOXo0WEctRG1aTElHd3BYUm9iT2R6RjN3T3BGVF90Mzg3OGIyaWJCSHZrSzF2VDhFSHZ0cVYyR2ZWemQxcjlRVUVhME13TWNfdmNxRkthSnRTV1BBVVlhcGhzMFVFeUR5ZEU1b29jSXNOZWplS2Vna9IB2gFBVV95cUxNSTY3QkFqU1lHOUtsejU5RjdWeE9mT0hnTjZUaG1vSHVUSXRGaFFkNDJ4TDI1NHp2ZDNuaGh4aDRMeE9ta3k0MEFhcmZ6c1lacTUxdDl0VnRycmNJeDBCLXk3LW90Tkt3MlRvMElQTWVBbk9XdVc1amI2UmFSVFpkTTB2UDVzSmdsLTlYMGJjOGZEaUJqeDhtV1hacE1LWWFvUlZqWVdLQTAzY1lSNkF2RDREdVBERjJlczQtdnFWNUliX3o3X2tLSXRsOE1FdGhGTXVZemIzUnpMQQ?oc=5",
+   "source": "The Times of India"
   },
   {
-   "id": "news-2026-12-14-parliament",
+   "id": "news-2026-12-21-parliament",
    "kind": "news",
    "label": "In the news · Parliament",
-   "title": "Akhilesh Yadav under 'Rahu Ki Mahadasha': BJP MLA Nand Kishore Gurjar",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOS1JVldYOVZrS041MjE4dGw0aUNBTmFxUU5nMXlOMV9vTS1ZSXQ5MHhfcWNKaWlsbVhhY3g0RkFLcXpJdGNWcGNocm9EaE54R1h2ZzNvMHExdXo2Q0l1UHdjS3ItTmVYeXZvaFVHX09MV0E1QzJTWmpEUHc4MGxxRlNDcTV0SWxfYTlrMmFXVWNwN2xhcWtvWkFYQVczeno5NmlWQmo5aDNSOHdQcFFTNHhPSEJXU0p5b2E2WV9QblN1UElRZnc?oc=5",
-   "source": "ANI News"
+   "title": "Govt lists 6 new bills, including stricter anti-doping law, for Winter Session of Parliament beginning Dec 21",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOODBraExBNVZsS0dRamdzelJGejJhQ2NUeGE3WGJUWjZmWDhNa3BhR1pUcGlydHl2TmFRT2E2SW1wamMyVEkxbXVibjFkbU5NMS1BaFlQbGlfbDIwYjdUYWhWUElINzVXU1RQajQ3Mm5OVkVhc0hONDJKZWluZzdWcDF1MWQ2MEZkRS1xZjFFdV9aVEozNjRmWHNCU19KaDF3OVFDMWxMNWd6QzdOWFozM1lpc1FwazVUbEs4Q1k5YWdzV1hCZXRjbnBPWTB6QQ?oc=5",
+   "source": "News On AIR"
   },
   {
-   "id": "news-2026-12-14-policy",
+   "id": "news-2026-12-21-policy",
    "kind": "news",
    "label": "In the news · Policy & Schemes",
-   "title": "OpenAI and Telangana Explore AI Investment and Cybersecurity Partnership",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LZVJhbjRFdVdIY3FkQko1Rm5nUUdYcDZDQ2l0WURrYzgyaVIySEVDRkstMG1FdXVVaHQ4WmFwdlNJeUVXY3cxd0tKSklWc0xNMmVCNXdWcnppcVVZNTNUSVlQX3VReEdadnVlLQ?oc=5",
-   "source": "The 420.in"
+   "title": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZXFEMC1ZYTlhdGdjUFlac0tuaTJSOGs2SGo3MXdLVTh6eFo4ZHhGUDhJMDlQbUpCS3duam04QnBCdkktYXY4SjVSLU5hOHU1SmFOT0NBdHN5MUJTdDIwdGFndXVaeUUyUUlqUVRRRkJlaTRHNzlZOURCMk55U2lfRnN6NUF5cnBTd1BCR3dxX2swWTJrSXJSNFptVWdMV3VGeE1XZm1XSF95c0ZGb1ZqNmRBUWZwRlQ1QXhHaTY1dzd5TjBLeXcwQm9CZ0Z2QnctVDVmX2dueXR5MkQ3eE41OWtWUENDUldOLUxhTmN30gHzAUFVX3lxTE01MTM4UXRzTzlrNVhCakxGVFhIVFMzb0Y1c1l0RDBVQXdsaVpRVi04SThvMU5sUWhnY1FoenVuZjBtNHBCRm5DNVZVVDZOYm5kSTFCX1RGaW9OSkh5WFRER3NwRldWVmU3dmFOMG1GaGFUTmI5anhPTHpHSHBCWElpMER4enljZGczbWEwV0djUHY2dVp0RWxUczhDa2tTUlJaWklJektYSTdzazZDNWdkc3F0XzFadEZvV1hKQUU3MjVMNlBWamhWOWxHYlN2bTVuMUVTdDlLQWJ3a3JNbjk5TEJuZVBCa09oaWg4ckFkcnZaTQ?oc=5",
+   "source": "ET EnergyWorld"
   },
   {
    "id": "open",
