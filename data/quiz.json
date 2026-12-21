@@ -1,80 +1,80 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Centre Extends _____ Oil Block Bidding Deadline For Ninth Time",
+   "quote": "NATO vs. the Shanghai Cooperation _____: Comparing Two Security Frameworks",
    "options": [
-    "Delimitation",
-    "Deepwater",
-    "Poll",
-    "Obey"
+    "Stops",
+    "Jaishankar",
+    "Duties",
+    "Organization"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Centre Extends Deepwater Oil Block Bidding Deadline For Ninth Time”",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV052TkYyQzZ4ZUsycFByckRRWlJYQl80amJwcEtmOFpGS2ZRdHRZbGNaUjY4NDQ0UEp3MG5OcG1nQW5YcEhXNnFKNGhqWHI3b0p3ellkSXNGTlFXZFIwOC1pNHk4UE1IUUJBZEdPOTdkTVJoei1wbWRjb3g0MFRQb0o4WS02OGtyenFGSEw3N2hsRk5LRWt3eTZTbnUwWUI5dkNlLVBBQXh3MEJx0gG0AUFVX3lxTFBnT0xOUktfUFlqTmhCV096VVZZVXlpNHU3NFFBZkt4VWw2YllyS2c4clh5T0R0M3gwS1czZzY1c3ZKX0Jaa0Z0Q0pHdEgySHJEcFAybGp5ZEFvWWxZRkRnZ3Q2WGxVSURIclhIWnNyaDhYZVlEUGVxc2M1VEg2SFQ0LTBXZEV0bjRLQjJyZnJCZ2NyaUJlSUd3Z1JtUjF0bFVkODlLZ0hVSG1kXzZMZnJmRXFnUg?oc=5",
-   "source": "NDTV Profit",
-   "cat": "policy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Seven Sittings, Six Bills: _____ Braces for Stormy Winter Session",
-   "options": [
-    "Party",
-    "Three",
-    "Parliament",
-    "Creators"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Seven Sittings, Six Bills: Parliament Braces for Stormy Winter Session”",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVndlaVB6a2RIU1ZwRVV5M3dHR1k5RzE3SzQtOHFXUElXVi15MFBnV0RTcUN0ZF9NUUJNLTJpYXQyV2dFU2VMc3dPU1kwc01iOF9GeGdJN1VPMF9jN3RBRVU3LXFvT0U2VlJJOXZtNDJRYzdteExhV2JrcUNvMzdyV2RJb1BrV3M?oc=5",
-   "source": "Pragativadi",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Odisha Holds Third Special Campaign Day Under SSR-2027, Officials Push Youth Voter _____",
-   "options": [
-    "Bring",
-    "Details",
-    "Registration",
-    "Party"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Odisha Holds Third Special Campaign Day Under SSR-2027, Officials Push Youth Voter Registration”",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0ZmdXdwcXRhRUw5RXhKcTVOcGpCNnZzMzY4VVhhdnVQNW84U0g2UU5WdVZKSXhDNFVaVE5hcWpobjNpYjctNGNUMGhHcWo3ODFhWkJHNnhLaWswc2ZWVnpiYURCVjR4RWpXMzg1YVVha3NhN1NHaDI1V1J1Y3ZNNUNUTEFLeEtvaW9uSjhTVlNkaDZZQUduRW14SXQwTEQy?oc=5",
-   "source": "Pragativadi",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Maldives says it has documents showing historic claim to Chagos _____",
-   "options": [
-    "Revealed",
-    "Urges",
-    "Islands",
-    "Secure"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Maldives says it has documents showing historic claim to Chagos Islands”",
-   "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "answer": 3,
+   "why": "The headline reads: “NATO vs. the Shanghai Cooperation Organization: Comparing Two Security Frameworks”",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdG1TV1YySHc1bjV4b3lJWURHb2szdFRlaDdTa29rSlRZSGZ6OERtUGZCVTVRZWtwdDZYeDBkZ0tkQ0ZvT1ljR21sS0NPZl85d3VtblhxWXFDYUJlcC03LU9RWXdXWG1KcEtCTkF1WnlIWjZwdWhiZC0wRjhWU1BSaG55RmJibFhLMWVINEVCUmdDZ1kxOGRJeEltLXJ0ZExvWnZPUDZQWE1NTC1ZYW9PWHJoRnNwQmRJSGc?oc=5",
+   "source": "Modern Diplomacy",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Man living with woman as husband can face dowry harassment charges even if marriage validity is disputed: _____ Court",
+   "quote": "Empowering Youth, _____ India",
    "options": [
-    "Supreme",
-    "John",
-    "Explores",
-    "Office"
+    "Transforming",
+    "South",
+    "Modi",
+    "Cyberattacks"
    ],
    "answer": 0,
-   "why": "The headline reads: “Man living with woman as husband can face dowry harassment charges even if marriage validity is disputed: Supreme Court”",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYjkyYjZDLXNlOUdDMTQ2SG85U0xYM2dTekM4NHhmNDJqay11SHVhRTNBVXNmOGJPd1hlOHRxWWtsQnExZ2pEZWYzQS1BU0N1NDFURTAzZVdkYWFnTTNIZ0V1dk5BNFIwWnJRcng1ekplWjRmVlBJeVZKNEdET2d2LTdXWDd3WFdJMjhoby1KVm1kT1JDVXQtSkNpMUs2dG91Smg0QWNnZmJyeWF3V2YtRUZHY21hUXVGck1Od212ZEVKeFFtcUtiM3VRbzV6aVE2cVVZNE5BUlFkdVhjSG15bUVGMkY2R0s4Q0IySWR5bS1VeHM?oc=5",
-   "source": "Deccan Herald",
-   "cat": "courts"
+   "why": "The headline reads: “Empowering Youth, Transforming India”",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMEJQRWRkUnlZOEM1dk1MU2Y0UzhlU0RYU1U4ZE9FZkFhbFZrRFE1a1phenZxNFR2emlNRl9sTms2Zzc5dnhNaHBQQWZDSFROTzFxYkJvMHBWRkJ2RDhjNlQ5RHJsZWRLTFA3aE5FcEtBZmx1Wm53QXhHRkZDLVJuV2p0ZVdBNjg?oc=5",
+   "source": "Press Information Bureau",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "'Nadda ki dhamki nahi chalegi': _____ disrupted amid Rajya Sabha standoff over tribal rights",
+   "options": [
+    "Kharge",
+    "Hezbollah",
+    "Advocates",
+    "Strengthen"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “'Nadda ki dhamki nahi chalegi': Kharge disrupted amid Rajya Sabha standoff over tribal rights”",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT0Y3TlpYN1N3VnZ4R293VmNBcnVEYWZjdFZsZFRFMWZMTVhnWlN1TlJUbndQeGVDQ0tDNGNyUXA2bjRlOTEydnJyd3hqMFlCQXgwTzFBWjBLaEpTMk41blFpaF9sM1ZUR3Q5MDBzb3BkOTZtZkZkYkpUaGZrSnh6aUFLQlhSM2ZGOFpSSnBDajR6eW1fSHZBR1BncHVWR3g1ZU1yNkNsS1gyMF9VbkhDU2tKWXVlajAwbzJPZFlZRWZ1QjJ1VjRCWHdxZFFseHc3N2w1X1JLOE_SAeYBQVVfeXFMTTRYcG4tSjRVZk9kY2hhdGdNTkFuelFBYlZGaklBN21ScVQtZ0s2SFlHYUdBV0NhZnZNVktqQmtIWjdNUEtaZnZoSGo5ZnpwdHVqeHZJMFZseFQ2c0ROQVpWeEltTXFJbHo2RmpYdW9tN1VsZWFTcTAzMVZoaTdzLUlVNEo4SVhQUXhISXVRUk1ab09kRTNISE9VT0dpNmY0NFZrdDRqWUhjbHAwLV93RmJqUkF4VkZvcmJvV2dtSnlrUFRNNC1TZGMyQzJ2SjhqcHRnaDhjTFhnTVJ2UGNHT1JrQi1veUE?oc=5",
+   "source": "The New Indian Express",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Winter Session of _____ 2026 LIVE Updates: What Is On The Agenda Today? GST Bills, Banking Reforms, Key Debates and Latest News",
+   "options": [
+    "NdFeB",
+    "Parliament",
+    "Sittings",
+    "Transforming"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Winter Session of Parliament 2026 LIVE Updates: What Is On The Agenda Today? GST Bills, Banking Reforms, Key Debates and Latest News”",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUG93bEZpbzdEeU9Ld1YtY2pXSnRVRFZvMUtTSG1KZHZKNEpkendzSzdJSGhvaXZkQ0U3SlVfcWR0YVdFTjJBSW5VOTNJUEtQUWJDUmJZTnE0dTRwWUc0bWJqeTVvcC03ZUc1S2JVUjA1SnhwaXFZWUZKMjdMOWNDLXJDZk5mRUplb1NjZ3pvWXBSM2tYbUZZOW5pWDMyVGtYRjcwdHFFR3VhcFlMNnB3dmNaN1Rwd3dZV2FVc29hN1Qxckk2NVJJd2JESWRMOHlRMjRkRWotRTlGNWVGdlJrTkRlaHMxSm1oeEVVWUxiWVJ1Wmd5NHRCaEF5eUdGTG03RkRnQmx3SlZTbHpDckHSAZQCQVVfeXFMTmFobEpodEJjcmo2RHREZThtU082LXROeGZYZEFWTnp5djZvMXlRSGtKR3BMeGViTV9oaXZxNlZXcnNPY3M4UElZejY5MVFMZHNhUDMzTi16Rk1HMzJwbV9aUkI0THQ4YVRCV3ZYTWZJSUdxOVJlZVRMMUVYY3ozbVVEWDlXeVZwVWcwUG9pYlBDZkFmR1NHdDJzdllSVnFFTVNUc1VJZXRxc3llYWVkRXRLNkJKQW5Uc3NpaWl4OXdZMmVQbWdNN051aFpZbnFwd0NpbzhON1BkOHVyWXVMc2xqRnhDTDhKUHU3REt2V1ppWUZ4QlBfLVVDeHo5bS1QQlNZcWh1eHNCSDljZmJORjVISWdv?oc=5",
+   "source": "Jagran Josh",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Election _____ has become BJP’s ‘B-team’: U.P. Congress in-charge Gautam",
+   "options": [
+    "Outcomes",
+    "Commission",
+    "Progress",
+    "Niranjan"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Election Commission has become BJP’s ‘B-team’: U.P. Congress in-charge Gautam”",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQkR0dWZSN2l3aGZFelo0ZWt2LWt2M1dROHhNX0RYczREVkJwcE5hSGVYOU9La1RpT21iMWxFTDhsY1llM281T0hBSU1WbVZ1cUEwcFpYVmNfLURodzJEN3JwaktCcDFDQlQ4VENGLXVvOWhpUndXcUxwSkI4OFJ3dGluRVd1UlAzNWFzYXN5eTljenRxcndFTzBNa0xONEpwUjdIa0NGQ3R0TF81WDhnT1ZyOVBMYUN0ald4ZkJMQlk3UkhreUQwZVhwWkJQMXh6NGJlYkZ2cDlhREhp0gHjAUFVX3lxTE1CUUJSSENZSmNDOEc4NVpJc0ZUMGJlWHR1SFJJNlNLZUxCTTViemlCeURNbmJDNlY0YjNxUl85S2kxZ1BaNzRyODFLR2V4QVZfZ0wteXhPNTk2bTdOUmV1dzM5MHBUcGtTcGJOdWZPVnpRaHVoN3czSFhDcXE4NXpHdktqdUJteERxMUJyVlpMWkpvR0Q5SDVnQUpmNHNSMEtaWGJlclFacnZtT3Y4cWF3bElTNVpYaGlLa0NqM2Z4TnpUNldKeXFCTUR2dUp3NnpWbFdsVUR2dlR4cnRPYndVS2hB?oc=5",
+   "source": "The Hindu",
+   "cat": "elections"
   }
  ]
 }
