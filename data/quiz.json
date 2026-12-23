@@ -1,80 +1,80 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Parliament Winter Session 2026: Goyal Hails Trade Deals, Lok Sabha _____ | Top Updates",
+   "quote": "Karnataka SIR public hearing: _____ off rolls, judge says exercise ‘deeply flawed’",
    "options": [
-    "Advanced",
-    "Adjourned",
-    "John",
-    "Expanding"
+    "Prashanta",
+    "Voters",
+    "Quashes",
+    "Agricultural"
    ],
    "answer": 1,
-   "why": "The headline reads: “Parliament Winter Session 2026: Goyal Hails Trade Deals, Lok Sabha Adjourned | Top Updates”",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnctNE1aZUU5SFc1eG15SkhVazZJY2dkLVlHSnZ2R29tN0JLSW5qSzZORFhsVHNHSE1ERnRKbUM3UjVQSTdRaHF2SUs4Z3pxT0hZNWViSjhFdWJGN0NJalJVQ0JESEFyU1RuT1BsQVF1UXB3VU5PTV9PVFF2OVJVNlhyR2RFcW51cTg2SEtSZC1IZGJXTmxod2RxajJ4YXhfTTZtOTVNSmFmY3Bpd1BJT2x1SjNNSVdZblJ1aw?oc=5",
-   "source": "News Mobile",
-   "cat": "parliament"
+   "why": "The headline reads: “Karnataka SIR public hearing: Voters off rolls, judge says exercise ‘deeply flawed’”",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0ZycU5MczF6cy0wNFI5bjNNR2FMSGRvNnFfOFpObm93M2liSlB6ZnNqWkY4dExtLTZIbWtvenRMXzUyNk5RVzBsQVRwQUVKRzRRRXdkbDgwSUJ5Umg1YmxyUTRSSmNoYWJJRl9VbjdmUUZrQ05rM0Eway1lYlZBNVJuV3NINF9oV1lHWnFBLXg2UHFuczhvc2FzOVdwZTR6NVhnOGtPNHJMM2R2SU9rRjYwY3NURkMxb3J0VlhxY0RLYnhhT2lBTDdBaWRZTXVLT1ZNaVp4S3DSAeYBQVVfeXFMTmJNUUlmUUhGNDFpaFhPN2dWTTFpR19PZ3UzQkNXZ016RFR5cVdlREpfYmg4bVRlVTRDRUpBRF9OTzdsc2V4bjVPUmhFX2tMcHJyZ1BUbG1wWHZmUlFNbWNkZjNNbWFkb3dOZzgyR0FJdkk0d0RubzZNVVFRRTlkcUxoTjkteGgtMU1aaTFhT2p6RDY5WWRZOEhsZnB6NnE5S3QyNUl0a1dYQ0ZHNG1qVEx4dXNYRkRTcnp5ZGtMVXBQYi1VU2NGQmFvaTVlUVlqdmNuOGltZVN3aGZRb1J5THZMOEl4MUE?oc=5",
+   "source": "The New Indian Express",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Infosys, _____, gaming firms top list of entities in GST irregularities",
+   "quote": "Centre opens 2027 import authorisation window for restricted _____ hardware",
    "options": [
-    "DEAL",
-    "NHAI",
-    "RS",
-    "BITE"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “Infosys, NHAI, gaming firms top list of entities in GST irregularities”",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXp4aGR6dnlQdmZFdkdNdEh5LUh2MXVla0UyLVBianBRemZ0TWczQm9PZFlMbXZ4ZGQ5SnZaZ3FramlCMUFwcjRwMUIwVGZZRGJza2RkSjVMb1MxX2dBeVVLbDJ4SExRTU5KbEhFT1BBeEliWVRHeDhfOHlmbFA3aG0tdlo4dHp6MXRWNENXVUcwMVJ1dk5HcjRMV3ZsQ3hpNzFCMDNIWFFucm5EU3F2dm9OdlRvVUFsV0JqRWZDRnJkZ05CbDRzMkVTTFNRcHhUdHfSAdcBQVVfeXFMT0ZlNlI0dFFfLVhCQklJTmJXdGJVbFVpWDU4bjVDeVYwZlVselpwTkZNUTVpOC1oWGpkUGlfOWJ2bFZMcUpmQ0ZXV1VROW56MU1ocEJhYVhZWWN0N2V6dVlDMmlUbnhMUmNlSVU0M0FrLXFYS1dzVHJxMzV3cWZWTklCZHBwYzZmaHdQcTNIWU5ZczJWeVVnTm1YSXNoV09sdzhUZHJqVG1ZcXhJOXZ6S1dFUDY5bmh6Z01UTmVzVUhXWVAyeHBFVUlxM1pDWEpYNE9mVExvMUk?oc=5",
-   "source": "Business Today",
-   "cat": "economy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "AI, the New Extractive Economy, and _____",
-   "options": [
-    "Reset",
-    "Enough",
-    "Geopolitics",
-    "Principles"
+    "ALMM",
+    "FDRE",
+    "IT",
+    "PNG"
    ],
    "answer": 2,
-   "why": "The headline reads: “AI, the New Extractive Economy, and Geopolitics”",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00akhmSUIwSXNUcXNoM091NmFTVGFDUllMSWlxQmVNRGtiN3c3d2NhUGNEMjlBQ1FZazRROFU1NWFuY1BIY0tWWDhZYzBRaGQ4VkRuNzcwUWZWVFRqdjgw?oc=5",
-   "source": "Centre tricontinental",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "India’s National Wildlife Action Plan (2017–2031): India’s Wildlife _____ Strategy",
-   "options": [
-    "Conservation",
-    "Democratic",
-    "Women",
-    "Arrest"
-   ],
-   "answer": 0,
-   "why": "The headline reads: “India’s National Wildlife Action Plan (2017–2031): India’s Wildlife Conservation Strategy”",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVndLMmZiZFRVX0JtZFVwbFA3YXJ3Um1JTm52a3JpLU1yb0JES3ppQzBGMVIwdl9nM1N5ZTJia0lVbTF1b3JMYjJMWUNPU1JmNS1wazVJR3Zxd1lzOTI5N3J6WWlDaEZRbjVqbFNHbkhzSktwX2w4SFBDdkhZX3NpX1RURnpCcV9SOHBvU1pibkQ?oc=5",
-   "source": "IMPRI Impact and Policy Research Institute",
+   "why": "The headline reads: “Centre opens 2027 import authorisation window for restricted IT hardware”",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTUhrWTFKOFM0dFpDcjcwMmtpS2RwdzQ2WDh0aXB0aWlxbG9rZVdMOC1aaVM5bXRMT0o3SHJsSEJHa3BPaXJ4RWNWbDBkSmlUeTJlcXlPbnE5TldWS1EzR3BrTFpqZmc3cGF4NDV6NVpCSW9sdkcxZG9vdURaRlo2ZDc5RUdRS0g0QWVvTzZ5bGpFaHBDcC1RdmZDSFZyUC1OaVhUOER2VmQxUDNOLUljM29Qd0NoSXl6NGJtSlB4VFlVYnVBUlIyWmpEcG1vN3RLN3RIcUZn0gHbAUFVX3lxTFBJWGR1anU0b1RWakFtUVlWTUdLWkRKNEt1dUNxQV82MV9GRXZhS1JlVDlxdGpvc2dxWkxPTmFRNm41cWtLckFudThWZFMyYjhQbjJMNlRVRXlxbEdLV29oM0FsRkRPZ2s3OEdjMXE3em5Tbi14UkN6LU5IV0pRNjlieGlRMkJtM0lMS1I4UDVra0oxTE5NZHFHaFh1TFlrTlEzYmFmMnB3Z0REanY1QU1LYkNJTEFTQkV0X1dYT1ZIdWdSSVMyOC15dThyWEdhNXpRcXNRT3pVN1Q5TQ?oc=5",
+   "source": "Business Standard",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Pune Retiree Stops Rs 1.66 Cr Cyber Fraud by Fake ECI _____",
+   "quote": "Congress: Yet to decide on offer to discuss SIR in Lok _____, ‘tribal unrest’ in Rajya Sabha",
    "options": [
-    "Reconvene",
-    "Finance",
-    "Financial",
-    "Officials"
+    "Assessment",
+    "Sabha",
+    "Houses",
+    "Killed"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Congress: Yet to decide on offer to discuss SIR in Lok Sabha, ‘tribal unrest’ in Rajya Sabha”",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjZzcFZ3REFSaC15OGZ2Q0ZGUXdjSmhyNGs0RGVPV0ctenVBd1lpZEtRR1U1M255WFBZNDBXaVJlUmJFSHI0b1g3WDlkUTZLczByZ1JPVFYzMHFkeUlMWUVtNmEwbFFabGxfdWRTcENKWVQyNnpvbmo5ZTVwaGFRVVVwN0kxaGZMeE9KdkxJSTdwS0pZTHJGRE1MSVdSVEduckYxbkloX2VXbURVZGxzbThnVXUyUVlfZWhHODNBVmZyRzVwTElLWkhidlY2OEFodGZBamNkLW9sSEdQcnNQMWVhVWcwNzJVMFVONdIB8gFBVV95cUxNVmQzMjl5Z084RVZvTXpBc3NsWjRhVE9SZDZRX0tTOTZLWlJYbkNaeUZlTUhKQ1k3ZHBUQmhzU0Q4WkRyYWZFQlFlTUw3MDJjb3l0OUZhTTU0UkxpSkczZXdQV2VHczhrMmlNLU1qS2U2UGVsNjA0bERrdG1nRFBwdk94MmZvUTlYYmF3R3NhYUFBd0QtV2p3R3ppYVFJbGVNU3V6Y1hCYS1tV3JTSjhncHJDRWUyQ01QUHVJWGJuUFdXZzhTQThhdS1iRE8tSmEzN20tUHJiQ0lZb0d5ZURFVHpOVFAxVDlYMlhBeE5ZZkRDZw?oc=5",
+   "source": "The Times of India",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Deadly strike on _____ damages homes and school ahead of ceasefire",
+   "options": [
+    "Assurance",
+    "Connectivity",
+    "Officers",
+    "Kyiv"
    ],
    "answer": 3,
-   "why": "The headline reads: “Pune Retiree Stops Rs 1.66 Cr Cyber Fraud by Fake ECI Officials”",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjREMUVrZXBsWWF0WHk2WFo0RVR4dnp4U1FNaUhfU2VNZVRleDRHU0xjakdxSmpTQkRoYUdJQkVmcklyWF9JV1ZOSlBTYzRmNzJZTDlFQUV5bXVvUHBIYjZjNzZkaHFoMGxLQ2hWZHBPRjhWVjd4Z2ZZTDBwbTVtZzEyeFktR213VGh5VVc0eGdZRDRJX1NGMlNDTVhVWGJlamRieGNaLTF5VHFtTFlIQlBwaWU2cXE2UGFfZFUzb2ZjbWV3c0ttSWFuY3JEVW8?oc=5",
-   "source": "The Chenab Times",
-   "cat": "elections"
+   "why": "The headline reads: “Deadly strike on Kyiv damages homes and school ahead of ceasefire”",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Pending _____ Does Not Bar NHAI From Debarring Highway Contractor: Delhi High Court Upholds Two-Year Ban",
+   "options": [
+    "Arbitration",
+    "Netanyahu",
+    "Himachal",
+    "Card"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “Pending Arbitration Does Not Bar NHAI From Debarring Highway Contractor: Delhi High Court Upholds Two-Year Ban”",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KX3pnQk9MamF4bDc0RmpQSVBGRjRNTlhBWGk3bnF6UUliYXZRWmcxdHpjMF9obkVsVlZqNFFKWkpDRks2cGtUaVhmSHRBQVVwRlJVNW1TVkxwVjQxOEt3RDh5Nmo?oc=5",
+   "source": "LawChakra",
+   "cat": "courts"
   }
  ]
 }
