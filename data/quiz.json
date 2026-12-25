@@ -1,79 +1,79 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "No immediate plan for further military action in Iran, says Trump after _____ meeting",
+   "quote": "India-US Trade Deal: RBI Bulletin Sees _____ Tariff Falling to 11.5% From 18%",
    "options": [
-    "Govt",
-    "Ahead",
-    "Blind",
-    "Eisenkot"
-   ],
-   "answer": 3,
-   "why": "The headline reads: “No immediate plan for further military action in Iran, says Trump after Eisenkot meeting”",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "India's effective US tariff could fall to 11.5% after trade deal: _____ bulletin",
-   "options": [
-    "UJM",
-    "RBI",
-    "DPRK",
-    "TN"
+    "Waterloo",
+    "Effective",
+    "Collegium",
+    "Community-Led"
    ],
    "answer": 1,
-   "why": "The headline reads: “India's effective US tariff could fall to 11.5% after trade deal: RBI bulletin”",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbS00b053d19BRy1aSTFvYldQb0trY1gtakYwdWhNUWJwUlBCc0M3VVdGUFphbWtTSUJmWXJNbEJJYWhzYm41RU1aRm40TWt0XzQwY1NwWHE3VFJfX2JrMGVtS0J4Q0JyMDBITWQzTllqYWs5U0hKd1ptU2NoOEpvREE0NWdmQVpqdXVsWGI4OTRrMk5FWC1FVFFMcGk0d3hlLUE2QTFINjNXTTFuaXVRODFzdkR3bm1tMW1waEJodXNJSm1XTURDX1RWMktJaHlGUHBrYzVtRmF3c3NLVW91cG82R0Q5ZzllRkFGN9IB8gFBVV95cUxNME1iM0pvdU5MbFcybmpyZlQ5ZnZCT2NMOXk1V2NtYXRRZnhmNzBSa2xWSkM0Q3BSTmdpeFl0QVplcVJmT0hXbG1fblJ4a1dQRmdfNko2NDQtX0I2RDE0YklET0JjMTd0b1pMTUt3eFBZbnJWZFhRb0xuelNacGtWTVg5YXg4Q1dtbFV1SWh3Sy1udTZZMVJSVGxKTVVTLUdITVF1NXFWR0ZFYWZ6aVUyNHdSTG93N2oxMGdxODRtWHJpZlZjbi1Zd2RWd3NDQjhUNEFLbXZNMzI1Z0NCUVdOWmJxYWJpNzRPRE1rZXJxWUVBUQ?oc=5",
-   "source": "The Economic Times",
+   "why": "The headline reads: “India-US Trade Deal: RBI Bulletin Sees Effective Tariff Falling to 11.5% From 18%”",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOUxzaDd4ZjlyNlhyYWVFdDd3b3libWoxRmVwRHVLdU5wWTVhb01fZEl3OXRJRUtXdTZpOWdLbXVYd0dyTW55RUdTbmJsTjZhQjVGVngzbzAwYTRUV1V6Ni1nYWNtQ0huSHppMklvOHhsZ01jUkxSNE5waW5YdGdqYg?oc=5",
+   "source": "NiftyTrader",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Parliament passes bill to amend _____ Act to boost cooperative sector",
+   "quote": "GST Bills Passed in Lok Sabha: No Arrest Powers, Higher _____ Threshold",
    "options": [
-    "PLI",
-    "YSRCP",
-    "SBI",
-    "NCDC"
+    "Prosecution",
+    "Boom",
+    "Bench",
+    "Budget"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Parliament passes bill to amend NCDC Act to boost cooperative sector”",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWNDZ1ZsbUUtRFhvd1BNZDNQdG9hbVZzXzc0d2hKMzRZbjBicHZ6bGRYZ2JhTEp5RjZKc2k1RDFkN0dXLTBHZ2hWS19tRTU1bkM3Z25naWNlLXNKRmc3ZjdWNjQwUlB2V1l6bzhDckpET0lDNFF6LXo2dDVONkJGYXVPWFplNmdCQ3lJb3NybndaVzFRSDNQWG5B?oc=5",
-   "source": "DD News",
+   "answer": 0,
+   "why": "The headline reads: “GST Bills Passed in Lok Sabha: No Arrest Powers, Higher Prosecution Threshold”",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qaWhRTlhoWGxkQVFVeXRSeW1iRTRQaHhaWTdwX0R3UlBQMVVNQmJoMk1XZFoyQ2dNNjUxcWptUTVaWmtiMFVNaDdwaUZBSVlKalVKX1lVSnp5SHdIc016NA?oc=5",
+   "source": "theopenpress.in",
    "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Semicon 2.0: _____ India’s semiconductor ecosystem",
+   "quote": "Dr. Dheeraj Kumar Appointed Chairman of MACCIA’s _____ and Funding Committee",
    "options": [
-    "Disclosure",
-    "Expanding",
-    "Access",
-    "Partnerships"
+    "Made-in-India",
+    "Economic",
+    "Investment",
+    "Sharma"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Semicon 2.0: Expanding India’s semiconductor ecosystem”",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkM0ZkRaYVJDTnJ3RnI2anVLd2dLSHo4aFN1RjJlY1pySXhWMlM3Y1Axd1lZQXEyZy1wWUVIOGRkVEc1aGhaSGVRXzR2UGdrbF9haUpWaE4tWjRlRTBNX29LTXBuLU1yQ0hPZUdXemVfYXlZLWJPbklkZkhjT1JpdkkxeGk?oc=5",
-   "source": "DD News",
+   "answer": 2,
+   "why": "The headline reads: “Dr. Dheeraj Kumar Appointed Chairman of MACCIA’s Investment and Funding Committee”",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGd2eDEwRHB2XzVEbWpKcHBDQlRQS2hBVzZoZXpmZlo2VC16ZmlqQVJmai1sa2l1RElwUFpEaGJDejgxSWt0T2Vqd0R4b0NvM2QyUmZ6b2NMNmJXNk5XX2hKOUs3QUQ3bmp0c1BfbWZ3VE1BVS03VHNSVnBQc2x1Wl9RWlR3c01YelpCQzdjd3BhWlRYUURvYVkzbjV4UGpV?oc=5",
+   "source": "https://hrtoday.in/",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "SCI Junior Court _____ Answer Key 2026 – Response Sheet Soon",
+   "quote": "UP’s Muslim vote: BJP boycott, BSP apathy and Owaisi’s bid to divide — The _____ News",
    "options": [
-    "France",
-    "Inclusion",
-    "Attendant",
-    "Reduction"
+    "Credible",
+    "Revenue",
+    "Hindu",
+    "Offenders"
    ],
-   "answer": 2,
-   "why": "The headline reads: “SCI Junior Court Attendant Answer Key 2026 – Response Sheet Soon”",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oamNwNVJJbFQ2Nll4YTlKVGNoWWFWYmpPUTBSa2RJWmhZOTEtZ3MtYVdVMHd0TFZGak5hZGxiaHJ6cmMyNkY2czBreTc2SEpOTjRhT1FRX3pjUU9hejZrNUtGb2ZRZVptbTJuMUgzdERFeE4yd25KSg?oc=5",
-   "source": "Career Power",
+   "answer": 0,
+   "why": "The headline reads: “UP’s Muslim vote: BJP boycott, BSP apathy and Owaisi’s bid to divide — The Credible News”",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5XendKNHhOUERmWW5CN0tUTUNsbU1uY3QzU2ZqQTRETnVlRU41OG1zNVA5cW45cGFHNjdF?oc=5",
+   "source": "Howl.link",
+   "cat": "elections"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "‘Govt-Supreme Court _____ differences over memorandum of procedure revision unresolved’",
+   "options": [
+    "Schedules",
+    "Collegium",
+    "Downed",
+    "Changing"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “‘Govt-Supreme Court Collegium differences over memorandum of procedure revision unresolved’”",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjJkT2tUZjB3SEZVOUdhOWNRa0tWNHF1eEdlb3VvaTN3cjUyVnlhZ0gtaTMzZ0xMN1ZtQmgwQy1LZHpGQkVsNWZyX2FhU2s0YU9sWDJjYi1Zalk1STNHc05KY1lETUJVWlNzUDlRaWtPQVpvdVIwTjhHYV9sT21iZTdoR0RRdXZud0NoWkd3aVhKZlNBM2ZCVkpVdnc5aHpuN0s5bFczY016WFZPOUFwOFVKVUZuR3hFU3djOU1BNWRmZ9IBxwFBVV95cUxPZHZOV1hLTWJxdXAyenZKZ2RWdUs4Nmx2ZlJ6NVEtN0gxdlI0SE5CR1MzZElyR0RDWTdUUUpHRXdMdEtTTHYyY3hJam15dWtBZjdXQWhkdkgxZ195SW9NdkNrdjRkVjJDRmRKY0FISWFfdW55WURCTmJiZFRGT18wZy11SVpRNDRPZFVPUVE1TEoySVk3TVBDM1RNbmtXS3ZHZlpmT1NaTDJYZXBXdFRKQWhqYUhtemVRaldvbUlpVFpSVXVhQnVn?oc=5",
+   "source": "ThePrint",
    "cat": "courts"
   }
  ]
