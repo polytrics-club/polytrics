@@ -1,80 +1,80 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Woman alleging marital cruelty cannot be denied abortion for want of divorce: _____ HC full bench sets aside order",
+   "quote": "2026: A year of loud protests and many voices for the _____, with an off-key note",
    "options": [
-    "Pending",
-    "Raut",
-    "Locations",
-    "Bombay"
+    "Help",
+    "Opposition",
+    "Portal",
+    "Eisenkot"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Woman alleging marital cruelty cannot be denied abortion for want of divorce: Bombay HC full bench sets aside order”",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0RDUHdNd2ktWEU3VDNYVXZsck9NYjNLS2V0SmlHYnNrUjdGNkN3WWFXNEd5Rm9YeGdONHlPaURfTWpId2RQT3BhLTBHeGQ0SzhpTnBELVZSYjVWWjZzUjRtNncwZFoxOXpGY29NbFE1Y3RZdFo4eEJGYXluNkdzQXR5TDF2QzY0Z09hZTM2eThQalVaSXM4NzVfN3l1VW93c1V0ekllVlBvSGVHbkJtVkw1RG83R29zSGVWMEt5UVdCSkd1a2Nyc2phOGQzZGZob3lnbWt6Zw?oc=5",
-   "source": "Goa Chronicle",
-   "cat": "courts"
+   "answer": 1,
+   "why": "The headline reads: “2026: A year of loud protests and many voices for the Opposition, with an off-key note”",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVdNU1BVNG9rMWdzRUR2ZzZneTh1YmlONTdBVWI0ZnhsV3J0TkFoS3RpaV9yUUNXakRrQWlaMTZFdkxaRTV6dy1odE5kcVVwTGplNVliVHRGMXFZRC14bGo1cXJxV2Fuc2hIWE14bDRpVUtJZ1BtWFNBOXJ3VmRpR2pYa3J4aFBROGFKUDVHRDZ0QlVxRHVzNnNIQnV2UktGajZGU3BsU1Nwb2RkaHM5alA3WXlBUWk5YkFqSmRJOVlwNHNzTVdWalNGM3liUlhPc1BlWUgxVWxsOEg2MEZYbEwteUdfZWJsb0Y3WlU4TGI1TnRWMmfSAfsBQVVfeXFMUHFuZmZaYVRLQy1Dd0xYNXhTU0VXTXpna0VpWWJNYi1vNEZ3eGtRQ3V3a2p1LTRCRUpXM2prWVBEejNrbERaME5QNnkzaXRJcjRmWGdDNWQwMkhESlNkR0VKN0YwWEJacTNTMUVsRmxkX0ZEUGswZE9zdTdWeXp4TWxkVmJjWXpIUDI2T3U4ZjE2OThsS1MxM1BkQTlxeDl3NUtOUVN3cVdBbHhLYTMzWUxsS285WnV0aEYteG44TGRLemJHdXJNTENOYjgzS3pnZVdfTklUYkpiQjVzMmNzTG8zMUpWX1RaVUViQmFIaXRUTDNKTUw4YzJqQWM?oc=5",
+   "source": "The Economic Times",
+   "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Election _____ hosts first National Round Table meet with SECs since 1999",
+   "quote": "Economists must assess govt policies without political bias: _____",
    "options": [
-    "Opens",
-    "Upholds",
-    "Commission",
-    "Costs"
+    "Governor",
+    "Transforming",
+    "Hindu",
+    "Advertising"
    ],
-   "answer": 2,
-   "why": "The headline reads: “Election Commission hosts first National Round Table meet with SECs since 1999”",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcF9JZ0llNEZybHExMDlWVGxqdTNKb05lUUktamxlXy14YURDbEVDcEtXd05GeS1QeDhJbHpLNHdMdmFGSkRfaHVSMkc5b3Vsek80QmhjYW9YeEpSWlJuMU9NeGdsYlI3U0NLVTA0MWZTcC12VXdHei1VbjRCU05jRHhkOVplaGFxemF5U1VvTVlVNENHbE5Zd094NV9vOHpmUm81b0dwUQ?oc=5",
-   "source": "DD News",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Uttar _____ government offers direct financial aid and loans to women ahead of 2027 elections - India Today",
-   "options": [
-    "Domestic",
-    "Empowering",
-    "Pradesh",
-    "Buyer"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Uttar Pradesh government offers direct financial aid and loans to women ahead of 2027 elections - India Today”",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1p4YVFtbDIxRk5WUDAxX0QzaEFDNWdDNTNDT0FtRVduaXkxdGlLMUk0b0YwZTl1RGlNTjNaUXVkaGcyQzB3Qi1NUzZRX2hxLVd5dUZrS3g1YWRzaDVUV1hrZW9WMm9URW9UVHJleXJQMlZ5R1lhQ19JZGl1TDZfLXhzVTR1elFnUFBXQ2tsb1FkX0pWVFRaUWh1Qi1Hc2dIQ3pob1JJZ3c4YjZWalpzcW5RNDFuanA5eTgxZHNnVW1OYi1wcVViSzlZdXdJb2kyQ1ROa2wxUENwbUk4d0NHVNIB5gFBVV95cUxQQnIybzlTc1lhdjhQdXY3VjhtUF9ib21WMmtqWGRWT2lvdW95aFdiNlk0SGZoQWFmeUF2c1ZNd3pqRGFvOXp5WkFBNEJkNG93eFNBN1g2a2tiS19FYVpHLVp3UVJnRzdyMWFkN3d0MHJfUFRFZW1xM0JReG9jei1DZEFHR0hzTnFtV2NJVEdDb1FvRENWU3M2X3lYMDNiRUtFQTN3blpNNENxMzUzSlNVcjhkang0OVB4cFBQODRwWHZ0TGFxbm1IbHZvU2taY3lrdnFKdy1WaUxHWXZuYjQ4bnM4NzlLQQ?oc=5",
-   "source": "India Today",
+   "answer": 0,
+   "why": "The headline reads: “Economists must assess govt policies without political bias: Governor”",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0lzd0duNVZQamkza0FqaGFnRkNIOWV2bkZHOXZkdENlU2R0eFRwTVdfU3lLX21EV1M1LWFkTHJmOUZYajZBTHdwNzI4Wll3d01ST3Flb0xJa2FNMTh3d3FMZEJDa0s5QjhJR3FJRFkyMGZBQkNFSzF4VW5ObmV3U2k5TThrRTBPR1hpS3B0aw?oc=5",
+   "source": "https://www.metroindia.net/",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Turkey put Hamas chief under protection over Israel assassination fears, _____ official tells BBC",
+   "quote": "SC directs Andhra _____ State EC to withhold final candidate list for urban local body polls until Oct 26",
    "options": [
-    "Palestinian",
-    "Ruling",
-    "Guilt",
-    "Clicking"
+    "Chief",
+    "Killing",
+    "Pradesh",
+    "Collections"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC”",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "cat": "world"
+   "answer": 2,
+   "why": "The headline reads: “SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26”",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
+   "source": "News On AIR",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Business _____ Urge RBI To Cut Key Lending Rate",
+   "quote": "Cred gets RBI nod for full ownership of Newtap _____, to deepen lending play",
    "options": [
-    "Appeal",
-    "Vijay",
-    "Leaders",
-    "Framework"
+    "Market",
+    "Rules",
+    "Scheduled",
+    "Finance"
+   ],
+   "answer": 3,
+   "why": "The headline reads: “Cred gets RBI nod for full ownership of Newtap Finance, to deepen lending play”",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaU9TUEFuc19WVnJLMDcxUUtvMzZhb3dtZFV3Z29VWjY5MjhteTRYWEJZTmVldGthSUtvOElxbnBPY2pMNHdxTExUUzJxSnhaUDRoWGlaZHdfeUN3S1U1eEVBQnotYy1XLUJmU1piZXhJd3VUVzczcUJnTk5HLTBlRTlBcmNCUXJscHFYY05GZjEyNkh4YnlPOTMtQVhYWncyanVfNFNJdzZhZ3E4NHcxUkdvZkVsQktXMFNBaFFtdUIwVHlxTlI5R2xlRDBLUVppLUFZZm5CMmtqVy1LMkHSAeMBQVVfeXFMTjZWVVVYNWdpeG15U0loUmt6TDZFZkhScEtFMHFfejQ5UVM5MGVPRzVlN2VjMy1FVXJjRlZLcWhXWmZhUEpRcl9Cc3gwUmVuS0UwTkNnTnVkZHJJaUN0T18zOEdWaHdTQWlrWTN3NTRwNjFERnR1SzY2UlBicU5LOVVZZEMzTDBENDl5a3hORDR5MkJtV3lacFRLV1NfZjN2ZXZlUUVELXFjUzdmNG94ZTVHSDFsVXRpSWR1NGthRXNsaTZZNEhtLTlkRko5dU12LTN3UWtPMEhZNFZiSjZiY1E4T00?oc=5",
+   "source": "The Economic Times",
+   "cat": "economy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "BJP's _____ sweep, BRICS diplomacy, women's quota law, trade deals mark 2026 for PM Modi",
+   "options": [
+    "Special",
+    "Chairman",
+    "Bengal",
+    "Trump"
    ],
    "answer": 2,
-   "why": "The headline reads: “Business Leaders Urge RBI To Cut Key Lending Rate”",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc243azZMaWlWMlZrSy0tRnduMTYxUzFHdFU2TllyN0wtZW1JU0FXeEZiQWNxcUYxMWVoQzlPM2hhc1lXZTVwTjJEOHBtcUo4WHRIMDE1eU8zVEMyR2VLU0IyWkdUY3RHMzQxa1Vyd1JCRDVvSXBnUl8zLTFUU2x3YWJGcl9rT1l1cGk2T1RUdG9UUVF2SkYzMi1feDgyTE9zbW4zWmM5SVlKUlU?oc=5",
-   "source": "NDTV Profit",
-   "cat": "economy"
+   "why": "The headline reads: “BJP's Bengal sweep, BRICS diplomacy, women's quota law, trade deals mark 2026 for PM Modi”",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUEQ0cHpuaHJ2UGs4UUpHS3VvT1hEWlduT3JUQzk1U3FiV0pYbFpadUllWjJJaUNsU3BsNTBWVTN3Q2FDRTRFWW9aN0k3YVFEVjV1Wmx2RHdzaXgwaUJjTHNpVHM0QklTV3E5Wm1FRWZBLXF1b29VWHk2NTQtMV9LYjMxd29ac0F6dzM5eFNfNmxUMmpKUGp2N2hvRE14LTUxZDFYYU5xeTBYVjN6U1lBdEkwOTBBZ0twNE1DNUFiT2xZMHhieFltb0lNb2tGZw?oc=5",
+   "source": "Press Trust of India",
+   "cat": "world"
   }
  ]
 }

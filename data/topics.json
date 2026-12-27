@@ -1,37 +1,37 @@
 {
- "week": "2026-12-21",
- "start": "2026-12-21",
- "end": "2026-12-27",
+ "week": "2026-12-28",
+ "start": "2026-12-28",
+ "end": "2027-01-03",
  "topics": [
   {
-   "id": "motion-2026-12-21",
+   "id": "motion-2026-12-28",
    "kind": "motion",
    "label": "Debate motion",
-   "title": "Should the death penalty be abolished?"
+   "title": "Should India have a four-day work week?"
   },
   {
-   "id": "news-2026-12-21-courts",
+   "id": "news-2026-12-28-courts",
    "kind": "news",
    "label": "In the news · Courts & Law",
-   "title": "IndiGo board okays record order for 1,000 CFM engines",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUs5NXkwMmdUTGhBN0pkeUNwVTdhRUJFOVJVNkJULTBKenF3eEEzampyalpJMmdIYVg3a29mb3cxM3V0ZHpXSzlmbzN4WE02SmYwSDhwZ0MxRnUxNmRSQ3dzRTNFOXo0WEctRG1aTElHd3BYUm9iT2R6RjN3T3BGVF90Mzg3OGIyaWJCSHZrSzF2VDhFSHZ0cVYyR2ZWemQxcjlRVUVhME13TWNfdmNxRkthSnRTV1BBVVlhcGhzMFVFeUR5ZEU1b29jSXNOZWplS2Vna9IB2gFBVV95cUxNSTY3QkFqU1lHOUtsejU5RjdWeE9mT0hnTjZUaG1vSHVUSXRGaFFkNDJ4TDI1NHp2ZDNuaGh4aDRMeE9ta3k0MEFhcmZ6c1lacTUxdDl0VnRycmNJeDBCLXk3LW90Tkt3MlRvMElQTWVBbk9XdVc1amI2UmFSVFpkTTB2UDVzSmdsLTlYMGJjOGZEaUJqeDhtV1hacE1LWWFvUlZqWVdLQTAzY1lSNkF2RDREdVBERjJlczQtdnFWNUliX3o3X2tLSXRsOE1FdGhGTXVZemIzUnpMQQ?oc=5",
+   "title": "SC warns states of contempt for failing war on trafficking",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMm5CTUZSSFVUVkVpZXhFRExuTlhOS1RUQnhzTVdUMG5Yc1dXaDJ3NUw1dXozbFVoWUoyVWFycTJnVUpxNThvN1pnM3NtaWNvYzVSU1R5WmF5aGtGd3Jxb0h3TEhqbnB1UW9fMnEzTlNHZThiM2NaZ1FyY3ZRcUdVLWhRa2VSa3ZVVE1MVFpORmNEeG1Ldld5YnppS2tSMzZTaHJVY1JCaUlWZ3hNV21xZGNFUlBDUDJYTjlSYmtRbzhELXdE0gHKAUFVX3lxTE1hendtUTl6ODlXMDFLN19oTUl1dkE5TklXZUxDMUxIWjBmRWJqNW5TQjllSnIwZlpKQmlSSzBIQUtxbnE4MXF5YkVvcTN3TEhjTnBiOV9ZT1RkWllvRzd1T0phV01LQU5YMXRFUGw2RkQweVpYYmR1NG9VbFJpaFp5VVZvektDRl8wb2gzOXNIY2ppaURlSDc1VXduYjJ5LWk1Wk4taFBQbTNGZmQ2bXBmNWNoZDhBczliMDF3NWR1djROVEtydmtrWVE?oc=5",
    "source": "The Times of India"
   },
   {
-   "id": "news-2026-12-21-parliament",
+   "id": "news-2026-12-28-parliament",
    "kind": "news",
    "label": "In the news · Parliament",
-   "title": "Govt lists 6 new bills, including stricter anti-doping law, for Winter Session of Parliament beginning Dec 21",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOODBraExBNVZsS0dRamdzelJGejJhQ2NUeGE3WGJUWjZmWDhNa3BhR1pUcGlydHl2TmFRT2E2SW1wamMyVEkxbXVibjFkbU5NMS1BaFlQbGlfbDIwYjdUYWhWUElINzVXU1RQajQ3Mm5OVkVhc0hONDJKZWluZzdWcDF1MWQ2MEZkRS1xZjFFdV9aVEozNjRmWHNCU19KaDF3OVFDMWxMNWd6QzdOWFozM1lpc1FwazVUbEs4Q1k5YWdzV1hCZXRjbnBPWTB6QQ?oc=5",
-   "source": "News On AIR"
+   "title": "Parliamentary panels on ‘one nation, one poll’, UGC replacement Bills seek extension till Budget session",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWlo5OWJMMDlGaU1TOC1vTDRiU3dKMkdSRFVHcXFtU1RMaXZ0N3RRbTU4VDNCX1BqVzBxUVhhSXdReWNEanoxM0dMTnVhbFZ4eFRJVHVUOFhZUGNpUUN4YUx1N2NsNm5ySEFOemk5Rjd6a3BOSnBMbEdEN25zOEwzRG50VEZ0NmZnNlB6c2hVbEROMnpkb2l0ZG9FRFVoS0lKOUNpT0FOSlJzTDZVWU1aTi0yQ1BwZG5kUzVRX21oNzlVUHdEZGQ2NkxIckJFT3FwVi1oaXhTbkLSAdwBQVVfeXFMTndHQTRqR05OZ21xeDV6aEI1eWN5QTNRWklUSVBpaVZXT0l5djA3bmREVWpEOGVQdzJDbHRGb3A4VEJqSWZxd3dUMHdkQllXcTJOVGNTUzJfMUtJTE10M2JHaXVaT0hweEJYOUxoU2NaSmROQnhlQ3N0dy1aUUdyMDFVUHJNWGRkbnAyNURONUowS29ReHcyLWtUS0tLLVVqZ1hsRG1vWk1rY1I5UHZKa3FsdVNWOEE5UXZqc2JMU2ktWDY2TDEyMFp0SWI0allNYnNXcXBoX2pzNmFJLQ?oc=5",
+   "source": "The Tribune"
   },
   {
-   "id": "news-2026-12-21-policy",
+   "id": "news-2026-12-28-policy",
    "kind": "news",
    "label": "In the news · Policy & Schemes",
-   "title": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZXFEMC1ZYTlhdGdjUFlac0tuaTJSOGs2SGo3MXdLVTh6eFo4ZHhGUDhJMDlQbUpCS3duam04QnBCdkktYXY4SjVSLU5hOHU1SmFOT0NBdHN5MUJTdDIwdGFndXVaeUUyUUlqUVRRRkJlaTRHNzlZOURCMk55U2lfRnN6NUF5cnBTd1BCR3dxX2swWTJrSXJSNFptVWdMV3VGeE1XZm1XSF95c0ZGb1ZqNmRBUWZwRlQ1QXhHaTY1dzd5TjBLeXcwQm9CZ0Z2QnctVDVmX2dueXR5MkQ3eE41OWtWUENDUldOLUxhTmN30gHzAUFVX3lxTE01MTM4UXRzTzlrNVhCakxGVFhIVFMzb0Y1c1l0RDBVQXdsaVpRVi04SThvMU5sUWhnY1FoenVuZjBtNHBCRm5DNVZVVDZOYm5kSTFCX1RGaW9OSkh5WFRER3NwRldWVmU3dmFOMG1GaGFUTmI5anhPTHpHSHBCWElpMER4enljZGczbWEwV0djUHY2dVp0RWxUczhDa2tTUlJaWklJektYSTdzazZDNWdkc3F0XzFadEZvV1hKQUU3MjVMNlBWamhWOWxHYlN2bTVuMUVTdDlLQWJ3a3JNbjk5TEJuZVBCa09oaWg4ckFkcnZaTQ?oc=5",
-   "source": "ET EnergyWorld"
+   "title": "How Telangana changed in 2026: Investments, infrastructure and welfare initiatives",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdHJDNU1uN0k5c09UZTF2QmtoOFhIYXZveGZnR3VvVjQwbFZ6ZEpJU2xEWm92NHFTOU5hUHY4ZVN0cE5BaERoVTlmR0RkcmhPVnhHWHMta0xmazF5UlpoVUxVeFB3YWtZSkpMQzd3UDhaQ2Y3ZFRMdHdaRHRCQW9rQllodG1IMDh0OFltQlF4QUQwZm5xaGc?oc=5",
+   "source": "Hyderabad Mail"
   },
   {
    "id": "open",
