@@ -1,80 +1,80 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "2026: A year of loud protests and many voices for the _____, with an off-key note",
+   "quote": "Fitch raises India’s FY’27 _____ growth projections to 6.9 pc",
    "options": [
-    "Help",
-    "Opposition",
-    "Portal",
-    "Eisenkot"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “2026: A year of loud protests and many voices for the Opposition, with an off-key note”",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVdNU1BVNG9rMWdzRUR2ZzZneTh1YmlONTdBVWI0ZnhsV3J0TkFoS3RpaV9yUUNXakRrQWlaMTZFdkxaRTV6dy1odE5kcVVwTGplNVliVHRGMXFZRC14bGo1cXJxV2Fuc2hIWE14bDRpVUtJZ1BtWFNBOXJ3VmRpR2pYa3J4aFBROGFKUDVHRDZ0QlVxRHVzNnNIQnV2UktGajZGU3BsU1Nwb2RkaHM5alA3WXlBUWk5YkFqSmRJOVlwNHNzTVdWalNGM3liUlhPc1BlWUgxVWxsOEg2MEZYbEwteUdfZWJsb0Y3WlU4TGI1TnRWMmfSAfsBQVVfeXFMUHFuZmZaYVRLQy1Dd0xYNXhTU0VXTXpna0VpWWJNYi1vNEZ3eGtRQ3V3a2p1LTRCRUpXM2prWVBEejNrbERaME5QNnkzaXRJcjRmWGdDNWQwMkhESlNkR0VKN0YwWEJacTNTMUVsRmxkX0ZEUGswZE9zdTdWeXp4TWxkVmJjWXpIUDI2T3U4ZjE2OThsS1MxM1BkQTlxeDl3NUtOUVN3cVdBbHhLYTMzWUxsS285WnV0aEYteG44TGRLemJHdXJNTENOYjgzS3pnZVdfTklUYkpiQjVzMmNzTG8zMUpWX1RaVUViQmFIaXRUTDNKTUw4YzJqQWM?oc=5",
-   "source": "The Economic Times",
-   "cat": "parliament"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Economists must assess govt policies without political bias: _____",
-   "options": [
-    "Governor",
-    "Transforming",
-    "Hindu",
-    "Advertising"
-   ],
-   "answer": 0,
-   "why": "The headline reads: “Economists must assess govt policies without political bias: Governor”",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0lzd0duNVZQamkza0FqaGFnRkNIOWV2bkZHOXZkdENlU2R0eFRwTVdfU3lLX21EV1M1LWFkTHJmOUZYajZBTHdwNzI4Wll3d01ST3Flb0xJa2FNMTh3d3FMZEJDa0s5QjhJR3FJRFkyMGZBQkNFSzF4VW5ObmV3U2k5TThrRTBPR1hpS3B0aw?oc=5",
-   "source": "https://www.metroindia.net/",
-   "cat": "policy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "SC directs Andhra _____ State EC to withhold final candidate list for urban local body polls until Oct 26",
-   "options": [
-    "Chief",
-    "Killing",
-    "Pradesh",
-    "Collections"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26”",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
-   "source": "News On AIR",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Cred gets RBI nod for full ownership of Newtap _____, to deepen lending play",
-   "options": [
-    "Market",
-    "Rules",
-    "Scheduled",
-    "Finance"
+    "CS",
+    "SMFG",
+    "MP",
+    "GDP"
    ],
    "answer": 3,
-   "why": "The headline reads: “Cred gets RBI nod for full ownership of Newtap Finance, to deepen lending play”",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaU9TUEFuc19WVnJLMDcxUUtvMzZhb3dtZFV3Z29VWjY5MjhteTRYWEJZTmVldGthSUtvOElxbnBPY2pMNHdxTExUUzJxSnhaUDRoWGlaZHdfeUN3S1U1eEVBQnotYy1XLUJmU1piZXhJd3VUVzczcUJnTk5HLTBlRTlBcmNCUXJscHFYY05GZjEyNkh4YnlPOTMtQVhYWncyanVfNFNJdzZhZ3E4NHcxUkdvZkVsQktXMFNBaFFtdUIwVHlxTlI5R2xlRDBLUVppLUFZZm5CMmtqVy1LMkHSAeMBQVVfeXFMTjZWVVVYNWdpeG15U0loUmt6TDZFZkhScEtFMHFfejQ5UVM5MGVPRzVlN2VjMy1FVXJjRlZLcWhXWmZhUEpRcl9Cc3gwUmVuS0UwTkNnTnVkZHJJaUN0T18zOEdWaHdTQWlrWTN3NTRwNjFERnR1SzY2UlBicU5LOVVZZEMzTDBENDl5a3hORDR5MkJtV3lacFRLV1NfZjN2ZXZlUUVELXFjUzdmNG94ZTVHSDFsVXRpSWR1NGthRXNsaTZZNEhtLTlkRko5dU12LTN3UWtPMEhZNFZiSjZiY1E4T00?oc=5",
-   "source": "The Economic Times",
+   "why": "The headline reads: “Fitch raises India’s FY’27 GDP growth projections to 6.9 pc”",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWnBOSzR2c1ZoTXd4NFNOVzFpWGVJRld4dkI2YUdRdHV4aDV3RmZIUjZXTGhlRlhZbjZ1MFV1U0VMMlhOOUswOTJjNk1JZXpBbjg0ZlBxT2lHM1EydS1meXdRZ1E0YUNMVW5sOXlrUFRNRGExOGJLdkVjM1RtSkE5b09XUTFMX1RKOUhn?oc=5",
+   "source": "DD News",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "BJP's _____ sweep, BRICS diplomacy, women's quota law, trade deals mark 2026 for PM Modi",
+   "quote": "Revisiting last week: _____, politics and challenges",
    "options": [
-    "Special",
-    "Chairman",
-    "Bengal",
-    "Trump"
+    "Diplomacy",
+    "Sheikh",
+    "Capacity",
+    "Reliance"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “Revisiting last week: Diplomacy, politics and challenges”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vdWJQc0NxTlJ4OGg0UXdTY0RPWEdvdmtXaDNfb01MWE55bjh2Qi1aenhYZi1nODU1ckMtSVlzVDU1b2tBdWVDLXZQVUhWci1mUThFM08tMEs?oc=5",
+   "source": "Khabarhub",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "NDMC introduces _____ education programme for school students, pushes digital literacy",
+   "options": [
+    "STT",
+    "PG",
+    "AI",
+    "CJI"
    ],
    "answer": 2,
-   "why": "The headline reads: “BJP's Bengal sweep, BRICS diplomacy, women's quota law, trade deals mark 2026 for PM Modi”",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUEQ0cHpuaHJ2UGs4UUpHS3VvT1hEWlduT3JUQzk1U3FiV0pYbFpadUllWjJJaUNsU3BsNTBWVTN3Q2FDRTRFWW9aN0k3YVFEVjV1Wmx2RHdzaXgwaUJjTHNpVHM0QklTV3E5Wm1FRWZBLXF1b29VWHk2NTQtMV9LYjMxd29ac0F6dzM5eFNfNmxUMmpKUGp2N2hvRE14LTUxZDFYYU5xeTBYVjN6U1lBdEkwOTBBZ0twNE1DNUFiT2xZMHhieFltb0lNb2tGZw?oc=5",
-   "source": "Press Trust of India",
-   "cat": "world"
+   "why": "The headline reads: “NDMC introduces AI education programme for school students, pushes digital literacy”",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNejJGcEd3cWliOUFGR0dZVjhJQ2NXY25uek5pOWJrR1ZtaEg0NGhaeV9FLU92RUx0WWI1dmlfSG1GblVlQnB5bEJOakZXdVplZG9JVVFxNTNOa2ttdlRVQUo5QVNIN2VnYkxyS0E5dnkzY050d1liOWxfWDRZOC0zN1BkZjZzSjBpYUQ0NEZ0NXRvejhCUVF6c3JZcjZwZjVjcTQ3d0pVQlBpenlLcUdGOWd0TW1hMlBZZnM5Zjh1NWdFT0lEUlN2ZW9kOXVlWnVpZU01WHJsVTU1R0RnLWh3MC1VVHd6b0pHM2Ixb2p2RjRlTDTSAfgBQVVfeXFMTkVDRmlEVG5TMUJfN05oQmxMYlNZMTBReWJzWVNlTHZMX1hENE1GWTFoM3AydnBaWTVMRC13dDFJaEV2cDZMeHdWcm9IM1pnRWhRTktfTFpRUnp5OGFYMzBYSDZKdXN5eDVkOTR5NjlqTEdHZHZLRFNHb041TmQ3TWRMSTJ1MVdVQXNLdUtQUU51NnhkbnZOS25vYjk3bFFMTEpsdlpUMGlrMWU2T095dXpOcFNQSW9Hd0NIa3JxQmdYQnJDeWE0R3hQeDNobUItQWQ0WTJrdTA4dDlrNnEyWEdEdmJnMWZNeG5ZWTFkc1UzV1piVnVmSTQ?oc=5",
+   "source": "ET Education",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "'Attending _____ Not An Emergency': High Court Cancels Punjab MP Amritpal Singh's Parole Order",
+   "options": [
+    "Hezbollah",
+    "Line",
+    "Parliament",
+    "Leads"
+   ],
+   "answer": 2,
+   "why": "The headline reads: “'Attending Parliament Not An Emergency': High Court Cancels Punjab MP Amritpal Singh's Parole Order”",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSE5RdTRFdWxneHAzOHp0RVpaY29vWHpJZVVRWlROZVZfdWo1dU41SUlSWExTN2RET1Mwdm1teDl1alBfeXp2V2JJMi1jSEthUGlJUkdCWExBMHRDOEZCd3dlLVlKaVplNnZoeGZZNDhBTkRKckotT2dNT3lHRllBZ0tOVlhkb2lrOE1vc0NfOXo5RnJCY2VTZEp3SmstdGt4YkFRQ2RCSlFkQVhoYzVESGJhbjNMY0NDdnNkZmhvZXpzRDVhTVp1MGJ1Y1lZaDQyNnpOUGs5NlcxZUJV0gHkAUFVX3lxTE9sSElKRFlWVnVnRkVhYzdCQUZOMDQ2WnYxUkkzaFhEVDJRdzhuRmhHaGtvd0U4d1Y3ZHV6aklXaTRFM0JsLU9jclB2cmR1Zzd2LWlxdnJXa1lnWklsc3cwbzZLek1aTDd4dzFDY2ptazN6cGtJVW9KaW52azhuTUlUdzNqS1AtajBRSFVtS3pLQmU2cE5Hel9hcUlqeV9QbF9CeDZtS1FwN1VUcHZyQU1WUDNxS3hIaUY1aFJiY1pad2dEZ052eEVVb283aVQ4aFN2NzlQOS1JZmt1U3ViTE44QlJOUA?oc=5",
+   "source": "NDTV",
+   "cat": "courts"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "BJP likely to field only tribal MPs in _____ debate",
+   "options": [
+    "Adivasi",
+    "Rehabilitation",
+    "Finance",
+    "Reservation"
+   ],
+   "answer": 0,
+   "why": "The headline reads: “BJP likely to field only tribal MPs in Adivasi debate”",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmpoZG9OSXMzeDY5anRUaXFNVzZPRHRYV1lzQ2Z4MGU1RTFjaVRJRUFlMGpnRkVTazlfeWNtaVVtZTJkZHg1QVJZYnpCTzdvSEh5akc5TVc1NkI5ZnJQcmFxRk4wT2NGZDRraGZzZUJtYjh1a3JGeG8yX0VCVUpibnVzdTNRdnlZeW15T3VSaU5JZklReGdzWGJWU2F5Ym9f0gGgAUFVX3lxTE9Samhkb05JczN4NjlqdFRpcU1XNk9EdFhXWXNDZngwZTVFMWNpVElFQWUwamdGRVNrOV95Y21pVW1lMmRkeDVBUlliekJPN29ISHlqRzlNVzU2QjlmclByYXFGTjBPY0ZkNGtoZnNlQm1iOHVrckZ4bzJfRUJVSmJudXN1M1F2eVl5bXlPdVJpTklmSVF4Z3NYYlZTYXlib18?oc=5",
+   "source": "NewsDrum",
+   "cat": "parliament"
   }
  ]
 }
