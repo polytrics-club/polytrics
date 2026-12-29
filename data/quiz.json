@@ -1,80 +1,80 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Fitch raises India’s FY’27 _____ growth projections to 6.9 pc",
+   "quote": "Parliament Winter Session: _____ Announces Action Against 8 NBFCs | TOP UPDATES",
    "options": [
-    "CS",
-    "SMFG",
-    "MP",
-    "GDP"
+    "Healthcare",
+    "Sitharaman",
+    "Marriage",
+    "Acquittal"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Fitch raises India’s FY’27 GDP growth projections to 6.9 pc”",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWnBOSzR2c1ZoTXd4NFNOVzFpWGVJRld4dkI2YUdRdHV4aDV3RmZIUjZXTGhlRlhZbjZ1MFV1U0VMMlhOOUswOTJjNk1JZXpBbjg0ZlBxT2lHM1EydS1meXdRZ1E0YUNMVW5sOXlrUFRNRGExOGJLdkVjM1RtSkE5b09XUTFMX1RKOUhn?oc=5",
-   "source": "DD News",
+   "answer": 1,
+   "why": "The headline reads: “Parliament Winter Session: Sitharaman Announces Action Against 8 NBFCs | TOP UPDATES”",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmtvcC1VMGlnZ3lmbkxILS1JeER5S1BwY3ZqUDJvaXdlaEszTFpJV042Vnp2eTR0TUZfb0RkaldtYnFMSG8waWNJVFptZzhqa29Gb0dETnJTd3g4NVEyNUJIZWREVnZPMTV0MG1neHhfaGlzdVM0dmhIMWF0aTJlLXlCdTQzOHg4S2ROdWNhdGx2N2dEV2d4SElEWldJb2RwVTdEa0E0OVdKQmRzZ3BMVmF1SUN4Zw?oc=5",
+   "source": "News Mobile",
+   "cat": "parliament"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "RBI in talks with foreign central banks on cross-border _____ Rupee settlements: Govt",
+   "options": [
+    "Cuban",
+    "Digital",
+    "Al-Monitor",
+    "Geojit"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt”",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ0FicFBQSTlpVmYwVktPUURuc3d2aEdQMHB2WW9lbzgtY0RSblFRZ3c3YllhVDhIVmlJQ2JyR1BpSXp6SUJ2dmktSWpZbTZOczNMTWFqc1BtUDRhdHdqSnRwcWVWRzd4dUJ3OVVpX0ZBWE9CTVJyWmlGTFhKZG1pSVBLMUI5anhlQWxUVk8xS05nQlNjRVc0dTdMZE1INGo2Rlk0bG95TFo4ZHlEOVl3cExHeHJqM0ZCNjNFOGZMdmZEVE5kV0ZwR2Y3Zk0ydlNDdzZLT3FDd3Fwd09wc0JCWTlFZmw4eDJObzJ6REtMaDViLTDSAfgBQVVfeXFMTTJ4NTRZZVBUWEJQaEdldk1iYkQ5YlRHSzUwcVZGSm5TSWY0UGlTcFRSSHdXZnJndUJoRzd6YlNVNWxMVHZUSFJvVXVfNVZYQXQ4Rnl2TzZNNDlQbmhRSXU1TEtzbVZDWlBzSXQzbkxNREliMVJxVG5OcTJPY3d3bnQ0elBlWG5qWkFPVE02YjJYbEl4U1huLVBlbkJOSTZXbTN0aXh0VmNJeFpIMmwyOUo2Um40RUtLMDdaNDZHTkxMZDk3Y2dwcDdjT3oyMFhvYTNBVExZM3R6TWFmQ0NWNXlwVHd1SzVrMTZRWmlFYnNJUEh5V3pnZ18?oc=5",
+   "source": "The Economic Times",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Revisiting last week: _____, politics and challenges",
+   "quote": "BJP's election weapons: _____, Raids, and the ECI",
    "options": [
-    "Diplomacy",
-    "Sheikh",
-    "Capacity",
-    "Reliance"
+    "Propose",
+    "Questions",
+    "Doles",
+    "Trends"
    ],
-   "answer": 0,
-   "why": "The headline reads: “Revisiting last week: Diplomacy, politics and challenges”",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vdWJQc0NxTlJ4OGg0UXdTY0RPWEdvdmtXaDNfb01MWE55bjh2Qi1aenhYZi1nODU1ckMtSVlzVDU1b2tBdWVDLXZQVUhWci1mUThFM08tMEs?oc=5",
-   "source": "Khabarhub",
-   "cat": "world"
+   "answer": 2,
+   "why": "The headline reads: “BJP's election weapons: Doles, Raids, and the ECI”",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhLSzJSMVlva3h2QzZGbDBOZlFWSnZfUUVmdzRubnZXOXp2enVnN3hpNHA5YWVqSnJqOWo3VFNaMjVDVmtQekJueVgzMGRkRUF4bTlodkdkX1R5ZGZHSTdpMVlHd05iZlBQd2F1b0dNSHlWMk4zUjRzRXRFSzFzbENLdXRCbUlueGpYRXRRSXFadUFPWS1XRGU5MkxzNVRYWmJVcEFPOU8zd9IBsAFBVV95cUxPVUhITWJyZ2hDOHBIaEk1eTRGY2YxVEFoRnp4eDRwTnQ2RmtLb2JyUk9fSmZCUmxkS01ZTE1OQWZZVTQ1cmJOckZtRTI2RWpCckloTHhuZlo1TmdkMHFaRVA4ckV0Q3VueU9wWDlnUTJuZXBod1VFdjFWRERjQ2k5ZUtMZ1ZNajFPT2FZSi13aTE3RVhhdWdWVUJaUkVHSjJ3UHkzd2Z5NWlZNUNmWlZwNA?oc=5",
+   "source": "Frontline Magazine",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "NDMC introduces _____ education programme for school students, pushes digital literacy",
+   "quote": "Supreme _____ justice says judges appointing judges is a myth",
    "options": [
-    "STT",
-    "PG",
-    "AI",
-    "CJI"
+    "Bulldoze",
+    "Budget",
+    "Court",
+    "Ships"
    ],
    "answer": 2,
-   "why": "The headline reads: “NDMC introduces AI education programme for school students, pushes digital literacy”",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNejJGcEd3cWliOUFGR0dZVjhJQ2NXY25uek5pOWJrR1ZtaEg0NGhaeV9FLU92RUx0WWI1dmlfSG1GblVlQnB5bEJOakZXdVplZG9JVVFxNTNOa2ttdlRVQUo5QVNIN2VnYkxyS0E5dnkzY050d1liOWxfWDRZOC0zN1BkZjZzSjBpYUQ0NEZ0NXRvejhCUVF6c3JZcjZwZjVjcTQ3d0pVQlBpenlLcUdGOWd0TW1hMlBZZnM5Zjh1NWdFT0lEUlN2ZW9kOXVlWnVpZU01WHJsVTU1R0RnLWh3MC1VVHd6b0pHM2Ixb2p2RjRlTDTSAfgBQVVfeXFMTkVDRmlEVG5TMUJfN05oQmxMYlNZMTBReWJzWVNlTHZMX1hENE1GWTFoM3AydnBaWTVMRC13dDFJaEV2cDZMeHdWcm9IM1pnRWhRTktfTFpRUnp5OGFYMzBYSDZKdXN5eDVkOTR5NjlqTEdHZHZLRFNHb041TmQ3TWRMSTJ1MVdVQXNLdUtQUU51NnhkbnZOS25vYjk3bFFMTEpsdlpUMGlrMWU2T095dXpOcFNQSW9Hd0NIa3JxQmdYQnJDeWE0R3hQeDNobUItQWQ0WTJrdTA4dDlrNnEyWEdEdmJnMWZNeG5ZWTFkc1UzV1piVnVmSTQ?oc=5",
-   "source": "ET Education",
-   "cat": "policy"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "'Attending _____ Not An Emergency': High Court Cancels Punjab MP Amritpal Singh's Parole Order",
-   "options": [
-    "Hezbollah",
-    "Line",
-    "Parliament",
-    "Leads"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “'Attending Parliament Not An Emergency': High Court Cancels Punjab MP Amritpal Singh's Parole Order”",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSE5RdTRFdWxneHAzOHp0RVpaY29vWHpJZVVRWlROZVZfdWo1dU41SUlSWExTN2RET1Mwdm1teDl1alBfeXp2V2JJMi1jSEthUGlJUkdCWExBMHRDOEZCd3dlLVlKaVplNnZoeGZZNDhBTkRKckotT2dNT3lHRllBZ0tOVlhkb2lrOE1vc0NfOXo5RnJCY2VTZEp3SmstdGt4YkFRQ2RCSlFkQVhoYzVESGJhbjNMY0NDdnNkZmhvZXpzRDVhTVp1MGJ1Y1lZaDQyNnpOUGs5NlcxZUJV0gHkAUFVX3lxTE9sSElKRFlWVnVnRkVhYzdCQUZOMDQ2WnYxUkkzaFhEVDJRdzhuRmhHaGtvd0U4d1Y3ZHV6aklXaTRFM0JsLU9jclB2cmR1Zzd2LWlxdnJXa1lnWklsc3cwbzZLek1aTDd4dzFDY2ptazN6cGtJVW9KaW52azhuTUlUdzNqS1AtajBRSFVtS3pLQmU2cE5Hel9hcUlqeV9QbF9CeDZtS1FwN1VUcHZyQU1WUDNxS3hIaUY1aFJiY1pad2dEZ052eEVVb283aVQ4aFN2NzlQOS1JZmt1U3ViTE44QlJOUA?oc=5",
-   "source": "NDTV",
+   "why": "The headline reads: “Supreme Court justice says judges appointing judges is a myth”",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVFJU2dxSWxiT0xJMzYzdi1URTg1dnp6MmxzMkNVNnN4WjZVejdBMVY0UkNtdFVURzB5NVlXdS1yc2Fwb1dlQnRkUmNGcmIwOUZyaU5GQkhpZUVuSEhJX3FRa3lBSHYxOGRxUWUyYzlkclA1R05mN0Jzcnh4QXVMX0FOVFQ2ak1aN2l6eHUxWThSUkpMNy10QVBtQnlkRHhxb0puQXZmcWlidw?oc=5",
+   "source": "NewsBytes",
    "cat": "courts"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "BJP likely to field only tribal MPs in _____ debate",
+   "quote": "AI Grants for NGOs in India: Exploring CSR, Government and _____ Funding Opportunities",
    "options": [
-    "Adivasi",
-    "Rehabilitation",
-    "Finance",
-    "Reservation"
+    "Goods",
+    "Vanvasi",
+    "International",
+    "Debt"
    ],
-   "answer": 0,
-   "why": "The headline reads: “BJP likely to field only tribal MPs in Adivasi debate”",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmpoZG9OSXMzeDY5anRUaXFNVzZPRHRYV1lzQ2Z4MGU1RTFjaVRJRUFlMGpnRkVTazlfeWNtaVVtZTJkZHg1QVJZYnpCTzdvSEh5akc5TVc1NkI5ZnJQcmFxRk4wT2NGZDRraGZzZUJtYjh1a3JGeG8yX0VCVUpibnVzdTNRdnlZeW15T3VSaU5JZklReGdzWGJWU2F5Ym9f0gGgAUFVX3lxTE9Samhkb05JczN4NjlqdFRpcU1XNk9EdFhXWXNDZngwZTVFMWNpVElFQWUwamdGRVNrOV95Y21pVW1lMmRkeDVBUlliekJPN29ISHlqRzlNVzU2QjlmclByYXFGTjBPY0ZkNGtoZnNlQm1iOHVrckZ4bzJfRUJVSmJudXN1M1F2eVl5bXlPdVJpTklmSVF4Z3NYYlZTYXlib18?oc=5",
-   "source": "NewsDrum",
-   "cat": "parliament"
+   "answer": 2,
+   "why": "The headline reads: “AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities”",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUVlrTTBHOFdiU18xeWFVSlZSRmd1ODdUWVhTeUlVYzEybW1Zd29HbWhTOHZ5Z3Fzd0hoU0dBUXpzc0RqX21vTnI3ODV2MVZfTFlhZ1d1S3lQZ1Nsd2dFcEhPMUxSeGRRUUV6UnRkSnhIN1ZFdDRWR2hpUnJaeUNwMEFaVDBueC1MTHpWc3JlaEZ4RXV1R0Zlb2d4Z2ZqNkpBYk94NWZXeE0xWlFXNFkwU20zRjBTOXNCWkFnckFMbzg1bHRzbjh2SDAzejRwb2xWSFZMWkREX3pzMEg2a3NTekNtc3Byc1VxR1dUQk5VTE9mZ9IB9wFBVV95cUxQemZvX1FtMHpSSUZGanBPVnpJN0ZqSWhqZWlxUl9nMVEyN3FSekhYUEVkeEVUTmlQWVlnQVVGbHJGMFk2TkxzSmQxdTRtb2FiS3lCLVlGU0hfaHR3UzJ4cVg0aVNNUUlIU21NS251R1dyV0FvOVE5R2JzbXd2WF94ZHRRbnNSNUZNc2JHVExZTUJ4WmdoVWczeVBxY0JhSkxka0xvblpDTk9aVjRqcjdJYWpraVIxZ3F1TUZFNDNYOHAzMXdYdkRRdy1Ueno2TGxlNlhSM2wzcHN4WDd0dl9wb3VvUGxUa1M5ZnU3Yl9TZ3cyMTBmRTE0?oc=5",
+   "source": "fundsforNGOs",
+   "cat": "policy"
   }
  ]
 }
