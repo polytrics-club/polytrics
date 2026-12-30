@@ -1,79 +1,79 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Parliament Winter Session: _____ Announces Action Against 8 NBFCs | TOP UPDATES",
+   "quote": "Four UTs to Get Separate Election _____ for Local Body Polls",
    "options": [
-    "Healthcare",
-    "Sitharaman",
-    "Marriage",
-    "Acquittal"
+    "Voters",
+    "Commission",
+    "Components",
+    "System"
    ],
    "answer": 1,
-   "why": "The headline reads: “Parliament Winter Session: Sitharaman Announces Action Against 8 NBFCs | TOP UPDATES”",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmtvcC1VMGlnZ3lmbkxILS1JeER5S1BwY3ZqUDJvaXdlaEszTFpJV042Vnp2eTR0TUZfb0RkaldtYnFMSG8waWNJVFptZzhqa29Gb0dETnJTd3g4NVEyNUJIZWREVnZPMTV0MG1neHhfaGlzdVM0dmhIMWF0aTJlLXlCdTQzOHg4S2ROdWNhdGx2N2dEV2d4SElEWldJb2RwVTdEa0E0OVdKQmRzZ3BMVmF1SUN4Zw?oc=5",
-   "source": "News Mobile",
-   "cat": "parliament"
+   "why": "The headline reads: “Four UTs to Get Separate Election Commission for Local Body Polls”",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDZxazNvTEZTUDlIYl8wNk5XQVNkUDRHZnJvR3RTX2hmUmRoREJ2ZnhfV01hY3lnS3Q2TDluMzhzeFFpWk5HZDFyblhacWFfV3JTb0phNWJhNEZNc3hHMUVFaXlTZDdHTWd4cXlhcmdYYWJZQWE0amhiOGdORW1iSHI2aF84UllZWi1MQVZnLV9XR0M4WXJN?oc=5",
+   "source": "The Northlines",
+   "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "RBI in talks with foreign central banks on cross-border _____ Rupee settlements: Govt",
+   "quote": "CJI Surya Kant signs historic judicial cooperation pact with Egypt’s Supreme _____ Court",
    "options": [
-    "Cuban",
-    "Digital",
-    "Al-Monitor",
-    "Geojit"
+    "German",
+    "Constitutional",
+    "First-Time",
+    "State"
    ],
    "answer": 1,
-   "why": "The headline reads: “RBI in talks with foreign central banks on cross-border Digital Rupee settlements: Govt”",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ0FicFBQSTlpVmYwVktPUURuc3d2aEdQMHB2WW9lbzgtY0RSblFRZ3c3YllhVDhIVmlJQ2JyR1BpSXp6SUJ2dmktSWpZbTZOczNMTWFqc1BtUDRhdHdqSnRwcWVWRzd4dUJ3OVVpX0ZBWE9CTVJyWmlGTFhKZG1pSVBLMUI5anhlQWxUVk8xS05nQlNjRVc0dTdMZE1INGo2Rlk0bG95TFo4ZHlEOVl3cExHeHJqM0ZCNjNFOGZMdmZEVE5kV0ZwR2Y3Zk0ydlNDdzZLT3FDd3Fwd09wc0JCWTlFZmw4eDJObzJ6REtMaDViLTDSAfgBQVVfeXFMTTJ4NTRZZVBUWEJQaEdldk1iYkQ5YlRHSzUwcVZGSm5TSWY0UGlTcFRSSHdXZnJndUJoRzd6YlNVNWxMVHZUSFJvVXVfNVZYQXQ4Rnl2TzZNNDlQbmhRSXU1TEtzbVZDWlBzSXQzbkxNREliMVJxVG5OcTJPY3d3bnQ0elBlWG5qWkFPVE02YjJYbEl4U1huLVBlbkJOSTZXbTN0aXh0VmNJeFpIMmwyOUo2Um40RUtLMDdaNDZHTkxMZDk3Y2dwcDdjT3oyMFhvYTNBVExZM3R6TWFmQ0NWNXlwVHd1SzVrMTZRWmlFYnNJUEh5V3pnZ18?oc=5",
+   "why": "The headline reads: “CJI Surya Kant signs historic judicial cooperation pact with Egypt’s Supreme Constitutional Court”",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFo5bk5ZQ2h5ZUg3WHdvNU1WcEFxSGJ4WDdhc3dMVlYxeHJOM2xaZnBPWlNQNDhIb1RjWFZzdHBIcEdad0ZpT1lGd2dRS1AxMGRGSXhuRE9rTi1jRnpCNWZEaHh3UEw4QzA2N200dDRVSElLRlBCY1NNWDlJVTFfMXJlb3J3VUtRS0ZORWducmxsU2podElSdFA3YUs2aDJIMV9vbXJ2d3M2dEl3eTBJTm9nVEN0R3I2TlpKbWxDcUI1eWU1eGdpN3JybC03RURRWm1JZnhn?oc=5",
+   "source": "India Legal",
+   "cat": "courts"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "'Rig and die': _____'s controversial social media slogan against voter fraud",
+   "options": [
+    "Meals",
+    "Nigeria",
+    "Prime",
+    "Beijing"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “'Rig and die': Nigeria's controversial social media slogan against voter fraud”",
+   "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "SBI's midnight meltdown: How a technical glitch kept India's largest bank's customers waiting past 2 _____",
+   "options": [
+    "VISTAR",
+    "AM",
+    "MLC",
+    "PPP"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “SBI's midnight meltdown: How a technical glitch kept India's largest bank's customers waiting past 2 AM”",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQVNpS2V6cmRCblg5NkpJVEdlUlo1QU9CdXVBWU1zcjZRRXI2TjdoVzYzSkV2UE1KbGNYbnRZUDlsLU00TnFsS1M3dk94MnNpeFRMNVZhQXNFTVY0UDFxN0cwUEVVZEk0Vi1aNGI3NS1vMmtVd25KSkIzUVhPb3NpQ0lUVk5JRDdKZzBzc05VRHRxMVJUT3ZadXlXRjR4YUhISkYxei1BUXBjZUZmelA0YlZTZVpsMlAzVlUyU1JBajVXT2xKUXVscjN4SjRSa1RUM2xCbllCcmJkTm9WSmdMQlJSLXR2eGpEVHJHY2FuNzlfQW9EZGtNM3ZydHZmQTVHR3RGSFFhcENyaDVlT0dFS1NXZF_SAZoCQVVfeXFMUGJ4YWpaUlo1SUx0TU9aM3ktYzlCRExBZUJXbTBjRXR1Q212b2toNlJEd05VdkdGazh4ZDBRWFUzZkVYZmQtbm80N0gyY0FIbHN5MjFUeDEwVXF1djJRdEdrYkVza2M1TW1aajh1c0N3X0J1S2ozLVlCSURBRUJOWm1yZnlPZUpwdk5PU25rRVJpV0g2VHpfVEw0VkFrT1huLVBOeUg0OTBFY2ZRb1NSd0NDdncwWEZ2bEdqLS1aYWU3bE9Ca0kwVjd5TmRLN2plYWJwUTVTN28tWEVHTTRLaUhaTWJxemlZVy1UY2owdlU5Z09TZlNDSlJibTZ2RG94U2FrVVhCRmZ6NXU4X01Bd3dma2JQX3BFOUZB?oc=5",
    "source": "The Economic Times",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "BJP's election weapons: _____, Raids, and the ECI",
+   "quote": "Manufacturing Momentum:Building a _____ India",
    "options": [
-    "Propose",
-    "Questions",
-    "Doles",
-    "Trends"
+    "Fair",
+    "Billion",
+    "Rebuild",
+    "Self-Reliant"
    ],
-   "answer": 2,
-   "why": "The headline reads: “BJP's election weapons: Doles, Raids, and the ECI”",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhLSzJSMVlva3h2QzZGbDBOZlFWSnZfUUVmdzRubnZXOXp2enVnN3hpNHA5YWVqSnJqOWo3VFNaMjVDVmtQekJueVgzMGRkRUF4bTlodkdkX1R5ZGZHSTdpMVlHd05iZlBQd2F1b0dNSHlWMk4zUjRzRXRFSzFzbENLdXRCbUlueGpYRXRRSXFadUFPWS1XRGU5MkxzNVRYWmJVcEFPOU8zd9IBsAFBVV95cUxPVUhITWJyZ2hDOHBIaEk1eTRGY2YxVEFoRnp4eDRwTnQ2RmtLb2JyUk9fSmZCUmxkS01ZTE1OQWZZVTQ1cmJOckZtRTI2RWpCckloTHhuZlo1TmdkMHFaRVA4ckV0Q3VueU9wWDlnUTJuZXBod1VFdjFWRERjQ2k5ZUtMZ1ZNajFPT2FZSi13aTE3RVhhdWdWVUJaUkVHSjJ3UHkzd2Z5NWlZNUNmWlZwNA?oc=5",
-   "source": "Frontline Magazine",
-   "cat": "elections"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "Supreme _____ justice says judges appointing judges is a myth",
-   "options": [
-    "Bulldoze",
-    "Budget",
-    "Court",
-    "Ships"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “Supreme Court justice says judges appointing judges is a myth”",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVFJU2dxSWxiT0xJMzYzdi1URTg1dnp6MmxzMkNVNnN4WjZVejdBMVY0UkNtdFVURzB5NVlXdS1yc2Fwb1dlQnRkUmNGcmIwOUZyaU5GQkhpZUVuSEhJX3FRa3lBSHYxOGRxUWUyYzlkclA1R05mN0Jzcnh4QXVMX0FOVFQ2ak1aN2l6eHUxWThSUkpMNy10QVBtQnlkRHhxb0puQXZmcWlidw?oc=5",
-   "source": "NewsBytes",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "AI Grants for NGOs in India: Exploring CSR, Government and _____ Funding Opportunities",
-   "options": [
-    "Goods",
-    "Vanvasi",
-    "International",
-    "Debt"
-   ],
-   "answer": 2,
-   "why": "The headline reads: “AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities”",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUVlrTTBHOFdiU18xeWFVSlZSRmd1ODdUWVhTeUlVYzEybW1Zd29HbWhTOHZ5Z3Fzd0hoU0dBUXpzc0RqX21vTnI3ODV2MVZfTFlhZ1d1S3lQZ1Nsd2dFcEhPMUxSeGRRUUV6UnRkSnhIN1ZFdDRWR2hpUnJaeUNwMEFaVDBueC1MTHpWc3JlaEZ4RXV1R0Zlb2d4Z2ZqNkpBYk94NWZXeE0xWlFXNFkwU20zRjBTOXNCWkFnckFMbzg1bHRzbjh2SDAzejRwb2xWSFZMWkREX3pzMEg2a3NTekNtc3Byc1VxR1dUQk5VTE9mZ9IB9wFBVV95cUxQemZvX1FtMHpSSUZGanBPVnpJN0ZqSWhqZWlxUl9nMVEyN3FSekhYUEVkeEVUTmlQWVlnQVVGbHJGMFk2TkxzSmQxdTRtb2FiS3lCLVlGU0hfaHR3UzJ4cVg0aVNNUUlIU21NS251R1dyV0FvOVE5R2JzbXd2WF94ZHRRbnNSNUZNc2JHVExZTUJ4WmdoVWczeVBxY0JhSkxka0xvblpDTk9aVjRqcjdJYWpraVIxZ3F1TUZFNDNYOHAzMXdYdkRRdy1Ueno2TGxlNlhSM2wzcHN4WDd0dl9wb3VvUGxUa1M5ZnU3Yl9TZ3cyMTBmRTE0?oc=5",
-   "source": "fundsforNGOs",
+   "answer": 3,
+   "why": "The headline reads: “Manufacturing Momentum:Building a Self-Reliant India”",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
+   "source": "Press Information Bureau",
    "cat": "policy"
   }
  ]
