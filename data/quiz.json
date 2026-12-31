@@ -1,80 +1,80 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Four UTs to Get Separate Election _____ for Local Body Polls",
+   "quote": "Four UTs to have Separate Election _____ for Local Body Polls",
    "options": [
-    "Voters",
-    "Commission",
-    "Components",
-    "System"
+    "Measures",
+    "Action",
+    "Govt",
+    "Commission"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Four UTs to Get Separate Election Commission for Local Body Polls”",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDZxazNvTEZTUDlIYl8wNk5XQVNkUDRHZnJvR3RTX2hmUmRoREJ2ZnhfV01hY3lnS3Q2TDluMzhzeFFpWk5HZDFyblhacWFfV3JTb0phNWJhNEZNc3hHMUVFaXlTZDdHTWd4cXlhcmdYYWJZQWE0amhiOGdORW1iSHI2aF84UllZWi1MQVZnLV9XR0M4WXJN?oc=5",
-   "source": "The Northlines",
+   "answer": 3,
+   "why": "The headline reads: “Four UTs to have Separate Election Commission for Local Body Polls”",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkx2Ry1wQVVuLTFib3c0RWRmMzM2OU5wUTRUbWZfcmp4SndGU3pING91dEtvVmRBd25RaUN6eWE5emFOaHkzZXlrV091VVpMNTlGcmhXQXJHS3drYlRjUWR1Y0xpWWlFYURmYUlaeFJlZ0diNDF5dmFya0dyNDM2bG80bTNDS3FaTVE?oc=5",
+   "source": "Early Times",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "CJI Surya Kant signs historic judicial cooperation pact with Egypt’s Supreme _____ Court",
+   "quote": "Trump _____ Cars Ban: What the New Law Blocks and Can China Fight It?",
    "options": [
-    "German",
-    "Constitutional",
-    "First-Time",
-    "State"
+    "Tightening",
+    "Chinese",
+    "Invites",
+    "Process"
    ],
    "answer": 1,
-   "why": "The headline reads: “CJI Surya Kant signs historic judicial cooperation pact with Egypt’s Supreme Constitutional Court”",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFo5bk5ZQ2h5ZUg3WHdvNU1WcEFxSGJ4WDdhc3dMVlYxeHJOM2xaZnBPWlNQNDhIb1RjWFZzdHBIcEdad0ZpT1lGd2dRS1AxMGRGSXhuRE9rTi1jRnpCNWZEaHh3UEw4QzA2N200dDRVSElLRlBCY1NNWDlJVTFfMXJlb3J3VUtRS0ZORWducmxsU2podElSdFA3YUs2aDJIMV9vbXJ2d3M2dEl3eTBJTm9nVEN0R3I2TlpKbWxDcUI1eWU1eGdpN3JybC03RURRWm1JZnhn?oc=5",
-   "source": "India Legal",
-   "cat": "courts"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "'Rig and die': _____'s controversial social media slogan against voter fraud",
-   "options": [
-    "Meals",
-    "Nigeria",
-    "Prime",
-    "Beijing"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “'Rig and die': Nigeria's controversial social media slogan against voter fraud”",
-   "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "why": "The headline reads: “Trump Chinese Cars Ban: What the New Law Blocks and Can China Fight It?”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdmlyN0JONlUtM2lhRFhLOTJBWmFRR2RsVFBUTEhjVURsbFM1X2paZ0w4S2diNmdkaUY1eHR6MS1qS1o0TlBkM05MRVM5UlVuZG1rQUswVENOR25vNGdxam8wOXFiWUc0YzNz?oc=5",
+   "source": "Diplomacy and Law",
    "cat": "world"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "SBI's midnight meltdown: How a technical glitch kept India's largest bank's customers waiting past 2 _____",
+   "quote": "ECMS Will _____ More Than 81,000 Direct Jobs: Govt",
    "options": [
-    "VISTAR",
-    "AM",
-    "MLC",
-    "PPP"
+    "Karki",
+    "Generate",
+    "Havana",
+    "Bhopal"
    ],
    "answer": 1,
-   "why": "The headline reads: “SBI's midnight meltdown: How a technical glitch kept India's largest bank's customers waiting past 2 AM”",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQVNpS2V6cmRCblg5NkpJVEdlUlo1QU9CdXVBWU1zcjZRRXI2TjdoVzYzSkV2UE1KbGNYbnRZUDlsLU00TnFsS1M3dk94MnNpeFRMNVZhQXNFTVY0UDFxN0cwUEVVZEk0Vi1aNGI3NS1vMmtVd25KSkIzUVhPb3NpQ0lUVk5JRDdKZzBzc05VRHRxMVJUT3ZadXlXRjR4YUhISkYxei1BUXBjZUZmelA0YlZTZVpsMlAzVlUyU1JBajVXT2xKUXVscjN4SjRSa1RUM2xCbllCcmJkTm9WSmdMQlJSLXR2eGpEVHJHY2FuNzlfQW9EZGtNM3ZydHZmQTVHR3RGSFFhcENyaDVlT0dFS1NXZF_SAZoCQVVfeXFMUGJ4YWpaUlo1SUx0TU9aM3ktYzlCRExBZUJXbTBjRXR1Q212b2toNlJEd05VdkdGazh4ZDBRWFUzZkVYZmQtbm80N0gyY0FIbHN5MjFUeDEwVXF1djJRdEdrYkVza2M1TW1aajh1c0N3X0J1S2ozLVlCSURBRUJOWm1yZnlPZUpwdk5PU25rRVJpV0g2VHpfVEw0VkFrT1huLVBOeUg0OTBFY2ZRb1NSd0NDdncwWEZ2bEdqLS1aYWU3bE9Ca0kwVjd5TmRLN2plYWJwUTVTN28tWEVHTTRLaUhaTWJxemlZVy1UY2owdlU5Z09TZlNDSlJibTZ2RG94U2FrVVhCRmZ6NXU4X01Bd3dma2JQX3BFOUZB?oc=5",
-   "source": "The Economic Times",
+   "why": "The headline reads: “ECMS Will Generate More Than 81,000 Direct Jobs: Govt”",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMS1OdGwyNXQ0S3Z6WUlRdTVDSVFYTEtGcjZSMzhMNENKWDItdG95SEpkX0V6S1R6X1dEVzFZSkotRkJRN2JSRTRzaFl6OTVMQTVZUHI0RU9VbW9aVF9ydWQ2clRnVHdqU0JFXzVzRVJpRm1fNzc5U2ZjdkpNMklsdm5rcGl4RHdGbk9UZGFFeC0wU0R3LTNpT1ZUVlRNZ0JoUUE?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "cat": "policy"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Indian Banks _____ Strong; RBI Flags Cyber and AI Risks",
+   "options": [
+    "Connect",
+    "Remain",
+    "Draft",
+    "Ashwini"
+   ],
+   "answer": 1,
+   "why": "The headline reads: “Indian Banks Remain Strong; RBI Flags Cyber and AI Risks”",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzlzS1JBZ1JEUTdlbEQzWUdERHdKZU5ubnhHZHRTUy1WT3FDVUd3YzNKTEE5TTRCMGVJYWhhUFBEOFFFZENYaXFVWk41U3lPR0ZmamZjOXB1OUotc184cTVycGZJNlM3Q3p3My10OUtncEMwdG1WOHZINHNOQ3F0cUY3SHNtLVdRUWdhVjQ1UUZpMWNQWUE?oc=5",
+   "source": "India Business Trade",
    "cat": "economy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Manufacturing Momentum:Building a _____ India",
+   "quote": "Delhi High Court Grants Bail To Lawyer Accused Of Disrupting Supreme Court Hearing And _____ CJI’s...",
    "options": [
-    "Fair",
-    "Billion",
-    "Rebuild",
-    "Self-Reliant"
+    "Tamil",
+    "Questioning",
+    "Engaged",
+    "Athletes"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Manufacturing Momentum:Building a Self-Reliant India”",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRmtvLV9MbC1nX2RudWdiZ2xQUnpCRmtTTU0xNkF2eV96Zi1kUUhkVjlrMWNGUkVKZzZXRUdEQjN0eGZRS3AxSm1BWC0tbnVHOXU2LUJDNlR1eDVpY1B0N09Ga01xUG9XSzVRejNpOHRvREdBS3c?oc=5",
-   "source": "Press Information Bureau",
-   "cat": "policy"
+   "answer": 1,
+   "why": "The headline reads: “Delhi High Court Grants Bail To Lawyer Accused Of Disrupting Supreme Court Hearing And Questioning CJI’s...”",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSW5DdnlxNUZ3SE91dWhVeVNCSFhKZDlCSzdMVnlGbUlGMGdnSlBtaUlha3JKTnF4dnRrOEx4QlVubFpwcXJCczExZ0t5NmpaMDE5emVFaGdkMFBGQ0tiQ2lONGJCRzJmSEdnVEllbmdmODdwOTZvRWFfNmctcTYyUFRGdEFXNG93T2pSTzR3NnJyaTRwemVOTl9iVXFScm9LaDQ2WTdyQ2hmLXpyb0hDbUt4dHlPVTF4SGluQmZRMTkzYkFxSEVrRFlYVdIB0AFBVV95cUxPUmc0UWxUd2haM3lLTU9iSkdObHVTbGFqYUZCU0Jla3hmWC1oY09FeWlCT3JNWWN2VnNYWGNhaDVxSXg0bl8wMzlpNk55SVdkOUk3akRYSWVrUEs1LVNDbVBFdGdSNkc5RW9PVUpsemVWVUNxRHVvU2s4eHVfbk12b1J1a3BmTFNreDlBOTZzVGEtU1MwMWQ4aHpqSjVHQ0JObU1VT1AzaTJIcDBDQXJDNkItaVdHZXBBa0RkZGVXWXZTRXAtQUtTRVJha2ZRaG5K?oc=5",
+   "source": "Verdictum",
+   "cat": "courts"
   }
  ]
 }
