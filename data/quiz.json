@@ -1,79 +1,79 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "questions": [
   {
    "q": "Which word completes this headline?",
-   "quote": "Four UTs to have Separate Election _____ for Local Body Polls",
+   "quote": "Mormugao _____ election results",
    "options": [
-    "Measures",
-    "Action",
-    "Govt",
-    "Commission"
+    "Thiruparankundram",
+    "Assembly",
+    "Application",
+    "Agriculture"
    ],
-   "answer": 3,
-   "why": "The headline reads: “Four UTs to have Separate Election Commission for Local Body Polls”",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQkx2Ry1wQVVuLTFib3c0RWRmMzM2OU5wUTRUbWZfcmp4SndGU3pING91dEtvVmRBd25RaUN6eWE5emFOaHkzZXlrV091VVpMNTlGcmhXQXJHS3drYlRjUWR1Y0xpWWlFYURmYUlaeFJlZ0diNDF5dmFya0dyNDM2bG80bTNDS3FaTVE?oc=5",
-   "source": "Early Times",
+   "answer": 1,
+   "why": "The headline reads: “Mormugao Assembly election results”",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjVsNHZ4TlItZGZDWWRMMmxHRXhjbmhmUXBNRVVXeUI4UzF0UHhEcWRMSUxjanRBeWxTTkJFT2EtTDhUTThKVERrYkxxODdZb1BTNEJCTE9jUmR4RjZtcEFLT2pHMEJoZzUyYzBPVEtpbDFzOVprdlRMaGNCQ3RmYmx3cDBOaFNabU13?oc=5",
+   "source": "News18",
    "cat": "elections"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Trump _____ Cars Ban: What the New Law Blocks and Can China Fight It?",
+   "quote": "Pradhan Mantri Matru _____ Yojana and India's maternity benefit schemes",
    "options": [
-    "Tightening",
-    "Chinese",
-    "Invites",
-    "Process"
+    "Flaws",
+    "Vandana",
+    "Loading",
+    "Admission"
    ],
    "answer": 1,
-   "why": "The headline reads: “Trump Chinese Cars Ban: What the New Law Blocks and Can China Fight It?”",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdmlyN0JONlUtM2lhRFhLOTJBWmFRR2RsVFBUTEhjVURsbFM1X2paZ0w4S2diNmdkaUY1eHR6MS1qS1o0TlBkM05MRVM5UlVuZG1rQUswVENOR25vNGdxam8wOXFiWUc0YzNz?oc=5",
-   "source": "Diplomacy and Law",
-   "cat": "world"
-  },
-  {
-   "q": "Which word completes this headline?",
-   "quote": "ECMS Will _____ More Than 81,000 Direct Jobs: Govt",
-   "options": [
-    "Karki",
-    "Generate",
-    "Havana",
-    "Bhopal"
-   ],
-   "answer": 1,
-   "why": "The headline reads: “ECMS Will Generate More Than 81,000 Direct Jobs: Govt”",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMS1OdGwyNXQ0S3Z6WUlRdTVDSVFYTEtGcjZSMzhMNENKWDItdG95SEpkX0V6S1R6X1dEVzFZSkotRkJRN2JSRTRzaFl6OTVMQTVZUHI0RU9VbW9aVF9ydWQ2clRnVHdqU0JFXzVzRVJpRm1fNzc5U2ZjdkpNMklsdm5rcGl4RHdGbk9UZGFFeC0wU0R3LTNpT1ZUVlRNZ0JoUUE?oc=5",
-   "source": "Electronics For You BUSINESS",
+   "why": "The headline reads: “Pradhan Mantri Matru Vandana Yojana and India's maternity benefit schemes”",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVlp3REpTbXBUOHA0cnl3cmNWTW54RDBOX2Z6NWxTX25UQkdkWUxvYTRlTFJGUk96dWhaR0xNMU41NU1RaVFveGtpNG1sdGFieUhxQnRweHhRbW1sMER5TDFrVklWcmpvTWtlSnIzd2J1cGdCNjV4RTAzMTVpTUZMVl9HelZqVVFSOW5jaERYb0RTbVFuM2V2SmkzUVRIS1IxT2RVUFk1S3ZFZ3plcFJzQ2Y4RHd2WGRhY1ZGWEVoem04a2J5UE9jb1dKZThGWWMxTGtjNUNpTG5ZUTZfZFBsbjdlcGR1dW0tbTZvTkZBa3MxQ1VOTV92Tg?oc=5",
+   "source": "Decode Civils",
    "cat": "policy"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Indian Banks _____ Strong; RBI Flags Cyber and AI Risks",
+   "quote": "DMK fought, Tamil Nadu won: _____ hails passage of constitution amendment bill",
    "options": [
-    "Connect",
-    "Remain",
-    "Draft",
-    "Ashwini"
+    "Allied",
+    "Court",
+    "Stalin",
+    "Ashok"
    ],
-   "answer": 1,
-   "why": "The headline reads: “Indian Banks Remain Strong; RBI Flags Cyber and AI Risks”",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzlzS1JBZ1JEUTdlbEQzWUdERHdKZU5ubnhHZHRTUy1WT3FDVUd3YzNKTEE5TTRCMGVJYWhhUFBEOFFFZENYaXFVWk41U3lPR0ZmamZjOXB1OUotc184cTVycGZJNlM3Q3p3My10OUtncEMwdG1WOHZINHNOQ3F0cUY3SHNtLVdRUWdhVjQ1UUZpMWNQWUE?oc=5",
-   "source": "India Business Trade",
-   "cat": "economy"
+   "answer": 2,
+   "why": "The headline reads: “DMK fought, Tamil Nadu won: Stalin hails passage of constitution amendment bill”",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmZiSGpMNUllUW82d1ZEMlh2akVhTENHbzhER2dYVVZ5cGJEYTFoeW8tNlBMb0dGY0Nib2FaWDNwQVphWE5rRW9GWDltR1o5UFlOMUxFT1lVeldjelgtN0VTd0FlSnp3MUl4Z19janA2UTVBRXdZcXlwZHR0U1VpdXJYUkxYdTNfeFNCMVpNWFJWLWNQQ2pPR0UtWGQ4MUFROWhfMi16bTNReHRrU1pNZzhwYw?oc=5",
+   "source": "Cityairnews",
+   "cat": "parliament"
   },
   {
    "q": "Which word completes this headline?",
-   "quote": "Delhi High Court Grants Bail To Lawyer Accused Of Disrupting Supreme Court Hearing And _____ CJI’s...",
+   "quote": "India wants partners, not patrons: A new diplomatic grammar in a _____ world",
    "options": [
-    "Tamil",
-    "Questioning",
-    "Engaged",
-    "Athletes"
+    "Tests",
+    "Trumpian",
+    "Yadav",
+    "Abbas"
    ],
    "answer": 1,
-   "why": "The headline reads: “Delhi High Court Grants Bail To Lawyer Accused Of Disrupting Supreme Court Hearing And Questioning CJI’s...”",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSW5DdnlxNUZ3SE91dWhVeVNCSFhKZDlCSzdMVnlGbUlGMGdnSlBtaUlha3JKTnF4dnRrOEx4QlVubFpwcXJCczExZ0t5NmpaMDE5emVFaGdkMFBGQ0tiQ2lONGJCRzJmSEdnVEllbmdmODdwOTZvRWFfNmctcTYyUFRGdEFXNG93T2pSTzR3NnJyaTRwemVOTl9iVXFScm9LaDQ2WTdyQ2hmLXpyb0hDbUt4dHlPVTF4SGluQmZRMTkzYkFxSEVrRFlYVdIB0AFBVV95cUxPUmc0UWxUd2haM3lLTU9iSkdObHVTbGFqYUZCU0Jla3hmWC1oY09FeWlCT3JNWWN2VnNYWGNhaDVxSXg0bl8wMzlpNk55SVdkOUk3akRYSWVrUEs1LVNDbVBFdGdSNkc5RW9PVUpsemVWVUNxRHVvU2s4eHVfbk12b1J1a3BmTFNreDlBOTZzVGEtU1MwMWQ4aHpqSjVHQ0JObU1VT1AzaTJIcDBDQXJDNkItaVdHZXBBa0RkZGVXWXZTRXAtQUtTRVJha2ZRaG5K?oc=5",
-   "source": "Verdictum",
+   "why": "The headline reads: “India wants partners, not patrons: A new diplomatic grammar in a Trumpian world”",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkFJeHZ3WWlZa0JVZjVfXy1oWnJyc19xZTlIVFZKRWhOSW1kQ1ZsNDZFUzFuM0dQMG1VQnRBWVFESjVrV0hhTUNNaE1mQnkwTzNZaS1TQ3pnRmM1amt3TllRSUlYRzdlZkNCWXFIX3ZqZnYzZE5OT2Rnb1pnUVZxOXprVVpyQVNzTGh3MzJab0U5WmNJWnJ2R1VxY2FNTjdBWDVjX0h5MkJqZlQ5TGlLNkV4cktVVG5YaWNGajBPN3FrdnfSAcgBQVVfeXFMUFo3V2U0UGxGZ2J5Rk9LeWFxcE82Z0FvYnBkLWQ3NGdTRjZvVkplNU14QmVZSXlSb1lzeFZxTm11MzVXM0ZBdmxPMExtd1ZpbDdILVdsQVRzNmpHVFVpbk0zWnNwdVJmdjlfY2tlVy1kRUxpWFlVaGkzVG50VU0zenVfdnhWQXRIVE9lRThWZnFRWkJGRmFBc1dkcFU3TWdVRnlOOUxLTm5WV1ljY2JLM1FCQmNjSGt0UmlTRDJqSUZ6ZUdjMHZNcFQ?oc=5",
+   "source": "Firstpost",
+   "cat": "world"
+  },
+  {
+   "q": "Which word completes this headline?",
+   "quote": "Supreme Court: MRP _____ for Excise Duty",
+   "options": [
+    "Address",
+    "Cosmetic",
+    "While",
+    "Valuation"
+   ],
+   "answer": 3,
+   "why": "The headline reads: “Supreme Court: MRP Valuation for Excise Duty”",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX0M3ZUk1dGl5ZkhEa2dSVk5DRUlpZllTcnhnMXJ2UUxfeVE5NS1EYzI5bzhfRmZqeVhCbEgxSnFZSFlPMkx3bHR3bGlua0h3QnVvaFFTTXR0S2VlNHA5czlhRFdHZTJNRW1TMEE5ZXlVTEYzcUNPMlFGcERMeVZoSk0wd0V6X3lFWHJPRGR6T0pGcGRlYTVJQzJUN3FPdUFNV3gzV0JyQUxsV3k4bGJJZ19iaTRHTVktZjVJT01kTUpOX0VjMHAwQnpLX2pNQVI4SUFhMm9WNmZYLU1TeUdXRm9DX3duNmdlWlpKdVNVaHRzdld6RW5hNVZTZVNxOTBiaUE?oc=5",
+   "source": "CAclubindia",
    "cat": "courts"
   }
  ]
